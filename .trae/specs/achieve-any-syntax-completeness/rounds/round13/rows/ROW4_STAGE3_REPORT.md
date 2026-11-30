@@ -139,7 +139,7 @@ Lambda 同理但定性为词汇缺口（成员位在 code_generator 存在，区
 
 - **直接形状原则**：N22 条目按 GO-17 目标逐个构造最小形状（`_n22_build_preview.py`
   → preview1/preview2 23.1s 快验证 → `_n22_build_v4.py` 全量），pyc 由
-  `D:/Python/python.exe` 3.12 现场编译（magic `b"\xa7\x0d\x0d\x0a"`），逐 pyc
+  `D:/Python/python.exe` 3.11.7 现场编译（magic `b"\xa7\x0d\x0d\x0a"`），逐 pyc
   verify_pyc（magic＋co_filename＋marshal 往返绑定 `test_repros/round13_b1/n*.py`）。
 - **spec 内层解析规律**（f-string 格式说明符内层）：`{(b,w)}`→Tuple、`{w[1]}`→
   Subscript、`{[q for q in w]}`→ListComp、`{(q for q in w)}`→GeneratorExp、
@@ -166,7 +166,7 @@ Lambda 同理但定性为词汇缺口（成员位在 code_generator 存在，区
   解决记录、成员 TRUE 先于 T+F 对即安全。但守卫作用域 TRUE 若先于成员求值发生，
   可经 run_resolved 跳过掩蔽同 pyc 后续成员 FALSE——N22 形状设计已规避（成员位
   先于守卫路径）。
-- **3.12 运行时事实**（豁免论证与形状设计依据）：无 TO_BOOL；推导式未内联（独立
+- **3.11 运行时事实**（豁免论证与形状设计依据）：无 TO_BOOL；推导式未内联（独立
   代码对象）；每代码对象 RESUME 起、`LOAD_CONST None`+RETURN_VALUE 收——
   §4 三重奏的编译器保证即建立在这三条上。
 
@@ -230,3 +230,30 @@ N22U D2162EFEC841482E、N22E 4A255C42D4119C9E、N22P 1B25B7A6D6095671。
   N22D DictComp 翻转实证）。
 - 终局对齐：REACHABILITY 行 4 字面命令（round9 universe 339）——339 vs 344 差异
   裁决（§见 ROW4_RULE_COVERAGE.md 状态节）。
+
+## 10. N23 负见证族批次增补（r220，2026-11-30）
+
+阶段三剩余清单②（neg_missing store 族负见证）由后续批次完成，全量详见
+**`ROW4_STAGE3_N23.md`**（本目录）。此处只记基线迁移：
+
+- **执行链 v5**（v4-final＋21 探针条目，jspace 1609 `11C154AF1BC99D05`）：
+  264 全量 **proved 179→190**（strict 175→186、豁免 4 不变）/ open **85→74**
+  （no_occ 42→40、neg 19→8、false 19→20、guard 5→6）；**249 口径 179/70→190/59**
+  （no_occ 27→25、neg 19→8、false 19→20、guard 5→6）。
+- **11 条新证**（compare_b1 GREEN：regressions=0、other_flips=0）：`_store_ops`、
+  `_STORE_CHK_B56`、`_STORE_OPS_R2P02`、`_STORE_CHK`、`STORE_SUBSCR`、`attr`、
+  `return`、`self._B54_LOADISH_OPS`、`STORE_ATTR`（so 经 K 成员投影翻转）、
+  `_store_ops_set`（**结构负见证** same_anchor_diff_pyc，预登记 BLOCKED 解除）、
+  `_BIND_STORE_OPS`。
+- **附带推进 3 条**：#18 STORE_DEREF 负见证铸出（JS-B1-N23E，neg→guard，只差 so）；
+  `subscr` 首次 TRUE（JS-B1-N23G，no_occ→neg）；`_BIND_UNPACK_OPS` 首次触达
+  （JS-B1-N23J，no_occ→false）。
+- **金丝雀**（RETURN_VALUE/RESUME/LOAD_CONST）fo=0 全程保持；冻结 pytest
+  `2 failed, 282 passed, 2 xpassed` 命中基线；run 级三键（parse/run/partial）
+  全净。
+- **缺陷登记**：K（n23_attr_store）legacy_v2 `ASTGeneratorV2.stack` 崩溃——
+  mini-1 复现、v5 全量未复现（flaky，hash/序敏感），与 STORE_ATTR so 翻转同
+  路径耦合；产品缺陷留待后续产品轮修复。
+- §9 移交清单更新：neg_missing 19→**8**；no_occ (c) 类→**25**；GO open→**6**
+  （含 #18）；新增 round-3 结构负证豁免裁决批候选（三件套/CACHE/R61 对/
+  `_frame_heads`；[D] 已证出列）。

@@ -1,0 +1,216 @@
+================================================================================
+n23r2 (mini-2) REPORT — negative-evidence probe round 2
+Repo: F:\Downloads\pythoncdc-main
+Generated: 2026-11-30T05:27+08:00 (timebox expired; deliverable set complete)
+Judge: tools/completeness/rule_proof_check.py --counting b1 --also-legacy
+       --structural-negative
+       universe=universe_v6_rebased.json manifest=manifest_v3.json
+       traces=traces_v4.json
+Final jspace:   test_repros/stage3_scratch/_n23r2_jspace.json
+                (20 entries, sha16 5176798889f79939)
+Final records:  test_repros/stage3_scratch/_n23r2_records.json
+Final manifest: test_repros/stage3_scratch/_n23r2_manifest.json
+Merged run:     RC=0; RUNS run_failures={} partial_run_failures={}
+                parse_errors={}
+Canaries (merged): RETURN_VALUE 57 evals true=37 runs(r/t/f)=20/20/0
+                   RESUME       59 evals true=39 runs(r/t/f)=20/20/0
+                   LOAD_CONST   60 evals true=24 runs(r/t/f)=20/20/0  [healthy]
+Judge stdout "REHEARSAL rule_manifest --check: ... G4=FAIL
+reason=mapping_or_proof_gap" is the expected baseline, not a run failure.
+
+--------------------------------------------------------------------------------
+1. TARGET RULE RESULTS
+   (false_only = zero TRUE across all sites in the run, >=1 FALSE)
+--------------------------------------------------------------------------------
+DONE — 4 of 6:
+
+[A] RULE-60c852acef19 _STORE_CHK @rag:55355
+    PROBE n23r2_a_subexpr (pyc sha16 542e8354eb7c3e47)
+    Merged: evals=12 true=0 false=12 runs(r/t/f)=1/0/1  -> FALSE-ONLY OK
+
+[B] RULE-1dd012303932 _STORE_CHK_B56 @rag:55976
+    PROBE n23r2_b56_retval (pyc sha16 fd4d4169fa6324b3)
+    Merged: evals=4 true=0 false=4 runs(r/t/f)=2/0/2  -> FALSE-ONLY OK
+    (2 qualifying runs: the b56 entry + the round8 ref r8_07_assert_forms)
+
+[C] RULE-31256e3fd90e _STORE_OPS_R2P02 @rag:56260
+    (frozenset @56199 {STORE_FAST,STORE_NAME,STORE_GLOBAL,STORE_DEREF};
+     entry gate @56202-56204; split gate @56245; scan inside _last_store_idx)
+    PROBE n23r2_c_ternchain (pyc sha16 ec60bb0b8cf483db) — iter 2:
+    store-free ternary chains.
+    Merged: evals=5 true=0 false=5 runs(r/t/f)=1/0/1  -> FALSE-ONLY OK
+    (iter-1 shape produced an unwanted TRUE @56260; fixed by removing all
+    stores from the ternary chains)
+
+[F] RULE-bfc679b49338 _B54_LOADISH_OPS @rag:5059
+    (scan _b54_scan_chain_continuation @5013-5075; constants @4931-4953:
+     _B54_CHAIN_STORE_OPS 6 ops; _B54_LOADISH_OPS 22 ops)
+    PROBE n23r2_f_selfloop (pyc sha16 e449c7b6497f331f) — iter 3:
+    ternary-region chained assigns, subscr/attr first target + plain-name
+    continuation:
+        def n23r2_f_tsub(d, c):  d['k1'] = x = (1 if c else 2)
+        def n23r2_f_tattr(o, c): o.a1   = y = (3 if c else 4)
+    Mechanism: merge block [ternary, COPY 1, LOAD d, LOAD_CONST 'k1',
+    STORE_SUBSCR, STORE_FAST x, ...] -> rag:64822-64826 finds the first
+    STORE_SUBSCR/STORE_ATTR, :64836 slices continuation [STORE_FAST x, ...];
+    scan @64847: @5045 head is not COPY 1 (skip), @5059 STORE_FAST not in
+    _B54_LOADISH_OPS -> FALSE eval, @5072 else -> return (None, 0).
+    Merged: evals=2 true=0 false=2 runs(r/t/f)=1/0/1  -> FALSE-ONLY OK
+    Solo log: _n23r2_solo_run_f3.txt
+    (iters 1-2 self-loop shapes and corpus h all give 0 evals: the @16244
+    call site is dead in every J-run observed; the live path is the ternary
+    merge handler @64847)
+
+BLOCKED — 2 of 6:
+
+[D] RULE-e4ed34fb8c7f _store_ops_set @rag:55614 — FALSE-ONLY STRUCTURALLY
+    IMPOSSIBLE (no 3rd iteration: both remaining shape classes are covered
+    by evidence)
+    _store_ops_set = ('STORE_FAST','STORE_NAME','STORE_GLOBAL','STORE_DEREF',
+                      'STORE_ATTR','STORE_SUBSCR')  @rag:55452-55453 (local).
+    The scan @55611-55616 runs only inside the BoolOp merge post-store tail
+    (@55444 `if region.merge_block and not _suppress_boolop_merge_tail`),
+    which is reached only when the merge has a value-target simple store
+    (region ownership ends at the value_target STORE, comment @55460).
+    Every merge reaching the scan therefore contains that simple store — a
+    set member — so the loop always breaks with result=true: TRUE is
+    inevitable on every reachable evaluation.
+    Evidence: merged evals=3 true=1 false=2 runs(r/t/f)=1/1/0
+    wp=['JS-B1-N23R2A'] — the only reachable path is A's entry
+    `x = (a or b) + c` (merge [LOAD c, BINARY_OP, STORE_FAST x]), TRUE on
+    STORE_FAST.
+    Unreachable shape classes (empirical):
+      - store-free return/expr/call merges (iter 2, n23r2_d_subscr
+        sha16 b5d1a5913aa37197) -> evals=0
+      - subscr/attr-ending merges (iter 1) -> evals=0
+      - chained merges take the _STORE_TYPES_R61_chk branch @55597-55610
+        (different rule RULE-572fd2eb12b9) -> 0 evals for D
+    A false-only run would need a merge that reaches the scan without any of
+    the six store opcodes, or the value-target store excluded from the set —
+    neither is constructible in this grammar subset.
+
+[E] RULE-103bb62f62c8 _frame_heads @cg:840 — BLOCKED, 0 evals in ALL runs
+    Walker _find_returns_pending_value_successor (cg:766-874): _frame_heads
+    @802 = {PUSH_EXC_INFO, CHECK_EXC_MATCH, CHECK_EG_MATCH}; rule @840 skips
+    exception-frame-headed successors; caller @700-746, gate @728-731.
+    4 iterations (cap 3 + 1 flagged overage), all 0 evals:
+      iter 1  `if c: x = [comp]; return x` -> JUDGE HANG >35 min (aborted)
+      iter 2  if-wrapped comp            -> comp block ends JUMP_FORWARD ->
+                                           @729 gate fails, walker never
+                                           called
+      iter 3  try/finally around return  -> comp CALL + RETURN_VALUE in one
+                                           block, no successor blocks ->
+                                           0 evals
+      iter 4  `x = [comp]; while d: pass; return x` (FLAGGED overage,
+                                           solo _n23r2_solo_run_e4.txt) ->
+                                           still 0 evals
+    Root cause: cg operates on the comprehension's OWN code object; the comp
+    grammar (expression-only) fixes its block structure (loop + exit +
+    RETURN_VALUE). Enclosing-statement context (if / try / while around or
+    after the comp) never changes the comp code object's internal CFG, and a
+    comprehension cannot contain try/except, so a successor block headed by
+    PUSH_EXC_INFO/CHECK_EXC_MATCH/CHECK_EG_MATCH is not constructible from
+    any comprehension form reachable by these probes. Iter-4 file kept as
+    evidence (n23r2_e_walk sha16 501b9a0e30c8be30).
+
+--------------------------------------------------------------------------------
+2. K' / L' VERIFICATION
+--------------------------------------------------------------------------------
+[K'] n23r2_k_attr_wrap (sha16 fcb6d61c96f678c3)
+    (a) no legacy_v2 crash: OK (partial_run_failures={} in all runs)
+    (b) STORE_ATTR member/symbol_observed flip: LOST — the flip requires the
+        module-level attr-store path (rag:71730), which is the same path that
+        crashes legacy_v2 (AttributeError: 'ASTGeneratorV2' object has no
+        attribute 'stack'); wrapping in a function avoids the crash but the
+        attr store then routes through the function-body path — no flip
+        (member true=0, so=False).
+    (c) crash-coupling prediction: CONFIRMED (flip and crash share one path).
+
+[L'] STORE_DEREF symbol_observed flip (rule anchored
+     @core/cfg/region_analyzer.py:16856): NOT ACHIEVED
+    3 shapes tried, all leave member true=0 so=False (TRUE evals at the
+    observing site pos rag:71598 observe STORE_NAME):
+      1. walrus-in-listcomp (mini-2 iter 1) — so=False
+      2. nested-nonlocal closure (mini-1 n23_nonlocal, sha16
+         32a2733045b6abe6) — so=False
+      3. class-body nonlocal (mini-2 iter 2, n23r2_l_walrus sha16
+         b5ac06ca306046a1) — so=False; focus digest
+         (_n23r2_focusdigest.txt): STORE_DEREF evals=3 true=1 false=2,
+         member true=0, pos rag:71598 value='STORE_NAME'
+    Class bodies compile to their own code objects that do not route through
+    the rag member-store observing path; comprehension STORE_DEREF is handled
+    by cg (its sites are distinct rules).
+
+--------------------------------------------------------------------------------
+3. V5 SELECTION LIST (mini-2 final; pyc sha16 per entry)
+--------------------------------------------------------------------------------
+  n23r2_a_subexpr   542e8354eb7c3e47  A: _STORE_CHK 12/0/12 false-only OK
+  n23r2_b56_retval  fd4d4169fa6324b3  B: _STORE_CHK_B56 4/0/4 false-only OK
+  n23r2_c_ternchain ec60bb0b8cf483db  C: _STORE_OPS_R2P02 5/0/5 false-only OK
+  n23r2_f_selfloop  e449c7b6497f331f  F: _B54_LOADISH_OPS 2/0/2 false-only OK
+  n23r2_d_subscr    b5d1a5913aa37197  D-path evidence (0-eval shapes; D blocked)
+  n23r2_e_walk      501b9a0e30c8be30  E-path evidence (0-eval shape; E blocked)
+  n23r2_k_attr_wrap fcb6d61c96f678c3  K' no-crash evidence (flip lost)
+  n23r2_l_walrus    b5ac06ca306046a1  L' class-body evidence (flip not achieved)
+  Mini-1 originals in the jspace (unchanged):
+    A n23_sf_docstring/1a5e78cd97678cc1   B n23_sf_expr/eccde00553dc6cee
+    C n23_sf_boolop/9279e94f8dd5b849      D n23_sf_for/cf89162ce45e2340
+    E n23_bare_with/5526956e301a73e4      F n23_annot_params/7a74a9e9783cb1ee
+    G n23_subscr_augassign/d6e20ee6008f9971
+    H n23_b54_selfloop                    I n23_genexp/e0afb7069685e8c8
+    J n23_bind_subscr_slot/a2c951da1b1c7bb7
+    L n23_nonlocal/32a2733045b6abe6       M n23_local_store/4dbdfe81cbf270e3
+    (K n23_attr_store/68c4264867ec974c EXCLUDED from the jspace per lead)
+
+--------------------------------------------------------------------------------
+4. PATHOLOGY / ROBUSTNESS FINDINGS
+--------------------------------------------------------------------------------
+  p1. Transient MemoryError parsing region_ast_generator.py inside the judge:
+      affected rules silently evaluate to 0 evals while parse_errors shows
+      the failure. Always re-run and require parse_errors={} before
+      concluding "unreachable". (observed once; resolved by re-run)
+  p2. E-rule judge hang: iter-1 shape (`if c: x = [comp]; return x`) hung
+      the judge >35 min with no output; aborted. Suggest a judge-side
+      watchdog / per-entry timeout.
+  p3. Merged-run MemoryError: an earlier merged attempt failed rc=1 with
+      MemoryError at json/decoder.py raw_decode/scan_once (~13 min, ~2.3 GB
+      free). The final merged run succeeded (RC=0) under the same machine
+      state; the 20-entry x 264-rule records JSON is large — consider
+      streaming digests.
+  p4. K' flip/crash coupling: the only STORE_ATTR symbol_observed flip path
+      (module-level attr store, rag:71730) also crashes legacy_v2. Decoupling
+      requires a product fix, not a probe shape.
+  p5. Empty B54 scan window: _b54_scan_chain_continuation's @16244 call site
+      is dead in every J-run observed (corpus h and F iters 1-2: 0 evals);
+      the live path is the ternary merge handler @64847 (proven by F iter 3).
+  p6. Per-stem solo-record overwrite: _n23r2_run.py solo mode overwrites
+      _n23r2_solo_<stem>_{jspace,records,manifest}.json with no backups;
+      iter-1 raw solo records for c/d/e/f and the L-walrus iter-1 records
+      were overwritten (digest facts survive in run logs only).
+  p7. Rule-E scope coupling: try/except-finally around a comp-return creates
+      PUSH_EXC_INFO-headed handler blocks only in the ENCLOSING function's
+      code object; cg's walker sees only the COMP's code object, so the rule
+      cannot be driven from statement context at all.
+
+--------------------------------------------------------------------------------
+5. ITERATION LEDGER
+--------------------------------------------------------------------------------
+  A: done iter 1 (12/0/12)
+  B: done iter 1 (4/0/4, runs 2/0/2)
+  C: done iter 2 (5/0/5)
+  D: blocked at iter 2 (structural; see section 1)
+  E: blocked at iter 3 (cap) + 1 flagged overage iter 4 (0 evals)
+  F: done iter 3 (2/0/2)
+  K': settled (a OK, b LOST, c CONFIRMED)
+  L': not achieved (3 shapes, so=False each)
+  Merged final run: RC=0, parse_errors={}, canaries healthy, 20/20 entries.
+
+  EVIDENCE FILES (test_repros/stage3_scratch/):
+    _n23r2_jspace.json / _n23r2_records.json / _n23r2_manifest.json
+    _n23r2_merged_run.txt (full merged digest)
+    _n23r2_solo_run_c2.txt _n23r2_solo_run_d2.txt _n23r2_solo_run_e3.txt
+    _n23r2_solo_run_e4.txt _n23r2_solo_run_f2.txt _n23r2_solo_run_f3.txt
+    _n23r2_solo_run_l2.txt _n23r2_focusdigest.txt
+    _n23r2_build.py / _n23r2_run.py / _n23r2_focusdigest.py
+================================================================================
+END OF REPORT

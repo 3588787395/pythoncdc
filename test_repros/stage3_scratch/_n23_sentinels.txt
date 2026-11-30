@@ -1,0 +1,42 @@
+==== RULE-103bb62f62c8 _frame_heads ====
+OLD st=open so=True reason=['negative_witness_missing']
+OLD measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 21, "anchors_located": 1, "anchors_declared": 1}
+OLD witnesses={"positive": ["JS-ASYNCFOR-001"], "negative": []}
+NEW st=open so=True reason=['negative_witness_missing']
+NEW measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 21, "anchors_located": 1, "anchors_declared": 1}
+NEW witnesses={"positive": ["JS-ASYNCFOR-001"], "negative": []}
+==== RULE-ab1d4cc5ec5e _STORE_TYPES_R61 ====
+OLD st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+OLD measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 1, "anchors_located": 2, "anchors_declared": 2}
+OLD witnesses={"positive": ["JS-BOOLOP-055"], "negative": []}
+NEW st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+NEW measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 1, "anchors_located": 2, "anchors_declared": 2}
+NEW witnesses={"positive": ["JS-BOOLOP-055"], "negative": []}
+==== RULE-572fd2eb12b9 _STORE_TYPES_R61_chk ====
+OLD st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+OLD measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 1, "anchors_located": 1, "anchors_declared": 1}
+OLD witnesses={"positive": ["JS-BOOLOP-055"], "negative": []}
+NEW st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+NEW measurement={"predicate_evaluations": 2, "true_evaluations": 1, "false_evaluations": 1, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0, "trace_hit_entries": 1, "anchors_located": 1, "anchors_declared": 1}
+NEW witnesses={"positive": ["JS-BOOLOP-055"], "negative": []}
+==== RULE-5949b5021f68 STORE_DEREF ====
+OLD st=open so=False reason=['negative_witness_missing', 'anchor_source_drift']
+OLD measurement={"predicate_evaluations": 509, "true_evaluations": 165, "false_evaluations": 344, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 163, "pyc_runs_with_true": 163, "pyc_runs_false_only": 0, "trace_hit_entries": 1556, "anchors_located": 253, "anchors_declared": 242}
+OLD witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": []}
+NEW st=open so=False reason=['guard_only_symbol_not_observed']
+NEW measurement={"predicate_evaluations": 639, "true_evaluations": 185, "false_evaluations": 454, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 184, "pyc_runs_with_true": 183, "pyc_runs_false_only": 1, "trace_hit_entries": 1556, "anchors_located": 253, "anchors_declared": 242}
+NEW witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": ["JS-B1-N23E"]}
+==== RULE-e77fbe9ddbee STORE_GLOBAL ====
+OLD st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+OLD measurement={"predicate_evaluations": 511, "true_evaluations": 167, "false_evaluations": 344, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 163, "pyc_runs_with_true": 163, "pyc_runs_false_only": 0, "trace_hit_entries": 1556, "anchors_located": 286, "anchors_declared": 286}
+OLD witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": []}
+NEW st=open so=True reason=['negative_witness_missing', 'anchor_source_drift']
+NEW measurement={"predicate_evaluations": 639, "true_evaluations": 188, "false_evaluations": 451, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 184, "pyc_runs_with_true": 184, "pyc_runs_false_only": 0, "trace_hit_entries": 1556, "anchors_located": 286, "anchors_declared": 286}
+NEW witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": []}
+==== RULE-87685c80e83d CACHE ====
+OLD st=open so=False reason=['negative_witness_missing', 'anchor_source_drift']
+OLD measurement={"predicate_evaluations": 463, "true_evaluations": 164, "false_evaluations": 299, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 163, "pyc_runs_with_true": 163, "pyc_runs_false_only": 0, "trace_hit_entries": 1542, "anchors_located": 153, "anchors_declared": 153}
+OLD witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": []}
+NEW st=open so=False reason=['negative_witness_missing', 'anchor_source_drift']
+NEW measurement={"predicate_evaluations": 516, "true_evaluations": 185, "false_evaluations": 331, "error_evaluations": 0, "first_error": null, "pyc_runs_reaching_site": 184, "pyc_runs_with_true": 184, "pyc_runs_false_only": 0, "trace_hit_entries": 1542, "anchors_located": 153, "anchors_declared": 153}
+NEW witnesses={"positive": ["JS-AUGASSIGN-021"], "negative": []}

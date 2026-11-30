@@ -1,0 +1,443 @@
+====================================================================================================
+ENTRY MAP (id -> pyc)
+  JS-B1-N23A -> n23_sf_docstring.pyc
+  JS-B1-N23B -> n23_sf_expr.pyc
+  JS-B1-N23C -> n23_sf_boolop.pyc
+  JS-B1-N23D -> n23_sf_for.pyc
+  JS-B1-N23E -> n23_bare_with.pyc
+  JS-B1-N23F -> n23_annot_params.pyc
+  JS-B1-N23G -> n23_subscr_augassign.pyc
+  JS-B1-N23H -> n23_b54_selfloop.pyc
+  JS-B1-N23I -> n23_genexp.pyc
+  JS-B1-N23J -> n23_bind_subscr_slot.pyc
+  JS-B1-N23K -> n23_attr_store.pyc
+  JS-B1-N23L -> n23_nonlocal.pyc
+  JS-B1-N23M -> n23_local_store.pyc
+====================================================================================================
+RUNS / FAILURES
+  anchor_files: list len=15
+  candidates_located: 5377
+  distinct_j_entries: 13
+  distinct_pyc_runs: 13
+  parse_errors: dict with 0 keys
+  partial_run_failures: dict with 1 keys
+    test_repros/round13_b1/n23_attr_store.pyc: legacy_v2: AttributeError: 'ASTGeneratorV2' object has no attribute 'stack'
+  run_failures: dict with 0 keys
+  runtime_seconds: 1.7
+  unmapped_examples: list len=10
+  unmapped_source_predicates: 519
+====================================================================================================
+COUNTS (aggregate)
+  b1_downgraded_from_b2_proved: 45
+  negative_witness_fallback_any: 81
+  negative_witness_fallback_same_form: 1
+  negative_witness_weak_only: 6
+  negative_witnesses: 91
+  open: 218
+  open_by_kind: {"isinstance_ast": 15, "opcode_eq": 203}
+  open_by_pattern_class: {"ast_marker_eq": 15, "ast_marker_in_set": 9, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 20, "mixed:opcode_eq,opcode_in_set": 59, "opcode_eq": 6, "opcode_in_named_set": 80, "opcode_in_set": 14}
+  open_guard_true_without_symbol_observed: 45
+  open_reason_flags: {"anchor_source_drift": 140, "guard_only_symbol_not_observed": 45, "negative_witness_missing": 5, "no_occurrence_in_J": 123, "predicate_false_at_site": 45, "trace_runtime_disagreement": 58}
+  open_reasons: {"guard_only_symbol_not_observed": 45, "negative_witness_missing": 5, "no_occurrence_in_J": 123, "predicate_false_at_site": 45}
+  open_with_partial_positive_occurrence: 50
+  pattern_class_counts: {"ast_marker_eq": 16, "ast_marker_in_set": 10, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 21, "mixed:opcode_eq,opcode_in_set": 86, "opcode_eq": 7, "opcode_in_named_set": 92, "opcode_in_set": 17}
+  positive_witnesses: 96
+  predicate_scope_counts: {"guard": 119, "member": 38, "mixed:guard,member": 107}
+  proved: 46
+  proved_by_kind: {"opcode_eq": 46}
+  proved_by_pattern_class: {"ast_marker_eq": 1, "ast_marker_in_set": 1, "mixed:ast_marker_eq,ast_marker_in_set": 1, "mixed:opcode_eq,opcode_in_set": 27, "opcode_eq": 1, "opcode_in_named_set": 12, "opcode_in_set": 3}
+  proved_guard_scope: 16
+  proved_guard_true_without_symbol_observed: 0
+  proved_if_weak_negative_accepted: 52
+  proved_strict: 46
+  proved_structural_negative_exemption: 0
+  proved_with_singleton_composition: 0
+  proved_with_some_stale_anchor: 0
+  rules_guard_true_symbol_never_observed: 45
+  rules_not_located: 0
+  rules_with_false_only_site: 45
+  rules_with_measured_true: 96
+  rules_with_site_reached_but_never_true: 45
+  rules_with_source_drift: 228
+  rules_with_symbol_observed: 51
+  rules_without_any_occurrence: 123
+  structural_negative_exemptions: []
+  total_rules: 264
+  trace_runtime: {"traced_rules_never_measured_true": 0, "measured_true_rules_not_in_traces": 482, "runs_with_measured_true_outside_traces": 13}
+====================================================================================================
+19 TARGET RULES
+----------------------------------------------------------------------------------------------------
+RULE RULE-e77fbe9ddbee  [STORE_GLOBAL] 
+  symbol='STORE_GLOBAL' scope=guard status=open
+  symbol_observed=False guard_only=True
+  reasons=['guard_only_symbol_not_observed']
+  notes=['weak_negative_available', 'structural_negative_same_anchor_diff_pyc', 'guard_true_without_symbol_observed', 'file_drifted_but_declared_anchor_resolved', 'b1_downgraded_from_b2_proved']
+  b1_downgrade: b2_status=proved reason=guard_only_symbol_not_observed
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23A(n23_sf_docstring.pyc)']
+  negative_selection=same_anchor_diff_pyc  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false structural_negative=True
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=0 false_at_true_guard=13 pyc_runs_with_true=0 evals_at_true_guard=13 symbol_observed=False
+  measurement: evals=100 true=13 false=87 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-840c719d57c6  [STORE_NAME] 
+  symbol='STORE_NAME' scope=guard status=proved
+  symbol_observed=True guard_only=False
+  reasons=[]
+  notes=['weak_negative_available', 'structural_negative_same_anchor_diff_pyc', 'file_drifted_but_declared_anchor_resolved']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23A(n23_sf_docstring.pyc)']
+  negative_selection=same_anchor_diff_pyc  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false structural_negative=True
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=10 false_at_true_guard=3 pyc_runs_with_true=10 evals_at_true_guard=13 symbol_observed=True
+  measurement: evals=107 true=13 false=94 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-6997aa6c7097  [STORE_SUBSCR] 
+  symbol='STORE_SUBSCR' scope=mixed:guard,member status=open
+  symbol_observed=False guard_only=True
+  reasons=['guard_only_symbol_not_observed']
+  notes=['guard_true_without_symbol_observed', 'file_drifted_but_declared_anchor_resolved', 'b1_downgraded_from_b2_proved']
+  b1_downgrade: b2_status=proved reason=guard_only_symbol_not_observed
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23D(n23_sf_for.pyc)']
+  negative_selection=any  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=core/cfg/region_ast_generator.py line=71730 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=12638 observed=type=str value='LOAD_NAME' result=false structural_negative=None
+  member_projection: true=0 false_at_true_guard=10 pyc_runs_with_true=0 evals_at_true_guard=10 symbol_observed=False
+  measurement: evals=93 true=10 false=83 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=10 false_only=3
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=10
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-e950c889b956  [_BIND_STORE_OPS] 
+  symbol='_BIND_STORE_OPS' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['predicate_false_at_site', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=1 true=0 false=1 errors=0 first_error=None
+  pyc_runs: reaching_site=1 with_true=0 false_only=1
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-60c852acef19  [_STORE_CHK] 
+  symbol='_STORE_CHK' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-1dd012303932  [_STORE_CHK_B56] 
+  symbol='_STORE_CHK_B56' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-31256e3fd90e  [_STORE_OPS_R2P02] 
+  symbol='_STORE_OPS_R2P02' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-ab1d4cc5ec5e  [_STORE_TYPES_R61] 
+  symbol='_STORE_TYPES_R61' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-572fd2eb12b9  [_STORE_TYPES_R61_chk] 
+  symbol='_STORE_TYPES_R61_chk' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-103bb62f62c8  [_frame_heads] 
+  symbol='_frame_heads' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-08253d92ea26  [_store_ops] 
+  symbol='_store_ops' scope=guard status=proved
+  symbol_observed=True guard_only=False
+  reasons=[]
+  notes=['file_drifted_but_declared_anchor_resolved']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23D(n23_sf_for.pyc)']
+  negative_selection=any  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=core/cfg/region_ast_generator.py line=77127 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=12479 observed=type=str value='LOAD_NAME' result=false structural_negative=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=52 true=9 false=43 errors=0 first_error=None
+  pyc_runs: reaching_site=11 with_true=9 false_only=2
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=9
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-e4ed34fb8c7f  [_store_ops_set] 
+  symbol='_store_ops_set' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-a8dffc095ffd  [attr] 
+  symbol='attr' scope=member status=open
+  symbol_observed=False guard_only=False
+  reasons=['predicate_false_at_site', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=1 true=0 false=1 errors=0 first_error=None
+  pyc_runs: reaching_site=1 with_true=0 false_only=1
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-b0bb824910b4  [return] 
+  symbol='return' scope=member status=open
+  symbol_observed=False guard_only=False
+  reasons=['predicate_false_at_site', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=2 true=0 false=2 errors=0 first_error=None
+  pyc_runs: reaching_site=1 with_true=0 false_only=1
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-bfc679b49338  [_B54_LOADISH_OPS] 
+  symbol='self._B54_LOADISH_OPS' scope=guard status=open
+  symbol_observed=False guard_only=False
+  reasons=['trace_runtime_disagreement', 'no_occurrence_in_J', 'anchor_source_drift']
+  notes=[]
+  witnesses: wp=[]
+              wn=[]
+  negative_selection=None  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=None line=None observed=None result=None entry=None
+  member_projection: true=None false_at_true_guard=None pyc_runs_with_true=None evals_at_true_guard=None symbol_observed=None
+  measurement: evals=0 true=0 false=0 errors=0 first_error=None
+  pyc_runs: reaching_site=0 with_true=0 false_only=0
+  semantic_domain: hosts=[] depths=[] entries=0
+  composition: singleton=False cooccurring=0
+----------------------------------------------------------------------------------------------------
+RULE RULE-87685c80e83d  [CACHE] 
+  symbol='CACHE' scope=mixed:guard,member status=open
+  symbol_observed=False guard_only=True
+  reasons=['guard_only_symbol_not_observed']
+  notes=['weak_negative_available', 'structural_negative_same_anchor_diff_pyc', 'guard_true_without_symbol_observed', 'file_drifted_but_declared_anchor_resolved', 'b1_downgraded_from_b2_proved']
+  b1_downgrade: b2_status=proved reason=guard_only_symbol_not_observed
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23A(n23_sf_docstring.pyc)']
+  negative_selection=same_anchor_diff_pyc  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/region_ast_generator.py line=69525 observed=type=str value='RESUME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=69525 observed=type=str value='LOAD_CONST' result=false structural_negative=True
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=69525 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=0 false_at_true_guard=13 pyc_runs_with_true=0 evals_at_true_guard=13 symbol_observed=False
+  measurement: evals=37 true=13 false=24 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-db3c378f2dad  [STORE_ATTR] 
+  symbol='STORE_ATTR' scope=mixed:guard,member status=proved
+  symbol_observed=True guard_only=False
+  reasons=[]
+  notes=['file_drifted_but_declared_anchor_resolved']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23D(n23_sf_for.pyc)']
+  negative_selection=any  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=core/cfg/region_ast_generator.py line=71730 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=12673 observed=type=str value='LOAD_NAME' result=false structural_negative=None
+  member_projection: true=1 false_at_true_guard=9 pyc_runs_with_true=1 evals_at_true_guard=10 symbol_observed=True
+  measurement: evals=86 true=10 false=76 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=10 false_only=3
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=10
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-5949b5021f68  [STORE_DEREF] 
+  symbol='STORE_DEREF' scope=guard status=open
+  symbol_observed=False guard_only=True
+  reasons=['guard_only_symbol_not_observed']
+  notes=['guard_true_without_symbol_observed', 'file_drifted_but_declared_anchor_resolved', 'b1_downgraded_from_b2_proved']
+  b1_downgrade: b2_status=proved reason=guard_only_symbol_not_observed
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23E(n23_bare_with.pyc)']
+  negative_selection=any  weak_negative_selection=None  weak_negative_witness=None
+  pos evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_analyzer.py line=16856 observed=type=str value='LOAD_NAME' result=false structural_negative=None
+  member_projection: true=0 false_at_true_guard=12 pyc_runs_with_true=0 evals_at_true_guard=12 symbol_observed=False
+  measurement: evals=102 true=12 false=90 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=12 false_only=1
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=12
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-4f50e56b6e25  [STORE_FAST] 
+  symbol='STORE_FAST' scope=mixed:guard,member status=proved
+  symbol_observed=True guard_only=False
+  reasons=[]
+  notes=['weak_negative_available', 'structural_negative_same_anchor_diff_pyc', 'file_drifted_but_declared_anchor_resolved']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=['JS-B1-N23A(n23_sf_docstring.pyc)']
+  negative_selection=same_anchor_diff_pyc  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='STORE_NAME' result=true entry=None
+  neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false structural_negative=True
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=71598 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=1 false_at_true_guard=12 pyc_runs_with_true=1 evals_at_true_guard=13 symbol_observed=True
+  measurement: evals=107 true=13 false=94 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+====================================================================================================
+3 CANARY RULES (true-bound; any false_only>0 is suspect)
+----------------------------------------------------------------------------------------------------
+RULE RULE-2b6f0dcd703d  [RETURN_VALUE] (declared anchor agv2:1895)
+  symbol='RETURN_VALUE' scope=mixed:guard,member status=open
+  symbol_observed=True guard_only=False
+  reasons=['negative_witness_missing', 'anchor_source_drift']
+  notes=['weak_negative_available', 'structural_negative_exemption_registered_not_applied']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=[]
+  negative_selection=None  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/region_analyzer.py line=39715 observed=type=str value='RETURN_VALUE' result=true entry=None
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=74589 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=11 false_at_true_guard=1 pyc_runs_with_true=11 evals_at_true_guard=12 symbol_observed=True
+  measurement: evals=36 true=23 false=13 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-e7701666d7b5  [RESUME] (declared anchor agv2:2680)
+  symbol='RESUME' scope=mixed:guard,member status=open
+  symbol_observed=True guard_only=False
+  reasons=['negative_witness_missing', 'anchor_source_drift']
+  notes=['weak_negative_available', 'structural_negative_exemption_registered_not_applied']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=[]
+  negative_selection=None  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/cfg_builder.py line=206 observed=type=str value='RESUME' result=true entry=None
+  weak neg evidence: file=core/cfg/region_ast_generator.py line=50436 observed=type=str value='LOAD_CONST' result=false
+  member_projection: true=1 false_at_true_guard=1 pyc_runs_with_true=1 evals_at_true_guard=2 symbol_observed=True
+  measurement: evals=38 true=25 false=13 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+----------------------------------------------------------------------------------------------------
+RULE RULE-ed5bec7d7a05  [LOAD_CONST] (declared anchor agv2:1080)
+  symbol='LOAD_CONST' scope=mixed:guard,member status=open
+  symbol_observed=True guard_only=False
+  reasons=['negative_witness_missing', 'anchor_source_drift']
+  notes=['weak_negative_available', 'structural_negative_exemption_registered_not_applied']
+  witnesses: wp=['JS-B1-N23F(n23_annot_params.pyc)']
+              wn=[]
+  negative_selection=None  weak_negative_selection=any  weak_negative_witness=JS-B1-N23A
+  pos evidence: file=core/cfg/ast_generator_v2.py line=1080 observed=type=str value='LOAD_CONST' result=true entry=None
+  weak neg evidence: file=core/cfg/ast_generator_v2.py line=24611 observed=type=str value='RETURN_VALUE' result=false
+  member_projection: true=13 false_at_true_guard=1 pyc_runs_with_true=11 evals_at_true_guard=14 symbol_observed=True
+  measurement: evals=44 true=15 false=29 errors=0 first_error=None
+  pyc_runs: reaching_site=13 with_true=13 false_only=0
+  semantic_domain: hosts=['function-body', 'module-level', 'nested-func-body'] depths=['d1', 'd2'] entries=13
+  composition: singleton=False cooccurring=28
+====================================================================================================
+G4_CHECK_REHEARSAL SUMMARY
+  anchor_orphans: list len=23 first3=['RULE-cd714078ea23', 'RULE-0062e270c4a1', 'RULE-2675d342ef0c']
+  coverage_evaluable: True
+  domain_errors: list len=0 first3=[]
+  empty_cov: 82
+  empty_cov_rules: list len=82 first3=['RULE-010c1b2cf1d7', 'RULE-0453cb2cf048', 'RULE-048e69dc7408']
+  g4: FAIL
+  manifest_rules: 344
+  manifest_sha256: 3fb894e0ec7afa621339e68e62848d6d950b8ef7c884c3b3797c55561235d635
+  not_ready_proved: 0
+  note: REHEARSAL ONLY: rule_manifest.check() executed in-process against the candidate manifest. This is a projection, not a G4 PASS.
+  open: 298
+  orphan_rules: list len=80 first3=['RULE-eb29ec1ad01a', 'RULE-1b5b4d7115d9', 'RULE-eed79a22277c']
+  proved: 46
+  ready_proved: 46
+  reason: mapping_or_proof_gap
+  tested_only: 0
+  tool: rule_manifest
+  total_rules: 264
+  universe_sha256: 00a235f224eb06793a9804dbfdc8487c9d93e24d7595289b0c61bbb0f64a3ec7
+  unmapped_anchors: list len=0 first3=[]
+  version: 1.0.0
+  witness_errors: list len=0 first3=[]

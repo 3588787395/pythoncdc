@@ -1,0 +1,241 @@
+{
+ "rule_id": "RULE-a6c5590d7e93",
+ "status": "open",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "opcode_in_named_set",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "guard",
+ "guard": {
+  "kind": "in_name",
+  "members": null,
+  "name": "_BIND_UNPACK_OPS",
+  "member_count": null,
+  "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+ },
+ "member_projection": null,
+ "symbol_observed": false,
+ "guard_only": false,
+ "symbol": "_BIND_UNPACK_OPS",
+ "pattern": "_ins.opname in _BIND_UNPACK_OPS",
+ "anchor": "core/cfg/region_analyzer.py:16990",
+ "anchors": [
+  "core/cfg/region_analyzer.py:16990"
+ ],
+ "proof": null,
+ "witnesses": {
+  "positive": [],
+  "negative": []
+ },
+ "witness_evidence": {
+  "positive": null,
+  "negative": null,
+  "negative_selection": null,
+  "weak_negative": null,
+  "weak_negative_selection": null,
+  "weak_negative_witness": null
+ },
+ "composition": [],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 0,
+  "note": "empty: this rule was never measured true, so it has no occurrence to co-occur in"
+ },
+ "semantic_domain": {
+  "hosts": [],
+  "depths": [],
+  "entries": 0,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [
+  {
+   "code": "predicate_false_at_site",
+   "text": "the anchor executes but the predicate never evaluates true at any executed occurrence in J"
+  },
+  {
+   "code": "anchor_source_drift",
+   "text": "the universe source_sha256 for this rule's file no longer matches the tree"
+  }
+ ],
+ "notes": [],
+ "measurement": {
+  "predicate_evaluations": 1,
+  "true_evaluations": 0,
+  "false_evaluations": 1,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 1,
+  "pyc_runs_with_true": 0,
+  "pyc_runs_false_only": 1,
+  "trace_hit_entries": 0,
+  "anchors_located": 1,
+  "anchors_declared": 1
+ },
+ "source_drift_files": [
+  "core/cfg/region_analyzer.py"
+ ]
+}
+
+{
+ "rule_id": "RULE-e255ab564575",
+ "status": "open",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "ast_marker_eq",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "member",
+ "guard": null,
+ "member_projection": null,
+ "symbol_observed": true,
+ "guard_only": false,
+ "symbol": "subscr",
+ "pattern": "kind == 'subscr'",
+ "anchor": "core/cfg/region_ast_generator.py:53656",
+ "anchors": [
+  "core/cfg/region_ast_generator.py:53656"
+ ],
+ "proof": {
+  "proof_id": "d64db5ad3c0109d6afeb65e9bf3be7f5700d2dd9be4b5c7818f6801ea72fda7f",
+  "checker_version": "rule_proof_check/1.2.0",
+  "definition_version": "G4 proof theory v1.1 (draft, pending review; guard-scope predicates and separate IR-marker kinds)",
+  "definition_doc": "fresh/gate_g4/G4_PROOF_THEORY.md",
+  "hash_input_format": "rule_id|anchor|occurrence_id|predicate_kind|observed_value|expected_value",
+  "hash_input": "RULE-e255ab564575|core/cfg/region_ast_generator.py:53656|JS-B1-N23G|core/cfg/region_ast_generator.py:53656|Module.body[45].body[323].body[9].test|_build_boolop_augassign_target@640|ast_marker_eq|type=str value='subscr'|== 'subscr'",
+  "rule_id": "RULE-e255ab564575",
+  "anchor": "core/cfg/region_ast_generator.py:53656",
+  "occurrence_id": "JS-B1-N23G|core/cfg/region_ast_generator.py:53656|Module.body[45].body[323].body[9].test|_build_boolop_augassign_target@640",
+  "predicate_kind": "opcode_eq",
+  "predicate_class": "ast_marker_eq",
+  "predicate_scope": "member",
+  "observed_value": "type=str value='subscr'",
+  "expected_value": "== 'subscr'",
+  "review": null
+ },
+ "witnesses": {
+  "positive": [
+   "JS-B1-N23G"
+  ],
+  "negative": []
+ },
+ "witness_evidence": {
+  "positive": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 53656,
+   "ast_path": "Module.body[45].body[323].body[9].test",
+   "code_object": "_build_boolop_augassign_target",
+   "code_firstlineno": 53596,
+   "bytecode_offset": 640,
+   "predicate": "kind == 'subscr'",
+   "predicate_result": "true",
+   "observed_value": "type=str value='subscr'",
+   "expected_value": "== 'subscr'",
+   "pattern_class": "ast_marker_eq",
+   "predicate_scope": "member",
+   "guard_observed": "n/a"
+  },
+  "negative": null,
+  "negative_selection": null,
+  "weak_negative": null,
+  "weak_negative_selection": null,
+  "weak_negative_witness": null
+ },
+ "composition": [
+  "RULE-024eec8796c0",
+  "RULE-08253d92ea26",
+  "RULE-0a90b5f5e8b8",
+  "RULE-0bc203be8823",
+  "RULE-196b1a690257",
+  "RULE-1c5bd7459d99",
+  "RULE-1cc646c0abf8",
+  "RULE-1e003061d4c8",
+  "RULE-27a804e8b6d4",
+  "RULE-2b6f0dcd703d",
+  "RULE-2bf554c6c857",
+  "RULE-36b866e54d2d",
+  "RULE-42f29a149eb0",
+  "RULE-440f9734bda7",
+  "RULE-4f466f58c93b",
+  "RULE-4f50e56b6e25",
+  "RULE-5949b5021f68",
+  "RULE-5c77bbf0e71c",
+  "RULE-5f8a4ca1dd8a",
+  "RULE-6298a556d93d",
+  "RULE-639e08245c2d",
+  "RULE-65d0c6a7041f",
+  "RULE-6997aa6c7097",
+  "RULE-6b8f5b50d608",
+  "RULE-6cc7b6a37fd5",
+  "RULE-7b77c2cf0766",
+  "RULE-7df22d51327b",
+  "RULE-82c488227b63",
+  "RULE-840c719d57c6",
+  "RULE-87685c80e83d",
+  "RULE-8b94fea81548",
+  "RULE-91fb081bff4f",
+  "RULE-98b883edeb9e",
+  "RULE-9b74da19b3e2",
+  "RULE-ad72612cf9bc",
+  "RULE-b22050c30f8a",
+  "RULE-b620fe7fb512",
+  "RULE-b69ca81e4ad0",
+  "RULE-b925e75b3739",
+  "RULE-baa4d7477cbf",
+  "RULE-c98f168972bc",
+  "RULE-c9f171fc7b4e",
+  "RULE-ca882883938d",
+  "RULE-ce152a6f07db",
+  "RULE-d5f661567cc1",
+  "RULE-db3c378f2dad",
+  "RULE-e2b9a18ee598",
+  "RULE-e4b8c89061ce",
+  "RULE-e7701666d7b5",
+  "RULE-e77fbe9ddbee",
+  "RULE-ed5bec7d7a05",
+  "RULE-ee56c630c4f5",
+  "RULE-f6c6f0b4e302",
+  "RULE-fb2128aef395",
+  "RULE-fc3e33db273c"
+ ],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 55
+ },
+ "semantic_domain": {
+  "hosts": [
+   "function-body"
+  ],
+  "depths": [
+   "d1"
+  ],
+  "entries": 1,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [
+  {
+   "code": "negative_witness_missing",
+   "text": "positive occurrence measured, but no other J entry reaches the site with a strictly false predicate"
+  },
+  {
+   "code": "anchor_source_drift",
+   "text": "the universe source_sha256 for this rule's file no longer matches the tree"
+  }
+ ],
+ "notes": [],
+ "measurement": {
+  "predicate_evaluations": 1,
+  "true_evaluations": 1,
+  "false_evaluations": 0,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 1,
+  "pyc_runs_with_true": 1,
+  "pyc_runs_false_only": 0,
+  "trace_hit_entries": 0,
+  "anchors_located": 1,
+  "anchors_declared": 1
+ },
+ "source_drift_files": [
+  "core/cfg/region_ast_generator.py"
+ ]
+}
+

@@ -1,0 +1,1242 @@
+== full v5 records ==
+
+---- RULE-e4ed34fb8c7f ----
+{
+ "rule_id": "RULE-e4ed34fb8c7f",
+ "status": "proved",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "opcode_in_named_set",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "guard",
+ "guard": {
+  "kind": "in_name",
+  "members": null,
+  "name": "_store_ops_set",
+  "member_count": null,
+  "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+ },
+ "member_projection": null,
+ "symbol_observed": true,
+ "guard_only": false,
+ "symbol": "_store_ops_set",
+ "pattern": "i.opname in _store_ops_set",
+ "anchor": "core/cfg/region_ast_generator.py:55614",
+ "anchors": [
+  "core/cfg/region_ast_generator.py:55614"
+ ],
+ "proof": {
+  "proof_id": "2ffa9d3663ad773088cd601b76b18ec04ea1d01421dc3735585413851c644f91",
+  "checker_version": "rule_proof_check/1.2.0",
+  "definition_version": "G4 proof theory v1.1 (draft, pending review; guard-scope predicates and separate IR-marker kinds)",
+  "definition_doc": "fresh/gate_g4/G4_PROOF_THEORY.md",
+  "hash_input_format": "rule_id|anchor|occurrence_id|predicate_kind|observed_value|expected_value",
+  "hash_input": "RULE-e4ed34fb8c7f|core/cfg/region_ast_generator.py:55614|JS-CONTINUE-023|core/cfg/region_ast_generator.py:55614|Module.body[45].body[329].body[16].body[4].body[1].body[7].body[0].orelse[1].body[0].test|_generate_boolop_impl@16958|opcode_in_named_set|type=str value='STORE_FAST'|in _store_ops_set",
+  "rule_id": "RULE-e4ed34fb8c7f",
+  "anchor": "core/cfg/region_ast_generator.py:55614",
+  "occurrence_id": "JS-CONTINUE-023|core/cfg/region_ast_generator.py:55614|Module.body[45].body[329].body[16].body[4].body[1].body[7].body[0].orelse[1].body[0].test|_generate_boolop_impl@16958",
+  "predicate_kind": "opcode_eq",
+  "predicate_class": "opcode_in_named_set",
+  "predicate_scope": "guard",
+  "observed_value": "type=str value='STORE_FAST'",
+  "expected_value": "in _store_ops_set",
+  "review": null
+ },
+ "witnesses": {
+  "positive": [
+   "JS-CONTINUE-023"
+  ],
+  "negative": [
+   "JS-B1-N23R2A"
+  ]
+ },
+ "witness_evidence": {
+  "positive": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 55614,
+   "ast_path": "Module.body[45].body[329].body[16].body[4].body[1].body[7].body[0].orelse[1].body[0].test",
+   "code_object": "_generate_boolop_impl",
+   "code_firstlineno": 54217,
+   "bytecode_offset": 16958,
+   "predicate": "i.opname in _store_ops_set",
+   "predicate_result": "true",
+   "observed_value": "type=str value='STORE_FAST'",
+   "expected_value": "in _store_ops_set",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of__store_ops_set"
+  },
+  "negative": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 55614,
+   "ast_path": "Module.body[45].body[329].body[16].body[4].body[1].body[7].body[0].orelse[1].body[0].test",
+   "code_object": "_generate_boolop_impl",
+   "code_firstlineno": 54217,
+   "bytecode_offset": 16958,
+   "predicate": "i.opname in _store_ops_set",
+   "predicate_result": "false",
+   "observed_value": "type=str value='LOAD_FAST'",
+   "expected_value": "in _store_ops_set",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of__store_ops_set",
+   "selection": "same_anchor_diff_pyc",
+   "structural_negative": true,
+   "note": "structural counterexample: same declared anchor, different J pyc, measured false there"
+  },
+  "negative_selection": "same_anchor_diff_pyc",
+  "weak_negative": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 55614,
+   "ast_path": "Module.body[45].body[329].body[16].body[4].body[1].body[7].body[0].orelse[1].body[0].test",
+   "code_object": "_generate_boolop_impl",
+   "code_firstlineno": 54217,
+   "bytecode_offset": 16958,
+   "predicate": "i.opname in _store_ops_set",
+   "predicate_result": "false",
+   "observed_value": "type=str value='LOAD_FAST'",
+   "expected_value": "in _store_ops_set",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of__store_ops_set",
+   "selection": "any",
+   "weak": true
+  },
+  "weak_negative_selection": "any",
+  "weak_negative_witness": "JS-B1-N23R2A"
+ },
+ "composition": [
+  "RULE-024eec8796c0",
+  "RULE-08253d92ea26",
+  "RULE-0a90b5f5e8b8",
+  "RULE-0bc203be8823",
+  "RULE-0d5745aff97f",
+  "RULE-13717a803b59",
+  "RULE-1697a8034153",
+  "RULE-179dc43c132e",
+  "RULE-1878e60bd4d8",
+  "RULE-196b1a690257",
+  "RULE-1c5bd7459d99",
+  "RULE-1cc646c0abf8",
+  "RULE-1d846db421cb",
+  "RULE-1e003061d4c8",
+  "RULE-1e0c4e62df68",
+  "RULE-1e432e03c581",
+  "RULE-1fbb15a6c511",
+  "RULE-2094aadb18ae",
+  "RULE-25d355bb7170",
+  "RULE-25d544c1c674",
+  "RULE-27a804e8b6d4",
+  "RULE-283295c10680",
+  "RULE-2867cfacad71",
+  "RULE-2b6f0dcd703d",
+  "RULE-2bf554c6c857",
+  "RULE-2e7c9c3aff1d",
+  "RULE-3377237f485a",
+  "RULE-36b866e54d2d",
+  "RULE-3cbd1d8b26ed",
+  "RULE-40fc41771b05",
+  "RULE-42045b244e8a",
+  "RULE-42f29a149eb0",
+  "RULE-440f9734bda7",
+  "RULE-47e4761e4e75",
+  "RULE-4f466f58c93b",
+  "RULE-4f50e56b6e25",
+  "RULE-54d5dbec5ba5",
+  "RULE-5949b5021f68",
+  "RULE-5987163c79c9",
+  "RULE-5bcc0f9aeee1",
+  "RULE-5c77bbf0e71c",
+  "RULE-5f8a4ca1dd8a",
+  "RULE-60c852acef19",
+  "RULE-622c8e8c23c3",
+  "RULE-6298a556d93d",
+  "RULE-639e08245c2d",
+  "RULE-65ae585afb49",
+  "RULE-65d0c6a7041f",
+  "RULE-6997aa6c7097",
+  "RULE-6b8f5b50d608",
+  "RULE-6ba73a20adfb",
+  "RULE-6cc7b6a37fd5",
+  "RULE-742f21c6e6fd",
+  "RULE-75ad9c36dc4f",
+  "RULE-762ec4ca09c6",
+  "RULE-7a11f6c64d43",
+  "RULE-7b77c2cf0766",
+  "RULE-7ccfdf2f5d77",
+  "RULE-7df22d51327b",
+  "RULE-7fcb7866d362",
+  "RULE-82c488227b63",
+  "RULE-840c719d57c6",
+  "RULE-8682ef6f302e",
+  "RULE-86daf22a5979",
+  "RULE-87685c80e83d",
+  "RULE-8b94fea81548",
+  "RULE-8f02f7727b77",
+  "RULE-8f45c46c49c8",
+  "RULE-91fb081bff4f",
+  "RULE-957a182cb7df",
+  "RULE-95d96f9d9ce7",
+  "RULE-97b50507320e",
+  "RULE-98b883edeb9e",
+  "RULE-99ab9aad2a2c",
+  "RULE-99dc92f198c0",
+  "RULE-9b4f09e19147",
+  "RULE-9b74da19b3e2",
+  "RULE-9e8bd68b217b",
+  "RULE-a8e97bf40566",
+  "RULE-a9286cc1210f",
+  "RULE-ac8a3b6c0422",
+  "RULE-acd82c4f054a",
+  "RULE-ad72612cf9bc",
+  "RULE-b22050c30f8a",
+  "RULE-b2dbd3006a9c",
+  "RULE-b620fe7fb512",
+  "RULE-b69ca81e4ad0",
+  "RULE-b8c8ba46b225",
+  "RULE-b925e75b3739",
+  "RULE-baa4d7477cbf",
+  "RULE-bcec04aa5657",
+  "RULE-bec104303a53",
+  "RULE-c049db02aa22",
+  "RULE-c651947b4a7f",
+  "RULE-c98f168972bc",
+  "RULE-c9f171fc7b4e",
+  "RULE-ca882883938d",
+  "RULE-cd4e5732bb8e",
+  "RULE-ce152a6f07db",
+  "RULE-d56a61810c11",
+  "RULE-d5f661567cc1",
+  "RULE-d78aa5f8e245",
+  "RULE-db3c378f2dad",
+  "RULE-e2b9a18ee598",
+  "RULE-e4724bdefdf7",
+  "RULE-e4b8c89061ce",
+  "RULE-e7701666d7b5",
+  "RULE-e77fbe9ddbee",
+  "RULE-e93ac2ac69cb",
+  "RULE-ed5bec7d7a05",
+  "RULE-ee56c630c4f5",
+  "RULE-eeea2c7f417b",
+  "RULE-f0656a72bef3",
+  "RULE-f4448d93ade8",
+  "RULE-f6c6f0b4e302",
+  "RULE-f8be30521213",
+  "RULE-fb2128aef395",
+  "RULE-fb5ebb550ab4",
+  "RULE-fc3e33db273c"
+ ],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 119
+ },
+ "semantic_domain": {
+  "hosts": [
+   "assign-rhs",
+   "boolop-operand",
+   "call-arg",
+   "comprehension-for",
+   "comprehension-if",
+   "condition-expr",
+   "else-arm",
+   "except-handler",
+   "function-body",
+   "if-arm",
+   "loop-body",
+   "match-case-body",
+   "module-level",
+   "return-value-expr",
+   "subscript-index",
+   "try-body",
+   "with-body"
+  ],
+  "depths": [
+   "d1",
+   "d1 单层",
+   "d2 双层",
+   "d3plus 三层及以上"
+  ],
+  "entries": 80,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [],
+ "notes": [
+  "weak_negative_available",
+  "structural_negative_same_anchor_diff_pyc",
+  "file_drifted_but_declared_anchor_resolved"
+ ],
+ "measurement": {
+  "predicate_evaluations": 13,
+  "true_evaluations": 8,
+  "false_evaluations": 5,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 6,
+  "pyc_runs_with_true": 6,
+  "pyc_runs_false_only": 0,
+  "trace_hit_entries": 78,
+  "anchors_located": 1,
+  "anchors_declared": 1
+ },
+ "source_drift_files": [
+  "core/cfg/region_ast_generator.py"
+ ]
+}
+
+---- RULE-db3c378f2dad ----
+{
+ "rule_id": "RULE-db3c378f2dad",
+ "status": "proved",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "mixed:opcode_eq,opcode_in_set",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "mixed:guard,member",
+ "guard": {
+  "kind": "in_literal",
+  "members": [
+   "STORE_FAST",
+   "STORE_NAME",
+   "STORE_GLOBAL",
+   "STORE_DEREF",
+   "STORE_SUBSCR",
+   "STORE_ATTR"
+  ],
+  "name": null,
+  "member_count": 6,
+  "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+ },
+ "member_projection": {
+  "predicate": "block.instructions[j].opname == 'STORE_ATTR'",
+  "evaluations_at_true_guard": 182,
+  "true": 1,
+  "false_at_true_guard": 181,
+  "pyc_runs_with_true": 1,
+  "symbol_observed": true,
+  "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+ },
+ "symbol_observed": true,
+ "guard_only": false,
+ "symbol": "STORE_ATTR",
+ "pattern": "opname == 'STORE_ATTR'",
+ "anchor": "core/cfg/ast_generator_v2.py:1056",
+ "anchors": [
+  "core/cfg/ast_generator_v2.py:1056",
+  "core/cfg/ast_generator_v2.py:6991",
+  "core/cfg/ast_generator_v2.py:18219",
+  "core/cfg/ast_generator_v2.py:25957",
+  "core/cfg/comprehension_generator.py:347",
+  "core/cfg/comprehension_generator.py:573",
+  "core/cfg/comprehension_generator.py:610",
+  "core/cfg/comprehension_generator.py:1106",
+  "core/cfg/region_analyzer.py:16884",
+  "core/cfg/region_analyzer.py:22279",
+  "core/cfg/region_analyzer.py:22691",
+  "core/cfg/region_analyzer.py:22793",
+  "core/cfg/region_analyzer.py:22801",
+  "core/cfg/region_analyzer.py:23701",
+  "core/cfg/region_analyzer.py:27430",
+  "core/cfg/region_analyzer.py:27645",
+  "core/cfg/region_analyzer.py:34692",
+  "core/cfg/region_ast_generator.py:1619",
+  "core/cfg/region_ast_generator.py:6146",
+  "core/cfg/region_ast_generator.py:6722",
+  "core/cfg/region_ast_generator.py:7972",
+  "core/cfg/region_ast_generator.py:8615",
+  "core/cfg/region_ast_generator.py:9734",
+  "core/cfg/region_ast_generator.py:10438",
+  "core/cfg/region_ast_generator.py:10783",
+  "core/cfg/region_ast_generator.py:10837",
+  "core/cfg/region_ast_generator.py:10894",
+  "core/cfg/region_ast_generator.py:12673",
+  "core/cfg/region_ast_generator.py:12805",
+  "core/cfg/region_ast_generator.py:16239",
+  "core/cfg/region_ast_generator.py:17278",
+  "core/cfg/region_ast_generator.py:18791",
+  "core/cfg/region_ast_generator.py:24071",
+  "core/cfg/region_ast_generator.py:24130",
+  "core/cfg/region_ast_generator.py:24297",
+  "core/cfg/region_ast_generator.py:44490",
+  "core/cfg/region_ast_generator.py:44561",
+  "core/cfg/region_ast_generator.py:45367",
+  "core/cfg/region_ast_generator.py:46750",
+  "core/cfg/region_ast_generator.py:48575",
+  "core/cfg/region_ast_generator.py:49285",
+  "core/cfg/region_ast_generator.py:53776",
+  "core/cfg/region_ast_generator.py:54665",
+  "core/cfg/region_ast_generator.py:54761",
+  "core/cfg/region_ast_generator.py:55662",
+  "core/cfg/region_ast_generator.py:59003",
+  "core/cfg/region_ast_generator.py:59119",
+  "core/cfg/region_ast_generator.py:61696",
+  "core/cfg/region_ast_generator.py:64824",
+  "core/cfg/region_ast_generator.py:65217",
+  "core/cfg/region_ast_generator.py:66255",
+  "core/cfg/region_ast_generator.py:67680",
+  "core/cfg/region_ast_generator.py:70696",
+  "core/cfg/region_ast_generator.py:71179",
+  "core/cfg/region_ast_generator.py:71427",
+  "core/cfg/region_ast_generator.py:71730",
+  "core/cfg/region_ast_generator.py:72212",
+  "core/cfg/region_ast_generator.py:72232",
+  "core/cfg/region_ast_generator.py:73112",
+  "core/cfg/region_ast_generator.py:74954",
+  "core/cfg/region_ast_generator.py:75040",
+  "core/cfg/region_ast_generator.py:76041",
+  "core/cfg/region_ast_generator.py:76223",
+  "core/cfg/region_ast_generator.py:76585",
+  "core/cfg/region_ast_generator.py:76915",
+  "core/cfg/region_ast_generator.py:77536",
+  "core/cfg/region_ast_generator.py:78017",
+  "core/cfg/structured_analyzer.py:5464",
+  "core/cfg/structured_analyzer.py:5546",
+  "core/cfg/structured_analyzer.py:5664",
+  "core/cfg/structured_analyzer.py:5814",
+  "core/cfg/structured_analyzer.py:7088"
+ ],
+ "proof": {
+  "proof_id": "d1d6cf308bdb358711978c983f8c845a1896b2b9336036ac3d58b25527f20fde",
+  "checker_version": "rule_proof_check/1.2.0",
+  "definition_version": "G4 proof theory v1.1 (draft, pending review; guard-scope predicates and separate IR-marker kinds)",
+  "definition_doc": "fresh/gate_g4/G4_PROOF_THEORY.md",
+  "hash_input_format": "rule_id|anchor|occurrence_id|predicate_kind|observed_value|expected_value",
+  "hash_input": "RULE-db3c378f2dad|core/cfg/ast_generator_v2.py:1056|JS-AUGASSIGN-021|core/cfg/region_ast_generator.py:71730|Module.body[45].body[407].body[48].body[1].body[0].test|_generate_block_statements_body@24766|mixed:opcode_eq,opcode_in_set|type=str value='STORE_NAME'|in ('STORE_FAST', 'STORE_NAME', 'STORE_GLOBAL', 'STORE_DEREF', 'STORE_SUBSCR', 'STORE_ATTR')",
+  "rule_id": "RULE-db3c378f2dad",
+  "anchor": "core/cfg/ast_generator_v2.py:1056",
+  "occurrence_id": "JS-AUGASSIGN-021|core/cfg/region_ast_generator.py:71730|Module.body[45].body[407].body[48].body[1].body[0].test|_generate_block_statements_body@24766",
+  "predicate_kind": "opcode_eq",
+  "predicate_class": "mixed:opcode_eq,opcode_in_set",
+  "predicate_scope": "mixed:guard,member",
+  "observed_value": "type=str value='STORE_NAME'",
+  "expected_value": "in ('STORE_FAST', 'STORE_NAME', 'STORE_GLOBAL', 'STORE_DEREF', 'STORE_SUBSCR', 'STORE_ATTR')",
+  "review": null
+ },
+ "witnesses": {
+  "positive": [
+   "JS-AUGASSIGN-021"
+  ],
+  "negative": [
+   "JS-B1-N23D"
+  ]
+ },
+ "witness_evidence": {
+  "positive": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 71730,
+   "ast_path": "Module.body[45].body[407].body[48].body[1].body[0].test",
+   "code_object": "_generate_block_statements_body",
+   "code_firstlineno": 70303,
+   "bytecode_offset": 24766,
+   "predicate": "_instr.opname in ('STORE_FAST', 'STORE_NAME', 'STORE_GLOBAL', 'STORE_DEREF', 'STORE_SUBSCR', 'STORE_ATTR')",
+   "predicate_result": "true",
+   "observed_value": "type=str value='STORE_NAME'",
+   "expected_value": "in ('STORE_FAST', 'STORE_NAME', 'STORE_GLOBAL', 'STORE_DEREF', 'STORE_SUBSCR', 'STORE_ATTR')",
+   "pattern_class": "opcode_in_set",
+   "predicate_scope": "guard",
+   "guard_observed": "matched_member='STORE_NAME'",
+   "member_projection": {
+    "predicate": "_instr.opname == 'STORE_ATTR'",
+    "result": false,
+    "note": "diagnostic only: this projection never decides predicate truth; under b1 counting the rule-level symbol_observed it feeds additionally gates proved (checker 1.2.0, adjudication 2)"
+   }
+  },
+  "negative": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 12673,
+   "ast_path": "Module.body[45].body[85].body[10].body[8].test",
+   "code_object": "_loop_extract_for_iter_pre_stmts",
+   "code_firstlineno": 12416,
+   "bytecode_offset": 3220,
+   "predicate": "_instr.opname == 'STORE_ATTR'",
+   "predicate_result": "false",
+   "observed_value": "type=str value='LOAD_NAME'",
+   "expected_value": "== 'STORE_ATTR'",
+   "pattern_class": "opcode_eq",
+   "predicate_scope": "member",
+   "guard_observed": "n/a",
+   "selection": "any"
+  },
+  "negative_selection": "any",
+  "weak_negative": null,
+  "weak_negative_selection": null,
+  "weak_negative_witness": null
+ },
+ "composition": [
+  "RULE-024eec8796c0",
+  "RULE-08253d92ea26",
+  "RULE-0a90b5f5e8b8",
+  "RULE-0bc203be8823",
+  "RULE-1697a8034153",
+  "RULE-1878e60bd4d8",
+  "RULE-196b1a690257",
+  "RULE-1c5bd7459d99",
+  "RULE-1cc646c0abf8",
+  "RULE-1e003061d4c8",
+  "RULE-1e432e03c581",
+  "RULE-2094aadb18ae",
+  "RULE-27a804e8b6d4",
+  "RULE-2b6f0dcd703d",
+  "RULE-2bf554c6c857",
+  "RULE-42f29a149eb0",
+  "RULE-440f9734bda7",
+  "RULE-4f466f58c93b",
+  "RULE-4f50e56b6e25",
+  "RULE-5949b5021f68",
+  "RULE-5bcc0f9aeee1",
+  "RULE-5c77bbf0e71c",
+  "RULE-5f8a4ca1dd8a",
+  "RULE-622c8e8c23c3",
+  "RULE-6298a556d93d",
+  "RULE-639e08245c2d",
+  "RULE-65d0c6a7041f",
+  "RULE-6997aa6c7097",
+  "RULE-6b8f5b50d608",
+  "RULE-6cc7b6a37fd5",
+  "RULE-742f21c6e6fd",
+  "RULE-7a11f6c64d43",
+  "RULE-7b77c2cf0766",
+  "RULE-840c719d57c6",
+  "RULE-87685c80e83d",
+  "RULE-8b94fea81548",
+  "RULE-91fb081bff4f",
+  "RULE-95d96f9d9ce7",
+  "RULE-97b50507320e",
+  "RULE-98b883edeb9e",
+  "RULE-9b74da19b3e2",
+  "RULE-ad72612cf9bc",
+  "RULE-b22050c30f8a",
+  "RULE-b2dbd3006a9c",
+  "RULE-b620fe7fb512",
+  "RULE-b69ca81e4ad0",
+  "RULE-b925e75b3739",
+  "RULE-baa4d7477cbf",
+  "RULE-c98f168972bc",
+  "RULE-ca882883938d",
+  "RULE-cd4e5732bb8e",
+  "RULE-ce152a6f07db",
+  "RULE-d56a61810c11",
+  "RULE-d5f661567cc1",
+  "RULE-e2b9a18ee598",
+  "RULE-e4b8c89061ce",
+  "RULE-e7701666d7b5",
+  "RULE-e77fbe9ddbee",
+  "RULE-ed5bec7d7a05",
+  "RULE-ee56c630c4f5",
+  "RULE-eeea2c7f417b",
+  "RULE-f6c6f0b4e302",
+  "RULE-fb2128aef395",
+  "RULE-fc3e33db273c"
+ ],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 64
+ },
+ "semantic_domain": {
+  "hosts": [
+   "annotation-context",
+   "assign-rhs",
+   "async-func-body",
+   "await-operand",
+   "binop-operand",
+   "boolop-operand",
+   "call-arg",
+   "class-body",
+   "comprehension-for",
+   "comprehension-if",
+   "comprehension-scope",
+   "condition-expr",
+   "decorator-expr",
+   "default-arg",
+   "dict-literal",
+   "elif-arm",
+   "else-arm",
+   "else-of-try",
+   "except-handler",
+   "f-string-format",
+   "finally-body",
+   "function-body",
+   "generator-func-body",
+   "if-arm",
+   "lambda-body",
+   "list-literal",
+   "loop-body",
+   "loop-else",
+   "match-case-body",
+   "match-guard",
+   "match-subject",
+   "module-level",
+   "nested-func-body",
+   "pattern-capture",
+   "pattern-class",
+   "pattern-mapping",
+   "pattern-or",
+   "pattern-sequence",
+   "pattern-star",
+   "pattern-value",
+   "return-value-expr",
+   "slice-bounds",
+   "starred-operand",
+   "subscript-index",
+   "try-body",
+   "tuple-literal",
+   "with-body",
+   "with-item"
+  ],
+  "depths": [
+   "d1",
+   "d1 单层",
+   "d2",
+   "d2 双层",
+   "d3plus 三层及以上"
+  ],
+  "entries": 1606,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [],
+ "notes": [
+  "file_drifted_but_declared_anchor_resolved"
+ ],
+ "measurement": {
+  "predicate_evaluations": 871,
+  "true_evaluations": 182,
+  "false_evaluations": 689,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 184,
+  "pyc_runs_with_true": 181,
+  "pyc_runs_false_only": 3,
+  "trace_hit_entries": 1556,
+  "anchors_located": 72,
+  "anchors_declared": 72
+ },
+ "source_drift_files": [
+  "core/cfg/ast_generator_v2.py",
+  "core/cfg/region_analyzer.py",
+  "core/cfg/region_ast_generator.py"
+ ]
+}
+
+---- RULE-60c852acef19 ----
+{
+ "rule_id": "RULE-60c852acef19",
+ "status": "proved",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "opcode_in_named_set",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "guard",
+ "guard": {
+  "kind": "in_name",
+  "members": null,
+  "name": "_STORE_CHK",
+  "member_count": null,
+  "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+ },
+ "member_projection": null,
+ "symbol_observed": true,
+ "guard_only": false,
+ "symbol": "_STORE_CHK",
+ "pattern": "_pinstr.opname in _STORE_CHK",
+ "anchor": "core/cfg/region_ast_generator.py:55355",
+ "anchors": [
+  "core/cfg/region_ast_generator.py:55355"
+ ],
+ "proof": {
+  "proof_id": "d55f53b073a812c8e03c0571c1d0903180e8d9bb91ad183a00ece15c95d76ae1",
+  "checker_version": "rule_proof_check/1.2.0",
+  "definition_version": "G4 proof theory v1.1 (draft, pending review; guard-scope predicates and separate IR-marker kinds)",
+  "definition_doc": "fresh/gate_g4/G4_PROOF_THEORY.md",
+  "hash_input_format": "rule_id|anchor|occurrence_id|predicate_kind|observed_value|expected_value",
+  "hash_input": "RULE-60c852acef19|core/cfg/region_ast_generator.py:55355|JS-CONTINUE-023|core/cfg/region_ast_generator.py:55355|Module.body[45].body[329].body[16].body[4].body[0].orelse[5].body[4].body[6].body[7].body[1].body[0].test|_generate_boolop_impl@14692|opcode_in_named_set|type=str value='STORE_FAST'|in _STORE_CHK",
+  "rule_id": "RULE-60c852acef19",
+  "anchor": "core/cfg/region_ast_generator.py:55355",
+  "occurrence_id": "JS-CONTINUE-023|core/cfg/region_ast_generator.py:55355|Module.body[45].body[329].body[16].body[4].body[0].orelse[5].body[4].body[6].body[7].body[1].body[0].test|_generate_boolop_impl@14692",
+  "predicate_kind": "opcode_eq",
+  "predicate_class": "opcode_in_named_set",
+  "predicate_scope": "guard",
+  "observed_value": "type=str value='STORE_FAST'",
+  "expected_value": "in _STORE_CHK",
+  "review": null
+ },
+ "witnesses": {
+  "positive": [
+   "JS-CONTINUE-023"
+  ],
+  "negative": [
+   "JS-B1-N23R2A"
+  ]
+ },
+ "witness_evidence": {
+  "positive": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 55355,
+   "ast_path": "Module.body[45].body[329].body[16].body[4].body[0].orelse[5].body[4].body[6].body[7].body[1].body[0].test",
+   "code_object": "_generate_boolop_impl",
+   "code_firstlineno": 54217,
+   "bytecode_offset": 14692,
+   "predicate": "_pinstr.opname in _STORE_CHK",
+   "predicate_result": "true",
+   "observed_value": "type=str value='STORE_FAST'",
+   "expected_value": "in _STORE_CHK",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of__STORE_CHK"
+  },
+  "negative": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 55355,
+   "ast_path": "Module.body[45].body[329].body[16].body[4].body[0].orelse[5].body[4].body[6].body[7].body[1].body[0].test",
+   "code_object": "_generate_boolop_impl",
+   "code_firstlineno": 54217,
+   "bytecode_offset": 14692,
+   "predicate": "_pinstr.opname in _STORE_CHK",
+   "predicate_result": "false",
+   "observed_value": "type=str value='LOAD_FAST'",
+   "expected_value": "in _STORE_CHK",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of__STORE_CHK",
+   "selection": "any"
+  },
+  "negative_selection": "any",
+  "weak_negative": null,
+  "weak_negative_selection": null,
+  "weak_negative_witness": null
+ },
+ "composition": [
+  "RULE-024eec8796c0",
+  "RULE-08253d92ea26",
+  "RULE-0a90b5f5e8b8",
+  "RULE-0bc203be8823",
+  "RULE-0d5745aff97f",
+  "RULE-13717a803b59",
+  "RULE-1697a8034153",
+  "RULE-179dc43c132e",
+  "RULE-1878e60bd4d8",
+  "RULE-196b1a690257",
+  "RULE-1c5bd7459d99",
+  "RULE-1cc646c0abf8",
+  "RULE-1d846db421cb",
+  "RULE-1e003061d4c8",
+  "RULE-1e0c4e62df68",
+  "RULE-1e432e03c581",
+  "RULE-1fbb15a6c511",
+  "RULE-2094aadb18ae",
+  "RULE-25d355bb7170",
+  "RULE-25d544c1c674",
+  "RULE-27a804e8b6d4",
+  "RULE-283295c10680",
+  "RULE-2867cfacad71",
+  "RULE-2b6f0dcd703d",
+  "RULE-2bf554c6c857",
+  "RULE-2e7c9c3aff1d",
+  "RULE-3377237f485a",
+  "RULE-36b866e54d2d",
+  "RULE-3cbd1d8b26ed",
+  "RULE-40fc41771b05",
+  "RULE-42045b244e8a",
+  "RULE-42f29a149eb0",
+  "RULE-440f9734bda7",
+  "RULE-47e4761e4e75",
+  "RULE-4f466f58c93b",
+  "RULE-4f50e56b6e25",
+  "RULE-54d5dbec5ba5",
+  "RULE-5949b5021f68",
+  "RULE-5987163c79c9",
+  "RULE-5bcc0f9aeee1",
+  "RULE-5c77bbf0e71c",
+  "RULE-5f8a4ca1dd8a",
+  "RULE-622c8e8c23c3",
+  "RULE-6298a556d93d",
+  "RULE-639e08245c2d",
+  "RULE-65ae585afb49",
+  "RULE-65d0c6a7041f",
+  "RULE-6997aa6c7097",
+  "RULE-6b8f5b50d608",
+  "RULE-6ba73a20adfb",
+  "RULE-6cc7b6a37fd5",
+  "RULE-742f21c6e6fd",
+  "RULE-75ad9c36dc4f",
+  "RULE-762ec4ca09c6",
+  "RULE-7a11f6c64d43",
+  "RULE-7b77c2cf0766",
+  "RULE-7ccfdf2f5d77",
+  "RULE-7df22d51327b",
+  "RULE-7fcb7866d362",
+  "RULE-82c488227b63",
+  "RULE-840c719d57c6",
+  "RULE-8682ef6f302e",
+  "RULE-86daf22a5979",
+  "RULE-87685c80e83d",
+  "RULE-8b94fea81548",
+  "RULE-8f02f7727b77",
+  "RULE-8f45c46c49c8",
+  "RULE-91fb081bff4f",
+  "RULE-957a182cb7df",
+  "RULE-95d96f9d9ce7",
+  "RULE-97b50507320e",
+  "RULE-98b883edeb9e",
+  "RULE-99ab9aad2a2c",
+  "RULE-99dc92f198c0",
+  "RULE-9b4f09e19147",
+  "RULE-9b74da19b3e2",
+  "RULE-9e8bd68b217b",
+  "RULE-a8e97bf40566",
+  "RULE-a9286cc1210f",
+  "RULE-ac8a3b6c0422",
+  "RULE-acd82c4f054a",
+  "RULE-ad72612cf9bc",
+  "RULE-b22050c30f8a",
+  "RULE-b2dbd3006a9c",
+  "RULE-b620fe7fb512",
+  "RULE-b69ca81e4ad0",
+  "RULE-b8c8ba46b225",
+  "RULE-b925e75b3739",
+  "RULE-baa4d7477cbf",
+  "RULE-bcec04aa5657",
+  "RULE-bec104303a53",
+  "RULE-c049db02aa22",
+  "RULE-c651947b4a7f",
+  "RULE-c98f168972bc",
+  "RULE-c9f171fc7b4e",
+  "RULE-ca882883938d",
+  "RULE-cd4e5732bb8e",
+  "RULE-ce152a6f07db",
+  "RULE-d56a61810c11",
+  "RULE-d5f661567cc1",
+  "RULE-d78aa5f8e245",
+  "RULE-db3c378f2dad",
+  "RULE-e2b9a18ee598",
+  "RULE-e4724bdefdf7",
+  "RULE-e4b8c89061ce",
+  "RULE-e4ed34fb8c7f",
+  "RULE-e7701666d7b5",
+  "RULE-e77fbe9ddbee",
+  "RULE-e93ac2ac69cb",
+  "RULE-ed5bec7d7a05",
+  "RULE-ee56c630c4f5",
+  "RULE-eeea2c7f417b",
+  "RULE-f0656a72bef3",
+  "RULE-f4448d93ade8",
+  "RULE-f6c6f0b4e302",
+  "RULE-f8be30521213",
+  "RULE-fb2128aef395",
+  "RULE-fb5ebb550ab4",
+  "RULE-fc3e33db273c"
+ ],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 119
+ },
+ "semantic_domain": {
+  "hosts": [
+   "assign-rhs",
+   "call-arg",
+   "except-handler",
+   "function-body",
+   "if-arm",
+   "loop-body",
+   "subscript-index",
+   "try-body"
+  ],
+  "depths": [
+   "d1 单层",
+   "d2 双层",
+   "d3plus 三层及以上"
+  ],
+  "entries": 28,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [],
+ "notes": [
+  "file_drifted_but_declared_anchor_resolved"
+ ],
+ "measurement": {
+  "predicate_evaluations": 27,
+  "true_evaluations": 1,
+  "false_evaluations": 26,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 2,
+  "pyc_runs_with_true": 1,
+  "pyc_runs_false_only": 1,
+  "trace_hit_entries": 28,
+  "anchors_located": 1,
+  "anchors_declared": 1
+ },
+ "source_drift_files": [
+  "core/cfg/region_ast_generator.py"
+ ]
+}
+
+---- RULE-bfc679b49338 ----
+{
+ "rule_id": "RULE-bfc679b49338",
+ "status": "proved",
+ "pattern_kind": "opcode_eq",
+ "pattern_class": "opcode_in_named_set",
+ "universe_kind": "opcode_eq",
+ "predicate_scope": "guard",
+ "guard": {
+  "kind": "in_name",
+  "members": null,
+  "name": "self._B54_LOADISH_OPS",
+  "member_count": null,
+  "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+ },
+ "member_projection": null,
+ "symbol_observed": true,
+ "guard_only": false,
+ "symbol": "self._B54_LOADISH_OPS",
+ "pattern": "instr.opname in self._B54_LOADISH_OPS",
+ "anchor": "core/cfg/region_ast_generator.py:5059",
+ "anchors": [
+  "core/cfg/region_ast_generator.py:5059"
+ ],
+ "proof": {
+  "proof_id": "85240faf9db465719ef8a222d352cdfb7b9f93be8cd921cf756e798d6e25173f",
+  "checker_version": "rule_proof_check/1.2.0",
+  "definition_version": "G4 proof theory v1.1 (draft, pending review; guard-scope predicates and separate IR-marker kinds)",
+  "definition_doc": "fresh/gate_g4/G4_PROOF_THEORY.md",
+  "hash_input_format": "rule_id|anchor|occurrence_id|predicate_kind|observed_value|expected_value",
+  "hash_input": "RULE-bfc679b49338|core/cfg/region_ast_generator.py:5059|JS-AUGASSIGN-005|core/cfg/region_ast_generator.py:5059|Module.body[45].body[48].body[4].body[1].orelse[0].test|_b54_scan_chain_continuation@584|opcode_in_named_set|type=str value='LOAD_GLOBAL'|in self._B54_LOADISH_OPS",
+  "rule_id": "RULE-bfc679b49338",
+  "anchor": "core/cfg/region_ast_generator.py:5059",
+  "occurrence_id": "JS-AUGASSIGN-005|core/cfg/region_ast_generator.py:5059|Module.body[45].body[48].body[4].body[1].orelse[0].test|_b54_scan_chain_continuation@584",
+  "predicate_kind": "opcode_eq",
+  "predicate_class": "opcode_in_named_set",
+  "predicate_scope": "guard",
+  "observed_value": "type=str value='LOAD_GLOBAL'",
+  "expected_value": "in self._B54_LOADISH_OPS",
+  "review": null
+ },
+ "witnesses": {
+  "positive": [
+   "JS-AUGASSIGN-005"
+  ],
+  "negative": [
+   "JS-B1-N23R2F"
+  ]
+ },
+ "witness_evidence": {
+  "positive": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 5059,
+   "ast_path": "Module.body[45].body[48].body[4].body[1].orelse[0].test",
+   "code_object": "_b54_scan_chain_continuation",
+   "code_firstlineno": 5013,
+   "bytecode_offset": 584,
+   "predicate": "instr.opname in self._B54_LOADISH_OPS",
+   "predicate_result": "true",
+   "observed_value": "type=str value='LOAD_GLOBAL'",
+   "expected_value": "in self._B54_LOADISH_OPS",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of_self._B54_LOADISH_OPS"
+  },
+  "negative": {
+   "file": "core/cfg/region_ast_generator.py",
+   "line": 5059,
+   "ast_path": "Module.body[45].body[48].body[4].body[1].orelse[0].test",
+   "code_object": "_b54_scan_chain_continuation",
+   "code_firstlineno": 5013,
+   "bytecode_offset": 584,
+   "predicate": "instr.opname in self._B54_LOADISH_OPS",
+   "predicate_result": "false",
+   "observed_value": "type=str value='STORE_FAST'",
+   "expected_value": "in self._B54_LOADISH_OPS",
+   "pattern_class": "opcode_in_named_set",
+   "predicate_scope": "guard",
+   "guard_observed": "named_set_member_of_self._B54_LOADISH_OPS",
+   "selection": "any"
+  },
+  "negative_selection": "any",
+  "weak_negative": null,
+  "weak_negative_selection": null,
+  "weak_negative_witness": null
+ },
+ "composition": [
+  "RULE-024eec8796c0",
+  "RULE-08253d92ea26",
+  "RULE-0a90b5f5e8b8",
+  "RULE-0bc203be8823",
+  "RULE-13717a803b59",
+  "RULE-1697a8034153",
+  "RULE-179dc43c132e",
+  "RULE-1878e60bd4d8",
+  "RULE-196b1a690257",
+  "RULE-1c5bd7459d99",
+  "RULE-1cc646c0abf8",
+  "RULE-1d846db421cb",
+  "RULE-1e003061d4c8",
+  "RULE-1e0c4e62df68",
+  "RULE-1e432e03c581",
+  "RULE-1fbb15a6c511",
+  "RULE-2094aadb18ae",
+  "RULE-25d355bb7170",
+  "RULE-25d544c1c674",
+  "RULE-27a804e8b6d4",
+  "RULE-283295c10680",
+  "RULE-2b6f0dcd703d",
+  "RULE-2bf554c6c857",
+  "RULE-2e7c9c3aff1d",
+  "RULE-3377237f485a",
+  "RULE-36b866e54d2d",
+  "RULE-3cbd1d8b26ed",
+  "RULE-40fc41771b05",
+  "RULE-42045b244e8a",
+  "RULE-42f29a149eb0",
+  "RULE-440f9734bda7",
+  "RULE-4f466f58c93b",
+  "RULE-4f50e56b6e25",
+  "RULE-54d5dbec5ba5",
+  "RULE-5949b5021f68",
+  "RULE-5987163c79c9",
+  "RULE-5bcc0f9aeee1",
+  "RULE-5c77bbf0e71c",
+  "RULE-5f8a4ca1dd8a",
+  "RULE-622c8e8c23c3",
+  "RULE-6298a556d93d",
+  "RULE-639e08245c2d",
+  "RULE-65ae585afb49",
+  "RULE-65d0c6a7041f",
+  "RULE-6997aa6c7097",
+  "RULE-6b8f5b50d608",
+  "RULE-6ba73a20adfb",
+  "RULE-6cc7b6a37fd5",
+  "RULE-742f21c6e6fd",
+  "RULE-75ad9c36dc4f",
+  "RULE-7a11f6c64d43",
+  "RULE-7b77c2cf0766",
+  "RULE-7ccfdf2f5d77",
+  "RULE-82c488227b63",
+  "RULE-840c719d57c6",
+  "RULE-8682ef6f302e",
+  "RULE-86daf22a5979",
+  "RULE-87685c80e83d",
+  "RULE-8a6101820c9d",
+  "RULE-8b94fea81548",
+  "RULE-8f02f7727b77",
+  "RULE-8f45c46c49c8",
+  "RULE-91fb081bff4f",
+  "RULE-957a182cb7df",
+  "RULE-95d96f9d9ce7",
+  "RULE-97b50507320e",
+  "RULE-98b883edeb9e",
+  "RULE-99ab9aad2a2c",
+  "RULE-99dc92f198c0",
+  "RULE-9b74da19b3e2",
+  "RULE-a8e97bf40566",
+  "RULE-a9286cc1210f",
+  "RULE-ac8a3b6c0422",
+  "RULE-acd82c4f054a",
+  "RULE-ad72612cf9bc",
+  "RULE-b22050c30f8a",
+  "RULE-b2dbd3006a9c",
+  "RULE-b620fe7fb512",
+  "RULE-b69ca81e4ad0",
+  "RULE-b8c8ba46b225",
+  "RULE-b925e75b3739",
+  "RULE-baa4d7477cbf",
+  "RULE-bcec04aa5657",
+  "RULE-bec104303a53",
+  "RULE-c049db02aa22",
+  "RULE-c651947b4a7f",
+  "RULE-c98f168972bc",
+  "RULE-c9f171fc7b4e",
+  "RULE-ca882883938d",
+  "RULE-cd4e5732bb8e",
+  "RULE-ce152a6f07db",
+  "RULE-d56a61810c11",
+  "RULE-d5f661567cc1",
+  "RULE-d78aa5f8e245",
+  "RULE-db3c378f2dad",
+  "RULE-e2b9a18ee598",
+  "RULE-e4724bdefdf7",
+  "RULE-e4b8c89061ce",
+  "RULE-e7701666d7b5",
+  "RULE-e77fbe9ddbee",
+  "RULE-e93ac2ac69cb",
+  "RULE-ed5bec7d7a05",
+  "RULE-ee56c630c4f5",
+  "RULE-eeea2c7f417b",
+  "RULE-efc4bb08d567",
+  "RULE-f0656a72bef3",
+  "RULE-f4448d93ade8",
+  "RULE-f6c6f0b4e302",
+  "RULE-f8be30521213",
+  "RULE-fb2128aef395",
+  "RULE-fb5ebb550ab4",
+  "RULE-fc3e33db273c"
+ ],
+ "composition_meta": {
+  "source": "measured_true_same_entry",
+  "singleton": false,
+  "cooccurring_rules": 112
+ },
+ "semantic_domain": {
+  "hosts": [
+   "assign-rhs",
+   "call-arg",
+   "else-arm",
+   "except-handler",
+   "function-body",
+   "if-arm",
+   "lambda-body",
+   "loop-body",
+   "subscript-index",
+   "with-body"
+  ],
+  "depths": [
+   "d1 单层",
+   "d2 双层",
+   "d3plus 三层及以上"
+  ],
+  "entries": 50,
+  "source": "expected_label.host/depth of every J entry whose run measured this rule true"
+ },
+ "reasons": [],
+ "notes": [
+  "file_drifted_but_declared_anchor_resolved"
+ ],
+ "measurement": {
+  "predicate_evaluations": 11,
+  "true_evaluations": 9,
+  "false_evaluations": 2,
+  "error_evaluations": 0,
+  "first_error": null,
+  "pyc_runs_reaching_site": 7,
+  "pyc_runs_with_true": 6,
+  "pyc_runs_false_only": 1,
+  "trace_hit_entries": 50,
+  "anchors_located": 1,
+  "anchors_declared": 1
+ },
+ "source_drift_files": [
+  "core/cfg/region_ast_generator.py"
+ ]
+}
+
+== witnesses of all 11 newly proved (v5) ==
+
+-- RULE-08253d92ea26 _store_ops
+{
+ "positive": [
+  "JS-AUGASSIGN-021"
+ ],
+ "negative": [
+  "JS-B1-N23D"
+ ]
+}
+
+-- RULE-1dd012303932 _STORE_CHK_B56
+{
+ "positive": [
+  "JS-ASSERT-001"
+ ],
+ "negative": [
+  "JS-B1-N23R2B"
+ ]
+}
+
+-- RULE-31256e3fd90e _STORE_OPS_R2P02
+{
+ "positive": [
+  "JS-B1-N13"
+ ],
+ "negative": [
+  "JS-B1-N23R2C"
+ ]
+}
+
+-- RULE-60c852acef19 _STORE_CHK
+{
+ "positive": [
+  "JS-CONTINUE-023"
+ ],
+ "negative": [
+  "JS-B1-N23R2A"
+ ]
+}
+
+-- RULE-6997aa6c7097 STORE_SUBSCR
+{
+ "positive": [
+  "JS-AUGASSIGN-021"
+ ],
+ "negative": [
+  "JS-B1-N23D"
+ ]
+}
+
+-- RULE-a8dffc095ffd attr
+{
+ "positive": [
+  "JS-B1-N09"
+ ],
+ "negative": [
+  "JS-B1-N23G"
+ ]
+}
+
+-- RULE-b0bb824910b4 return
+{
+ "positive": [
+  "JS-PEP604-001"
+ ],
+ "negative": [
+  "JS-B1-N23F"
+ ]
+}
+
+-- RULE-bfc679b49338 self._B54_LOADISH_OPS
+{
+ "positive": [
+  "JS-AUGASSIGN-005"
+ ],
+ "negative": [
+  "JS-B1-N23R2F"
+ ]
+}
+
+-- RULE-db3c378f2dad STORE_ATTR
+{
+ "positive": [
+  "JS-AUGASSIGN-021"
+ ],
+ "negative": [
+  "JS-B1-N23D"
+ ]
+}
+
+-- RULE-e4ed34fb8c7f _store_ops_set
+{
+ "positive": [
+  "JS-CONTINUE-023"
+ ],
+ "negative": [
+  "JS-B1-N23R2A"
+ ]
+}
+
+-- RULE-e950c889b956 _BIND_STORE_OPS
+{
+ "positive": [
+  "JS-B1-N10"
+ ],
+ "negative": [
+  "JS-B1-N23J"
+ ]
+}
+
+== no_occurrence_in_J migrants ==
+
+-- RULE-a6c5590d7e93 _BIND_UNPACK_OPS: no_occurrence_in_J -> predicate_false_at_site
+  old msnap: {"predicate_evaluations": 0, "true_evaluations": 0, "false_evaluations": 0, "error_evaluations": 0, "pyc_runs_reaching_site": 0, "pyc_runs_with_true": 0, "pyc_runs_false_only": 0}
+  new msnap: {"predicate_evaluations": 1, "true_evaluations": 0, "false_evaluations": 1, "error_evaluations": 0, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 0, "pyc_runs_false_only": 1}
+  old so=False new so=False
+
+-- RULE-e255ab564575 subscr: no_occurrence_in_J -> negative_witness_missing
+  old msnap: {"predicate_evaluations": 0, "true_evaluations": 0, "false_evaluations": 0, "error_evaluations": 0, "pyc_runs_reaching_site": 0, "pyc_runs_with_true": 0, "pyc_runs_false_only": 0}
+  new msnap: {"predicate_evaluations": 1, "true_evaluations": 1, "false_evaluations": 0, "error_evaluations": 0, "pyc_runs_reaching_site": 1, "pyc_runs_with_true": 1, "pyc_runs_false_only": 0}
+  old so=False new so=True

@@ -2727,3 +2727,27 @@ core/ 只经子代理改动。
   e04 渲染 → 13/13 ⇒ 12 条全部翻 EQUAL（A/B 同判官）。**30 条 DIFFERENT 的
   Starred 12 由 Task 124 修复消解（pending t33 权威）**；余 18 条（With 9＋
   Break 5＋4 单例）pyc 不在 changed 集、逐字节不变，另立修复轮。
+- [x] **125（已完成，2026-11-30，r220）** N23 负见证族批次（阶段三剩余清单②，
+  r216 基线 neg_missing 19 条 store 族）：构造 21 探针（mini-1 13 A–M＋mini-2 8
+  R2，pyc 全落 `test_repros/round13_b1/`），并入 v5 执行链（jspace 1609 条
+  `11C154AF1BC99D05`＝v4 1588＋21；184 runs、run 级三键（parse/run/partial）全
+  净、239.9s exit 0、memlog 守卫未触发）。**11 条新证**（compare_b1 GREEN：
+  regressions=0/newly_proved=11/other_flips=0；10 条严格 false-only run 路由＋
+  [D] `_store_ops_set` 经结构负见证 same_anchor_diff_pyc——正 JS-CONTINUE-023/
+  负 JS-B1-N23R2A 同锚 rag:55614 同 ast_path 同 offset `@16958`，STORE_FAST∈set
+  vs LOAD_FAST∉set，预登记 BLOCKED 解除）；**附带推进 3 条**：#18 STORE_DEREF
+  负见证铸出（JS-B1-N23E，neg→guard 只差 so）、`subscr` 首次 TRUE（JS-B1-N23G，
+  no_occ→neg）、`_BIND_UNPACK_OPS` 首次触达（JS-B1-N23J 的 `with ctx as
+  (container[0], flag)` with-解包绑定，no_occ→false）。读数：264 全量 proved
+  179→190（strict 186＋豁免 4）/open 85→74（no_occ 40、neg 8、false 20、guard
+  6）；249 口径 190/59（no_occ 25、neg 8、false 20、guard 6）；G4 彩排诚实 FAIL
+  不变（empty_cov 82）。门禁：金丝雀（RETURN_VALUE/RESUME/LOAD_CONST）fo=0
+  全程；父代理 `_n23_v5_verify.py` VERIFY: PASS；冻结 pytest 2F/282P/2XP 命中
+  （B01＋BOUNDARY_02）。详见 `round13/rows/ROW4_STAGE3_N23.md`。**缺陷登记**：
+  K（n23_attr_store）触发 legacy_v2 `AttributeError: 'ASTGeneratorV2' object
+  has no attribute 'stack'`——mini-1 复现、v5 全量未复现＝flaky（hash/序敏感，
+  PYTHONHASHSEED 未设），与 STORE_ATTR so 翻转同路径（rag:71730）耦合（K' 对照
+  无崩溃但翻转丢失）——`ASTGeneratorV2.stack` 产品缺陷另轮修复。移交：#18 深路
+  由（rag:71598 成员位观测 STORE_DEREF）；`subscr`/`_BIND_UNPACK_OPS` 补负/正
+  见证；round-3 结构负证豁免裁决批（三件套/CACHE/R61 对/`_frame_heads`；[D]
+  已证出列）。

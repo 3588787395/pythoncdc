@@ -1,0 +1,58 @@
+=== JSPACE: test_repros/stage3_scratch/_n23r2_solo_n23r2b_jspace.json
+CMD exit: 0
+--- stdout tail ---
+[rule_proof_check] rebuilding predicates, then 1 distinct J pyc runs ...
+[rule_proof_check] total=264 proved=0 open=264 open_reasons={"negative_witness_missing": 58, "no_occurrence_in_J": 143, "predicate_false_at_site": 63}
+[rule_proof_check] witness_pos=58 witness_neg=0 no_occurrence=143 singleton_composition=0 drift_rules=228 weak_negative_only=0 proved_if_weak=0 runtime=98.8s
+[rule_proof_check] pattern_class={"ast_marker_eq": 16, "ast_marker_in_set": 10, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 21, "mixed:opcode_eq,opcode_in_set": 86, "opcode_eq": 7, "opcode_in_named_set": 92, "opcode_in_set": 17}
+[rule_proof_check] proved_by_pattern_class={}
+[rule_proof_check] scope={"guard": 119, "member": 38, "mixed:guard,member": 107} guard_only_proved=0 guard_only_open=39 symbol_observed=19 proved_without_symbol_observed=0
+[rule_proof_check] counting=b1 downgraded_from_b2_proved=0
+[rule_proof_check] REHEARSAL rule_manifest --check: proved=0 ready=0 not_ready=0 empty_cov=82 G4=FAIL reason=mapping_or_proof_gap
+[rule_proof_check] wrote F:\Downloads\pythoncdc-main\test_repros\stage3_scratch\_n23r2_solo_n23r2b_records.json
+[rule_proof_check] wrote F:\Downloads\pythoncdc-main\test_repros\stage3_scratch\_n23r2_solo_n23r2b_manifest.json
+=== DIGEST ===
+RUNS: run_failures={} partial_run_failures={} parse_errors={}
+STORE_GLOBAL           status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71598 type=str value='STORE_NAME' result=true
+STORE_NAME             status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=1 evals_at_true_guard=1 evals=None so=True
+    pos: core/cfg/region_ast_generator.py:71598 type=str value='STORE_NAME' result=true
+STORE_SUBSCR           status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71730 type=str value='STORE_NAME' result=true
+_BIND_STORE_OPS        status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_CHK             status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_CHK_B56         status=open   evals=3     true=0     false=3     runs(r/t/f)=1/0/1 wp=[] wn=[]
+_STORE_OPS_R2P02       status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_TYPES_R61       status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_TYPES_R61_chk   status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_frame_heads           status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_store_ops             status=open   evals=5     true=1     false=4     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    pos: core/cfg/region_ast_generator.py:77127 type=str value='STORE_NAME' result=true
+_store_ops_set         status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+attr                   status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+return                 status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_B54_LOADISH_OPS       status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+CACHE                  status=open   evals=2     true=1     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:69525 type=str value='RESUME' result=true
+STORE_ATTR             status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71730 type=str value='STORE_NAME' result=true
+STORE_DEREF            status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71598 type=str value='STORE_NAME' result=true
+STORE_FAST             status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71598 type=str value='STORE_NAME' result=true
+RETURN_VALUE(canary)   status=open   evals=3     true=2     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=1 evals_at_true_guard=1 evals=None so=True
+    pos: core/cfg/region_analyzer.py:39715 type=str value='RETURN_VALUE' result=true
+RESUME(canary)         status=open   evals=3     true=2     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=0 evals_at_true_guard=0 evals=None so=True
+    pos: core/cfg/cfg_builder.py:206 type=str value='RESUME' result=true
+LOAD_CONST(canary)     status=open   evals=2     true=1     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2B'] wn=[]
+    member: true=1 evals_at_true_guard=1 evals=None so=True
+    pos: core/cfg/ast_generator_v2.py:1080 type=str value='LOAD_CONST' result=true

@@ -1,0 +1,19 @@
+==== SOLO n23r2e ====
+RUNS: run_failures={} partial_run_failures={} parse_errors={}
+_STORE_CHK             status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_CHK_B56         status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_STORE_OPS_R2P02       status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_frame_heads           status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_store_ops             status=open   evals=5     true=1     false=4     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
+    pos: core/cfg/region_ast_generator.py:77127 type=str value='STORE_NAME' result=true
+_store_ops_set         status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+_B54_LOADISH_OPS       status=open   evals=0     true=0     false=0     runs(r/t/f)=0/0/0 wp=[] wn=[]
+STORE_ATTR             status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71730 type=str value='STORE_NAME' result=true
+STORE_DEREF            status=open   evals=3     true=1     false=2     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
+    member: true=0 evals_at_true_guard=1 evals=None so=False
+    pos: core/cfg/region_ast_generator.py:71598 type=str value='STORE_NAME' result=true
+RETURN_VALUE(canary)   status=open   evals=3     true=2     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
+RESUME(canary)         status=open   evals=3     true=2     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
+LOAD_CONST(canary)     status=open   evals=2     true=1     false=1     runs(r/t/f)=1/1/0 wp=['JS-B1-N23R2E'] wn=[]
