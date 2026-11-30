@@ -99,7 +99,7 @@ import os
 import sys
 import time
 
-TOOL_VERSION = "1.2.0"
+TOOL_VERSION = "1.3.0"
 DEFINITION_VERSION = ("G4 proof theory v1.1 (draft, pending review; guard-scope predicates "
                       "and separate IR-marker kinds)")
 DEFINITION_DOC = "fresh/gate_g4/G4_PROOF_THEORY.md"
@@ -316,6 +316,125 @@ STRUCTURAL_NEGATIVE_EXEMPTIONS = {
             "false-only run, which no Python-3.11+ J space can contain.  "
             "Positive witness JS-B1-N22T (n22_spec_tuple, const-laden "
             "f-string) measured the rule true."
+        ),
+    },
+    # ---- R3N batch (round 13 B1, round-3 negatives, r3n-builder 2026-12-01):
+    # the R61 chained-assignment boolop pair.  Both anchors sit inside
+    # _generate_boolop_impl (core/cfg/region_ast_generator.py, def firstlineno
+    # 54217) and are true-bound by local structure: every J run that evaluates
+    # either anchor at all already measures the rule true, so a strict
+    # false-only run (4.1(3)) cannot exist for any Python-3.11.7 J space, and
+    # the pair is registered under ruling 4 instead of a constructed negative.
+    "RULE-ab1d4cc5ec5e": {
+        "symbol": "_STORE_TYPES_R61",
+        "pattern": "dominating_guard_first_iteration_true",
+        "positive_witness_entry": "JS-BOOLOP-055",
+        "min_true_evaluations": 1,
+        "anchor": "core/cfg/region_ast_generator.py:55225",
+        "structural_evidence": {
+            "dominating_guard": {
+                "file": "core/cfg/region_ast_generator.py",
+                "guard_lines": [55218, 55219, 55220],
+                "guard_text": (
+                    "if (len(_mnn_r61) >= 3\n"
+                    "        and _mnn_r61[0].opname == 'COPY'\n"
+                    "        and _mnn_r61[1].opname in _STORE_TYPES_R61):"
+                ),
+                "scan_loop_line": 55224,
+                "scan_loop_text": "for _ci in _mnn_r61[1:]:",
+                "predicate_line": 55225,
+                "first_iteration_argument": (
+                    "The scan loop iterates _mnn_r61[1:], so its first "
+                    "iteration binds _ci = _mnn_r61[1], whose opname the "
+                    "guard conjunct at L55220 already established to be in "
+                    "_STORE_TYPES_R61; the first evaluation of the predicate "
+                    "at L55225 is therefore always true."
+                ),
+            },
+            "measured_v5": {
+                "runs_with_true": 1, "runs_false_only": 0,
+                "true_evaluations": 1, "false_evaluations": 1,
+                "anchors_located": 2, "anchors_declared": 2,
+            },
+        },
+        "rationale": (
+            "_STORE_TYPES_R61 (rag L55225, 'if _ci.opname in "
+            "_STORE_TYPES_R61') is the store-membership test of the R61 "
+            "chained-assignment scan inside _generate_boolop_impl.  The "
+            "guard at rag L55218-55220 requires _mnn_r61[1].opname in "
+            "_STORE_TYPES_R61 before the scan loop at L55224 ('for _ci in "
+            "_mnn_r61[1:]') can run, and the loop's first element is "
+            "exactly _mnn_r61[1], so the first evaluation of L55225 is true "
+            "in every run that reaches the anchor; a strict 4.1(3) negative "
+            "requires a false-only run, which this structure cannot produce "
+            "(v5: 1/1 reaching runs measured true, 0 false-only runs; the "
+            "single false evaluation falls inside the true-owning run).  "
+            "Positive witness JS-BOOLOP-055 (chained boolop assign) measured "
+            "the rule true (observed STORE_FAST at bytecode_offset 13292)."
+        ),
+    },
+    "RULE-572fd2eb12b9": {
+        "symbol": "_STORE_TYPES_R61_chk",
+        "pattern": "structural_implication_same_member_set",
+        "positive_witness_entry": "JS-BOOLOP-055",
+        "min_true_evaluations": 1,
+        "anchor": "core/cfg/region_ast_generator.py:55601",
+        "structural_evidence": {
+            "implication_chain": [
+                ["L55597", "if _chained_targets_r61:",
+                 "reaching L55601 requires _chained_targets_r61 non-empty"],
+                ["L55232",
+                 "if _r61_shape_ok and _r61_stores >= 2 "
+                 "and _r61_copies == _r61_stores - 1:",
+                 "_chained_targets_r61 non-empty requires _r61_stores >= 2"],
+                ["L55225", "if _ci.opname in _STORE_TYPES_R61:",
+                 "_r61_stores >= 2 requires >= 2 members of _mnn_r61[1:] "
+                 "with opname in _STORE_TYPES_R61"],
+                ["L55207",
+                 "_STORE_TYPES_R61 = ('STORE_FAST', 'STORE_NAME', "
+                 "'STORE_GLOBAL', 'STORE_DEREF')",
+                 "the four store opcodes of the producing scan"],
+                ["L55599",
+                 "_STORE_TYPES_R61_chk = ('STORE_FAST', 'STORE_NAME', "
+                 "'STORE_GLOBAL', 'STORE_DEREF')",
+                 "identical member set to _STORE_TYPES_R61 (L55207)"],
+                ["L55205-55206 / L55450-55451",
+                 "_mnn_r61 = _merge_instrs = [i for i in "
+                 "region.merge_block.instructions if i.opname not in "
+                 "('RESUME', 'NOP', 'CACHE', 'PUSH_NULL')]",
+                 "same filtered view of region.merge_block.instructions, so "
+                 "the >= 2 chain stores are present in _merge_instrs"],
+                ["L55600-55601",
+                 "for _psi, i in enumerate(_merge_instrs):\n"
+                 "    if i.opname in _STORE_TYPES_R61_chk:",
+                 "the scan encounters >= 1 (in fact >= 2) of the chain "
+                 "stores, so at least one evaluation is true"],
+            ],
+            "measured_v5": {
+                "runs_with_true": 1, "runs_false_only": 0,
+                "true_evaluations": 1, "false_evaluations": 1,
+                "anchors_located": 1, "anchors_declared": 1,
+            },
+        },
+        "rationale": (
+            "_STORE_TYPES_R61_chk (rag L55601, 'if i.opname in "
+            "_STORE_TYPES_R61_chk') is the last-store scan of the R61 "
+            "chained-assignment path, gated by 'if _chained_targets_r61:' at "
+            "L55597.  A non-empty _chained_targets_r61 can only be produced "
+            "through L55232's '_r61_stores >= 2' check, i.e. at least two "
+            "members of _mnn_r61[1:] with opname in _STORE_TYPES_R61 "
+            "(L55207: STORE_FAST/STORE_NAME/STORE_GLOBAL/STORE_DEREF).  "
+            "_mnn_r61 (L55205-55206) and _merge_instrs (L55450-55451) are "
+            "the same filtered view of region.merge_block.instructions, and "
+            "_STORE_TYPES_R61_chk (L55599) has identical members to "
+            "_STORE_TYPES_R61 (L55207), so the scan at L55600-55601 always "
+            "encounters at least one (in fact at least two) of those chain "
+            "stores and measures the rule true; a strict 4.1(3) negative "
+            "requires a false-only run, which this structure cannot produce "
+            "(v5: 1/1 reaching runs measured true, 0 false-only runs; the "
+            "single false evaluation falls inside the true-owning run).  "
+            "Positive witness JS-BOOLOP-055 measured the rule true (observed "
+            "STORE_FAST at bytecode_offset 16830)."
         ),
     },
 }

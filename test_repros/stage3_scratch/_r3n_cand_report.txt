@@ -1,0 +1,105 @@
+==========================================================================
+r3n_asyncfor_awaitret
+  ERR=None
+    cg:178     x6
+    rag:72508  x12
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+r3n_asyncfor_awaitarg
+  ERR=None
+    cg:178     x6
+    rag:72508  x12
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+r3n_asyncfor_awaitstore
+  ERR=None
+    cg:178     x8
+    cg:188     x1
+    cg:281     x2
+    cg:655     x1
+    cg:662     x1
+    cg:684     x1
+    cg:723     x1
+    cg:728     x3
+    cg:731     x1
+    cg:840     x1
+    cg:846     x1
+    rag:72508  x16
+    cg:840 evals: 1 (true=0 false=1)
+      observed=SEND predicate=FALSE
+  VERDICT: FALSE-ONLY at cg:840
+==========================================================================
+r3n_asyncfor_asynccompret
+  ERR=None
+    cg:178     x6
+    rag:72508  x12
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+r3n_asyncfor_compstore
+  ERR=None
+    cg:178     x6
+    cg:188     x1
+    cg:281     x2
+    rag:72508  x12
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+r3n_asyncforbody_awaitstore
+  ERR=None
+    cg:178     x6
+    cg:188     x1
+    cg:281     x2
+    cg:655     x1
+    cg:662     x1
+    cg:684     x1
+    cg:723     x1
+    cg:728     x3
+    cg:731     x1
+    cg:840     x1
+    cg:846     x1
+    rag:72508  x12
+    cg:840 evals: 1 (true=0 false=1)
+      observed=SEND predicate=FALSE
+  VERDICT: FALSE-ONLY at cg:840
+==========================================================================
+r3n_afterloop_awaitstore
+  ERR=None
+    cg:178     x5
+    rag:72508  x10
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+r3n_if_asynccompret
+  ERR=None
+    cg:178     x6
+    rag:72508  x12
+    cg:840 evals: 0 (true=0 false=0)
+  VERDICT: cg:840 never evaluated
+==========================================================================
+e09b (control)
+  ERR=None
+    cg:178     x20
+    cg:188     x2
+    cg:281     x3
+    cg:655     x1
+    cg:662     x1
+    cg:684     x1
+    cg:723     x1
+    cg:728     x3
+    cg:731     x1
+    cg:840     x2
+    cg:841     x1
+    cg:846     x1
+    rag:72508  x40
+    cg:840 evals: 2 (true=1 false=1)
+      observed=PUSH_EXC_INFO predicate=TRUE
+      observed=SEND predicate=FALSE
+==========================================================================
+n23 (control)
+  ERR=None
+    cg:178     x1
+    rag:72508  x2
+    cg:840 evals: 0 (true=0 false=0)

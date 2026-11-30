@@ -1,0 +1,164 @@
+ENTRY MAP (id -> pyc)
+  JS-B1-R3NA -> r3n_zero_store.pyc
+  JS-B1-R3NB -> r3n_attr_augassign.pyc
+  JS-B1-R3NC -> r3n_await_comp.pyc
+  JS-B1-R3ND -> r3n_for_await_comp.pyc
+  JS-B1-R3NE -> r3n_tryfin_comp.pyc
+
+RUNS / FAILURES
+  anchor_files: ['core/cfg/ast_converter.py', 'core/cfg/ast_generator_v2.py', 'core/cfg/cfg_builder.py', 'core/cfg/code_generator.py', 'core/cfg/comprehension_generator.py', 'core/cfg/dominator_analyzer.py', 'core/cfg/exception_handler.py', 'core/cfg/objective_patch_detector.py', 'core/cfg/patch_detector.py', 'core/cfg/patch_detector_enhanced.py', 'core/cfg/pattern_parser.py', 'core/cfg/peephole_patterns.py', 'core/cfg/region_analyzer.py', 'core/cfg/region_ast_generator.py', 'core/cfg/structured_analyzer.py']
+  candidates_located: 5377
+  distinct_j_entries: 5
+  distinct_pyc_runs: 5
+  parse_errors:
+  partial_run_failures:
+  run_failures:
+  runtime_seconds: 0.6
+  unmapped_examples: [{'file': 'core/cfg/ast_generator_v2.py', 'line': 1080, 'kind': 'opcode_eq', 'symbol': 'LOAD_CONSTANT', 'ast_path': 'Module.body[8].body[21].body[12].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 1530, 'kind': 'opcode_eq', 'symbol': 'CALL_FUNCTION', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 1530, 'kind': 'opcode_eq', 'symbol': 'CALL_METHOD', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 1895, 'kind': 'opcode_eq', 'symbol': 'RETURN_CONST', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 2544, 'kind': 'opcode_eq', 'symbol': 'CALL_METHOD', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 2588, 'kind': 'opcode_eq', 'symbol': 'RAISE', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 2908, 'kind': 'opcode_eq', 'symbol': 'MATCH_VALUE', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 2970, 'kind': 'opcode_eq', 'symbol': 'MATCH_AS', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 2985, 'kind': 'opcode_eq', 'symbol': 'MATCH_OR', 'ast_path': 'Module.body[8].body[21].body[12].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].orelse[0].test'}, {'file': 'core/cfg/ast_generator_v2.py', 'line': 3197, 'kind': 'opcode_eq', 'symbol': 'LOAD_CONSTANT', 'ast_path': 'Module.body[8].body[29].body[2].test'}]
+  unmapped_source_predicates: 519
+
+8 R3N TARGET RULES
+
+RULE-4f50e56b6e25 STORE_FAST (agv2:938) 
+  status=open reasons=[{'code': 'guard_only_symbol_not_observed', 'text': "b1 conservative counting (G4_REVIEW_PACKET adjudication 2, recommended): the predicate was measured true only as the whole guard and the rule's own symbol was never observed, so the occurrence is diagnostic evidence, not a proof"}]
+  symbol_observed=False guard_only=True member_projection={'predicate': "opname == 'STORE_FAST'", 'evaluations_at_true_guard': 4, 'true': 0, 'false_at_true_guard': 4, 'pyc_runs_with_true': 0, 'symbol_observed': False, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=['JS-B1-R3NA']
+  measurement={'predicate_evaluations': 37, 'true_evaluations': 4, 'false_evaluations': 33, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 4, 'pyc_runs_false_only': 1, 'trace_hit_entries': 1556, 'anchors_located': 332, 'anchors_declared': 332}
+  note: guard_true_without_symbol_observed
+  note: file_drifted_but_declared_anchor_resolved
+  note: b1_downgraded_from_b2_proved
+
+RULE-e77fbe9ddbee STORE_GLOBAL (agv2:938) 
+  status=open reasons=[{'code': 'guard_only_symbol_not_observed', 'text': "b1 conservative counting (G4_REVIEW_PACKET adjudication 2, recommended): the predicate was measured true only as the whole guard and the rule's own symbol was never observed, so the occurrence is diagnostic evidence, not a proof"}]
+  symbol_observed=False guard_only=True member_projection={'predicate': "opname == 'STORE_GLOBAL'", 'evaluations_at_true_guard': 4, 'true': 0, 'false_at_true_guard': 4, 'pyc_runs_with_true': 0, 'symbol_observed': False, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=['JS-B1-R3NA']
+  measurement={'predicate_evaluations': 37, 'true_evaluations': 4, 'false_evaluations': 33, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 4, 'pyc_runs_false_only': 1, 'trace_hit_entries': 1556, 'anchors_located': 286, 'anchors_declared': 286}
+  note: guard_true_without_symbol_observed
+  note: file_drifted_but_declared_anchor_resolved
+  note: b1_downgraded_from_b2_proved
+
+RULE-840c719d57c6 STORE_NAME (agv2:938) 
+  status=proved reasons=[]
+  symbol_observed=True guard_only=False member_projection={'predicate': "opname == 'STORE_NAME'", 'evaluations_at_true_guard': 4, 'true': 4, 'false_at_true_guard': 0, 'pyc_runs_with_true': 4, 'symbol_observed': True, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=['JS-B1-R3NA']
+  measurement={'predicate_evaluations': 37, 'true_evaluations': 4, 'false_evaluations': 33, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 4, 'pyc_runs_false_only': 1, 'trace_hit_entries': 1556, 'anchors_located': 308, 'anchors_declared': 308}
+  note: file_drifted_but_declared_anchor_resolved
+
+RULE-87685c80e83d CACHE (agv2:2684) 
+  status=open reasons=[{'code': 'negative_witness_missing', 'text': 'positive occurrence measured, but no other J entry reaches the site with a strictly false predicate'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=False guard_only=True member_projection={'predicate': "opname == 'CACHE'", 'evaluations_at_true_guard': 5, 'true': 0, 'false_at_true_guard': 5, 'pyc_runs_with_true': 0, 'symbol_observed': False, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=[]
+  measurement={'predicate_evaluations': 10, 'true_evaluations': 5, 'false_evaluations': 5, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 5, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1542, 'anchors_located': 153, 'anchors_declared': 153}
+  note: weak_negative_available
+  note: guard_true_without_symbol_observed
+
+RULE-e255ab564575 subscr (rag:53656) 
+  status=open reasons=[{'code': 'no_occurrence_in_J', 'text': 'no J entry executes any anchor of this rule, so no occurrence, no observed value and no witness exist'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=False guard_only=False member_projection=None
+  positive=[]
+  negative=[]
+  measurement={'predicate_evaluations': 0, 'true_evaluations': 0, 'false_evaluations': 0, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 0, 'pyc_runs_with_true': 0, 'pyc_runs_false_only': 0, 'trace_hit_entries': 0, 'anchors_located': 1, 'anchors_declared': 1}
+
+RULE-103bb62f62c8 _frame_heads (cg:840) 
+  status=open reasons=[{'code': 'trace_runtime_disagreement', 'text': 'traces_v2 reports the rule as hit by an entry, but the runtime never evaluated its site'}, {'code': 'no_occurrence_in_J', 'text': 'no J entry executes any anchor of this rule, so no occurrence, no observed value and no witness exist'}]
+  symbol_observed=False guard_only=False member_projection=None
+  positive=[]
+  negative=[]
+  measurement={'predicate_evaluations': 0, 'true_evaluations': 0, 'false_evaluations': 0, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 0, 'pyc_runs_with_true': 0, 'pyc_runs_false_only': 0, 'trace_hit_entries': 21, 'anchors_located': 1, 'anchors_declared': 1}
+
+RULE-ab1d4cc5ec5e _STORE_TYPES_R61 (rag:55225) 
+  status=open reasons=[{'code': 'trace_runtime_disagreement', 'text': 'traces_v2 reports the rule as hit by an entry, but the runtime never evaluated its site'}, {'code': 'no_occurrence_in_J', 'text': 'no J entry executes any anchor of this rule, so no occurrence, no observed value and no witness exist'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=False guard_only=False member_projection=None
+  positive=[]
+  negative=[]
+  measurement={'predicate_evaluations': 0, 'true_evaluations': 0, 'false_evaluations': 0, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 0, 'pyc_runs_with_true': 0, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1, 'anchors_located': 2, 'anchors_declared': 2}
+
+RULE-572fd2eb12b9 _STORE_TYPES_R61_chk (rag:55601) 
+  status=open reasons=[{'code': 'trace_runtime_disagreement', 'text': 'traces_v2 reports the rule as hit by an entry, but the runtime never evaluated its site'}, {'code': 'no_occurrence_in_J', 'text': 'no J entry executes any anchor of this rule, so no occurrence, no observed value and no witness exist'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=False guard_only=False member_projection=None
+  positive=[]
+  negative=[]
+  measurement={'predicate_evaluations': 0, 'true_evaluations': 0, 'false_evaluations': 0, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 0, 'pyc_runs_with_true': 0, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1, 'anchors_located': 1, 'anchors_declared': 1}
+
+4 CANARY RULES (exemption-registered in 1.2.0)
+
+RULE-2b6f0dcd703d RETURN_VALUE (agv2:1895) 
+  status=open reasons=[{'code': 'negative_witness_missing', 'text': 'positive occurrence measured, but no other J entry reaches the site with a strictly false predicate'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=True guard_only=False member_projection={'predicate': "opname == 'RETURN_VALUE'", 'evaluations_at_true_guard': 5, 'true': 5, 'false_at_true_guard': 0, 'pyc_runs_with_true': 5, 'symbol_observed': True, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=[]
+  measurement={'predicate_evaluations': 14, 'true_evaluations': 9, 'false_evaluations': 5, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 5, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1556, 'anchors_located': 151, 'anchors_declared': 151}
+  note: weak_negative_available
+  note: structural_negative_exemption_registered_not_applied
+
+RULE-e7701666d7b5 RESUME (agv2:2680) 
+  status=open reasons=[{'code': 'negative_witness_missing', 'text': 'positive occurrence measured, but no other J entry reaches the site with a strictly false predicate'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=True guard_only=False member_projection={'predicate': "opname == 'RESUME'", 'evaluations_at_true_guard': 1, 'true': 1, 'false_at_true_guard': 0, 'pyc_runs_with_true': 1, 'symbol_observed': True, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=[]
+  measurement={'predicate_evaluations': 15, 'true_evaluations': 10, 'false_evaluations': 5, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 5, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1556, 'anchors_located': 167, 'anchors_declared': 167}
+  note: weak_negative_available
+  note: structural_negative_exemption_registered_not_applied
+
+RULE-ed5bec7d7a05 LOAD_CONST (agv2:1080) 
+  status=open reasons=[{'code': 'negative_witness_missing', 'text': 'positive occurrence measured, but no other J entry reaches the site with a strictly false predicate'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=True guard_only=False member_projection={'predicate': "opname == 'LOAD_CONST'", 'evaluations_at_true_guard': 5, 'true': 5, 'false_at_true_guard': 0, 'pyc_runs_with_true': 5, 'symbol_observed': True, 'note': 'diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)'}
+  positive=['JS-B1-R3NB']
+  negative=[]
+  measurement={'predicate_evaluations': 14, 'true_evaluations': 5, 'false_evaluations': 9, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 5, 'pyc_runs_with_true': 5, 'pyc_runs_false_only': 0, 'trace_hit_entries': 1556, 'anchors_located': 94, 'anchors_declared': 94}
+  note: weak_negative_available
+  note: structural_negative_exemption_registered_not_applied
+
+RULE-a310f7ea600b PREP_RERAISE_STAR (agv2:23499) 
+  status=open reasons=[{'code': 'no_occurrence_in_J', 'text': 'no J entry executes any anchor of this rule, so no occurrence, no observed value and no witness exist'}, {'code': 'anchor_source_drift', 'text': "the universe source_sha256 for this rule's file no longer matches the tree"}]
+  symbol_observed=False guard_only=False member_projection=None
+  positive=[]
+  negative=[]
+  measurement={'predicate_evaluations': 0, 'true_evaluations': 0, 'false_evaluations': 0, 'error_evaluations': 0, 'first_error': None, 'pyc_runs_reaching_site': 0, 'pyc_runs_with_true': 0, 'pyc_runs_false_only': 0, 'trace_hit_entries': 0, 'anchors_located': 1, 'anchors_declared': 1}
+
+TOP-LEVEL COUNTS
+  b1_downgraded_from_b2_proved: 26
+  negative_witness_fallback_any: 61
+  negative_witness_fallback_same_form: 0
+  negative_witness_weak_only: 17
+  negative_witnesses: 66
+  open: 224
+  open_by_kind: {"isinstance_ast": 15, "opcode_eq": 209}
+  open_by_pattern_class: {"ast_marker_eq": 15, "ast_marker_in_set": 10, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 20, "mixed:opcode_eq,opcode_in_set": 59, "opcode_eq": 6, "opcode_in_named_set": 83, "opcode_in_set": 16}
+  open_guard_true_without_symbol_observed: 33
+  open_reason_flags: {"anchor_source_drift": 165, "guard_only_symbol_not_observed": 26, "negative_witness_missing": 19, "no_occurrence_in_J": 129, "predicate_false_at_site": 50, "trace_runtime_disagreement": 57}
+  open_reasons: {"guard_only_symbol_not_observed": 26, "negative_witness_missing": 19, "no_occurrence_in_J": 129, "predicate_false_at_site": 50}
+  open_with_partial_positive_occurrence: 45
+  pattern_class_counts: {"ast_marker_eq": 16, "ast_marker_in_set": 10, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 21, "mixed:opcode_eq,opcode_in_set": 86, "opcode_eq": 7, "opcode_in_named_set": 92, "opcode_in_set": 17}
+  positive_witnesses: 85
+  predicate_scope_counts: {"guard": 119, "member": 38, "mixed:guard,member": 107}
+  proved: 40
+  proved_by_kind: {"opcode_eq": 40}
+  proved_by_pattern_class: {"ast_marker_eq": 1, "mixed:ast_marker_eq,ast_marker_in_set": 1, "mixed:opcode_eq,opcode_in_set": 27, "opcode_eq": 1, "opcode_in_named_set": 9, "opcode_in_set": 1}
+  proved_guard_scope: 10
+  proved_guard_true_without_symbol_observed: 0
+  proved_if_weak_negative_accepted: 57
+  proved_strict: 40
+  proved_structural_negative_exemption: 0
+  proved_with_singleton_composition: 0
+  proved_with_some_stale_anchor: 0
+  rules_guard_true_symbol_never_observed: 33
+  rules_not_located: 0
+  rules_with_false_only_site: 50
+  rules_with_measured_true: 85
+  rules_with_site_reached_but_never_true: 50
+  rules_with_source_drift: 228
+  rules_with_symbol_observed: 52
+  rules_without_any_occurrence: 129
+  structural_negative_exemptions: []
+  total_rules: 264
+  trace_runtime: {"traced_rules_never_measured_true": 0, "measured_true_rules_not_in_traces": 238, "runs_with_measured_true_outside_traces": 5}
+
+RUN HYGIENE
+  parse_errors={}
+  run_failures={}
+  partial_run_failures={}

@@ -1,0 +1,110 @@
+=== v6 runs / options ===
+distinct_pyc_runs: 186
+distinct_j_entries: 1611
+run_failures: {}
+partial_run_failures: {'test_repros/round13_b1/n23_attr_store.pyc': "legacy_v2: AttributeError: 'ASTGeneratorV2' object has no attribute 'stack'", 'test_repros/round2/m06_module_loops.pyc': "legacy_v2: UnboundLocalError: cannot access local variable 'chain_assign_state' where it is not associated with a value", 'test_repros/round2/m08_module_stmts.pyc': "legacy_v2: AttributeError: 'ASTGeneratorV2' object has no attribute '_get_compare_op'"}
+runtime_seconds: 182.7
+options: {'counting': 'b1', 'also_legacy': True, 'structural_negative': True, 'structural_negative_exemptions_registered': 6, 'pipelines': ['region', 'legacy_v2'], 'note': 'counting defaults to b1 (G4_REVIEW_PACKET adjudication 2, conservative: proved requires symbol_observed=True; --counting b2 reproduces the 1.1.0 readings exactly); both measurement options default to off; with them off the measurement is the v1 domain (region pipeline only, strict 4.1 negative witness only)'}
+inputs.jspace: {'path': 'F:/Downloads/pythoncdc-main/test_repros/stage3_scratch/judgment_space_stage3_b1_v6.json', 'sha256': '4594b47bd9f8efc893fe5359bdcb55902add12fcb6f9d267d1d0cfa3f4b64299', 'entries': 1611}
+tool: 'rule_proof_check' '1.3.0'
+
+=== v6 totals ===
+rules: 264, proved: 196 (strict 190 + exempt 6), open: 68
+exempt ids: ['RULE-2b6f0dcd703d', 'RULE-572fd2eb12b9', 'RULE-a310f7ea600b', 'RULE-ab1d4cc5ec5e', 'RULE-e7701666d7b5', 'RULE-ed5bec7d7a05']
+
+=== 8 target rules ===
+--- rule 1 RULE-4f50e56b6e25 (STORE_FAST) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: "opname in ('STORE_NAME', 'STORE_FAST', 'STORE_GLOBAL', 'STORE_DEREF')"  anchor: core/cfg/ast_generator_v2.py:938
+  witnesses: pos=['JS-AUGASSIGN-021'] neg=['JS-B1-R3NA']
+  neg_evidence: line=49141 offset=878 observed="type=str value='LOAD_NAME'" result=false
+  neg_selection: 'any'
+  weak_neg: None sel=None wit=None
+  measurement: ev=674 t=189 f=485 err=0 reaching=186 with_true=185 false_only=1 trace_hits=1556 anchors=332/332
+  semantic_domain: hosts=['annotation-context', 'assign-rhs', 'async-func-body', 'await-operand', 'binop-operand', 'boolop-operand', 'call-arg', 'class-body', 'comprehension-for', 'comprehension-if', 'comprehension-scope', 'condition-expr', 'decorator-expr', 'default-arg', 'dict-literal', 'elif-arm', 'else-arm', 'else-of-try', 'except-handler', 'f-string-format', 'finally-body', 'function-body', 'generator-func-body', 'if-arm', 'lambda-body', 'list-literal', 'loop-body', 'loop-else', 'match-case-body', 'match-guard', 'match-subject', 'module-level', 'nested-func-body', 'pattern-capture', 'pattern-class', 'pattern-mapping', 'pattern-or', 'pattern-sequence', 'pattern-star', 'pattern-value', 'return-value-expr', 'slice-bounds', 'starred-operand', 'subscript-index', 'try-body', 'tuple-literal', 'with-body', 'with-item'] depths=['d1', 'd1 单层', 'd2', 'd2 双层', 'd3plus 三层及以上'] entries=1610
+  notes: ['file_drifted_but_declared_anchor_resolved']
+  reasons: []
+--- rule 2 RULE-e77fbe9ddbee (STORE_GLOBAL) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: "opname in ('STORE_NAME', 'STORE_FAST', 'STORE_GLOBAL', 'STORE_DEREF')"  anchor: core/cfg/ast_generator_v2.py:938
+  witnesses: pos=['JS-AUGASSIGN-021'] neg=['JS-B1-R3NA']
+  neg_evidence: line=49141 offset=878 observed="type=str value='LOAD_NAME'" result=false
+  neg_selection: 'any'
+  weak_neg: None sel=None wit=None
+  measurement: ev=667 t=189 f=478 err=0 reaching=186 with_true=185 false_only=1 trace_hits=1556 anchors=286/286
+  semantic_domain: hosts=['annotation-context', 'assign-rhs', 'async-func-body', 'await-operand', 'binop-operand', 'boolop-operand', 'call-arg', 'class-body', 'comprehension-for', 'comprehension-if', 'comprehension-scope', 'condition-expr', 'decorator-expr', 'default-arg', 'dict-literal', 'elif-arm', 'else-arm', 'else-of-try', 'except-handler', 'f-string-format', 'finally-body', 'function-body', 'generator-func-body', 'if-arm', 'lambda-body', 'list-literal', 'loop-body', 'loop-else', 'match-case-body', 'match-guard', 'match-subject', 'module-level', 'nested-func-body', 'pattern-capture', 'pattern-class', 'pattern-mapping', 'pattern-or', 'pattern-sequence', 'pattern-star', 'pattern-value', 'return-value-expr', 'slice-bounds', 'starred-operand', 'subscript-index', 'try-body', 'tuple-literal', 'with-body', 'with-item'] depths=['d1', 'd1 单层', 'd2', 'd2 双层', 'd3plus 三层及以上'] entries=1610
+  notes: ['file_drifted_but_declared_anchor_resolved']
+  reasons: []
+--- rule 3 RULE-840c719d57c6 (STORE_NAME) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: "opname in ('STORE_NAME', 'STORE_FAST', 'STORE_GLOBAL', 'STORE_DEREF')"  anchor: core/cfg/ast_generator_v2.py:938
+  witnesses: pos=['JS-AUGASSIGN-021'] neg=['JS-B1-R3NA']
+  neg_evidence: line=49141 offset=878 observed="type=str value='LOAD_NAME'" result=false
+  neg_selection: 'any'
+  weak_neg: None sel=None wit=None
+  measurement: ev=674 t=189 f=485 err=0 reaching=186 with_true=185 false_only=1 trace_hits=1556 anchors=308/308
+  semantic_domain: hosts=['annotation-context', 'assign-rhs', 'async-func-body', 'await-operand', 'binop-operand', 'boolop-operand', 'call-arg', 'class-body', 'comprehension-for', 'comprehension-if', 'comprehension-scope', 'condition-expr', 'decorator-expr', 'default-arg', 'dict-literal', 'elif-arm', 'else-arm', 'else-of-try', 'except-handler', 'f-string-format', 'finally-body', 'function-body', 'generator-func-body', 'if-arm', 'lambda-body', 'list-literal', 'loop-body', 'loop-else', 'match-case-body', 'match-guard', 'match-subject', 'module-level', 'nested-func-body', 'pattern-capture', 'pattern-class', 'pattern-mapping', 'pattern-or', 'pattern-sequence', 'pattern-star', 'pattern-value', 'return-value-expr', 'slice-bounds', 'starred-operand', 'subscript-index', 'try-body', 'tuple-literal', 'with-body', 'with-item'] depths=['d1', 'd1 单层', 'd2', 'd2 双层', 'd3plus 三层及以上'] entries=1610
+  notes: ['file_drifted_but_declared_anchor_resolved']
+  reasons: []
+--- rule 4 RULE-87685c80e83d (CACHE) ---
+  status: open  symbol_observed: False  guard_only: True
+  pattern: "opname == 'CACHE'"  anchor: core/cfg/ast_generator_v2.py:2684
+  witnesses: pos=['JS-AUGASSIGN-021'] neg=[]
+  neg_selection: None
+  weak_neg: {'file': 'core/cfg/region_analyzer.py', 'line': 1355, 'ast_path': 'Module.body[38].body[5].body[5].body[1].body[0].test', 'code_object': '_check_block_has_trailing_return_none', 'code_firstlineno': 1332, 'bytecode_offset': 198, 'predicate': "i.opname in ('NOP', 'CACHE', 'POP_TOP')", 'predicate_result': 'false', 'observed_value': "type=str value='LOAD_CONST'", 'expected_value': "in ('NOP', 'CACHE', 'POP_TOP')", 'pattern_class': 'opcode_in_set', 'predicate_scope': 'guard', 'guard_observed': 'subject_not_in_guard_members', 'member_projection': {'predicate': "i.opname == 'CACHE'", 'result': None, 'note': 'diagnostic only: this projection never decides predicate truth; under b1 counting the rule-level symbol_observed it feeds additionally gates proved (checker 1.2.0, adjudication 2)'}, 'selection': 'same_form_host', 'weak': True} sel='same_form_host' wit='JS-AUGASSIGN-006'
+  measurement: ev=520 t=187 f=333 err=0 reaching=186 with_true=186 false_only=0 trace_hits=1542 anchors=153/153
+  semantic_domain: hosts=['annotation-context', 'assign-rhs', 'async-func-body', 'await-operand', 'binop-operand', 'boolop-operand', 'call-arg', 'class-body', 'comprehension-for', 'comprehension-if', 'comprehension-scope', 'condition-expr', 'decorator-expr', 'default-arg', 'dict-literal', 'elif-arm', 'else-arm', 'else-of-try', 'except-handler', 'f-string-format', 'finally-body', 'function-body', 'generator-func-body', 'if-arm', 'lambda-body', 'list-literal', 'loop-body', 'loop-else', 'match-case-body', 'match-guard', 'match-subject', 'module-level', 'nested-func-body', 'pattern-capture', 'pattern-class', 'pattern-mapping', 'pattern-or', 'pattern-sequence', 'pattern-star', 'pattern-value', 'return-value-expr', 'slice-bounds', 'starred-operand', 'subscript-index', 'try-body', 'tuple-literal', 'with-body', 'with-item'] depths=['d1', 'd1 单层', 'd2', 'd2 双层', 'd3plus 三层及以上'] entries=1611
+  notes: ['weak_negative_available', 'guard_true_without_symbol_observed']
+  reasons: ['negative_witness_missing', 'anchor_source_drift']
+--- rule 5 RULE-e255ab564575 (subscr) ---
+  status: open  symbol_observed: True  guard_only: False
+  pattern: "kind == 'subscr'"  anchor: core/cfg/region_ast_generator.py:53656
+  witnesses: pos=['JS-B1-N23G'] neg=[]
+  neg_selection: None
+  weak_neg: None sel=None wit=None
+  measurement: ev=1 t=1 f=0 err=0 reaching=1 with_true=1 false_only=0 trace_hits=0 anchors=1/1
+  semantic_domain: hosts=['function-body'] depths=['d1'] entries=1
+  notes: []
+  reasons: ['negative_witness_missing', 'anchor_source_drift']
+--- rule 6 RULE-103bb62f62c8 (_frame_heads) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: 's_instrs[0].opname in _frame_heads'  anchor: core/cfg/comprehension_generator.py:840
+  witnesses: pos=['JS-ASYNCFOR-001'] neg=['JS-B1-R3NC']
+  neg_evidence: line=840 offset=566 observed="type=str value='SEND'" result=false
+  neg_selection: 'same_form_host'
+  weak_neg: None sel=None wit=None
+  measurement: ev=3 t=1 f=2 err=0 reaching=2 with_true=1 false_only=1 trace_hits=21 anchors=1/1
+  semantic_domain: hosts=['async-func-body', 'call-arg', 'class-body', 'comprehension-scope', 'module-level', 'return-value-expr', 'with-body'] depths=['d1 单层', 'd2 双层', 'd3plus 三层及以上'] entries=21
+  notes: []
+  reasons: []
+--- rule 7 RULE-ab1d4cc5ec5e (_STORE_TYPES_R61) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: '_ci.opname in _STORE_TYPES_R61'  anchor: core/cfg/region_ast_generator.py:55225
+  witnesses: pos=['JS-BOOLOP-055'] neg=[]
+  neg_selection: None
+  weak_neg: None sel=None wit=None
+  measurement: ev=2 t=1 f=1 err=0 reaching=1 with_true=1 false_only=0 trace_hits=1 anchors=2/2
+  semantic_domain: hosts=['assign-rhs'] depths=['d1 单层'] entries=1
+  notes: ['structural_negative_exemption_applied', 'file_drifted_but_declared_anchor_resolved']
+  reasons: []
+  exemption.verified: {'positive_witness_is_measured_owner': True, 'true_evaluations_measured': 1, 'anchor_matches_registration': True, 'strict_negative_witness': None}
+  exemption.registered.symbol: '_STORE_TYPES_R61'
+  exemption.registered.min_true: 1
+--- rule 8 RULE-572fd2eb12b9 (_STORE_TYPES_R61_chk) ---
+  status: proved  symbol_observed: True  guard_only: False
+  pattern: 'i.opname in _STORE_TYPES_R61_chk'  anchor: core/cfg/region_ast_generator.py:55601
+  witnesses: pos=['JS-BOOLOP-055'] neg=[]
+  neg_selection: None
+  weak_neg: None sel=None wit=None
+  measurement: ev=2 t=1 f=1 err=0 reaching=1 with_true=1 false_only=0 trace_hits=1 anchors=1/1
+  semantic_domain: hosts=['assign-rhs'] depths=['d1 单层'] entries=1
+  notes: ['structural_negative_exemption_applied', 'file_drifted_but_declared_anchor_resolved']
+  reasons: []
+  exemption.verified: {'positive_witness_is_measured_owner': True, 'true_evaluations_measured': 1, 'anchor_matches_registration': True, 'strict_negative_witness': None}
+  exemption.registered.symbol: '_STORE_TYPES_R61_chk'
+  exemption.registered.min_true: 1
+
+=== artifact sha16s ===
+judgment_space_stage3_b1_v6.json: 4594b47bd9f8efc8 (exists=True)
+proof_records_stage3_b1_v6.json: 8d500ff8bf9da579 (exists=True)
+judgment_manifest_v6.json: f02086f95a1359ea (exists=True)

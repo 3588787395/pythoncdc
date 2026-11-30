@@ -2751,3 +2751,44 @@ core/ 只经子代理改动。
   由（rag:71598 成员位观测 STORE_DEREF）；`subscr`/`_BIND_UNPACK_OPS` 补负/正
   见证；round-3 结构负证豁免裁决批（三件套/CACHE/R61 对/`_frame_heads`；[D]
   已证出列）。
+- [x] **126（已完成，2026-12-01，r221）** R3N 负见证批（Task 125 移交项：neg-8 桶
+  收口）。**6/8 闭合**：①三件套 STORE_FAST/STORE_GLOBAL/STORE_NAME 严格闭合——
+  语料首个零 STORE 模块 `r3n_zero_store.py`（2 字节裸 Name `x`，LOAD_NAME；POP_TOP；
+  含赋值模块对三条全真、docstring 发 STORE_NAME `__doc__`、嵌套推导式/函数内 store
+  不流经 agv2:938 独立代码对象）为唯一严格负见证（JS-B1-R3NA，`any` 选择，同 4 成员
+  守卫 332/286/308 站点观测 LOAD_NAME false）；②`_frame_heads` 严格闭合——
+  `r3n_asyncforbody_awaitstore.py` async-for 体内部块 `ys = [await r3n_g(x) for x in
+  xs]`（函数入口 8 候选全 ev=0：入口块在 rag:72508 前被序言重建认领；内部 await 切
+  comp CALL 块为 LOAD_CONST None 尾、后继 SEND 轮询块 cg:840 观测 SEND∉_frame_heads
+  → false-only，JS-B1-R3NC `same_form_host` rank 0）；③R61 对豁免闭合——
+  RULE-ab1d4cc5ec5e（`dominating_guard_first_iteration_true`：rag:55218-55220 守卫确立
+  `_mnn_r61[1]` 成员资格先于 rag:55224 扫描环，环首迭代即锚点 rag:55225 首评估恒真）
+  ＋RULE-572fd2eb12b9（`structural_implication_same_member_set`：rag:55597 ⇐
+  rag:55232 `_r61_stores>=2` ⇐ rag:55225 已计 ≥2 成员，rag:55205-55206/55450-55451
+  同过滤器＋rag:55207/55599 同成员集 → rag:55601 必遇 ≥1 TRUE）；rule_proof_check
+  1.2.0→1.3.0（STRUCTURAL_NEGATIVE_EXEMPTIONS ＋2，豁免集 4→6，正见证 JS-BOOLOP-055，
+  登记三要件齐备，diff 120+/1− 无其它代码触碰）。**2/8 诚实留 open**：CACHE
+  （guard_only 耦合：t=187 但 so=False/guard_only=True，b1 口径下严格负见证不改变状
+  态，弱负见证 JS-AUGASSIGN-006 不证明）；`subscr`（rag:53609-53611 kind 门控＋attr
+  分支 rag:53622-53655 全路径返回 → 锚点 rag:53656 仅 kind=='subscr' 时评估即真，
+  false-only 结构不可能，attr 探针 0 评估实证；待豁免式登记，本轮 2 豁免授权外不越
+  权）。读数：264 全量 proved 190→196（strict 190＋豁免 6）/open 74→68（no_occ 40、
+  neg 2、pfas 20、guard 6）；249 口径 196/53；v6 链 jspace 1611 条
+  `4594B47BD9F8EFC8`（v5 1609＋2）/records `8D500FF8BF9DA579`/manifest
+  `F02086F95A1359EA`，186 runs，三卫生键全净（parse_errors {}、run_failures {}、
+  partial 3 条与 v5 逐字一致），rule_proof_check/1.3.0。门禁：compare_b1 GREEN
+  （regressions=0/newly_proved=6/other_flips=0，父代理重跑一致）；双轮 proved 190 条
+  见证级 diff 恰 1 条＝RULE-4708211fe343 负见证升级（JS-ASYNCFOR-009 `same_form`
+  rank 1→JS-B1-R3NC `same_form_host` rank 0，改进非回归）；金丝雀 fo=0（with_true
+  184→186 恰＋2 新 run）；冻结 pytest 2F/282P/2XP 命中（B01＋BOUNDARY_02）；G4 彩排
+  FAIL 不变（empty_cov 82＝61 open＋21 proved 已分解：traces_v4 旧 344-universe/
+  round2 pyc 的 131 次回放，新语料从未回放，21 条 proved-uncovered 待 traces_v5 重放
+  机械补齐——路线已定型）。父代理独立复核全绿（三件套 sha16/全 sha256 复算、8 条
+  目标规则记录逐字段复算、豁免注册块复读、open_reasons 分解复算、卫生键定位复读、
+  compare_b1 正确路径重跑、见证级 diff 独立重算、金丝雀三元组复算、pytest 复跑逐字
+  命中、检查器 diff 范围核验、core/ 零改动核验、21 个落选探针删除确认）。详见
+  `round13/rows/ROW4_STAGE3_R3N.md`。移交：R4 批＝pfas-20（t=0 恒假：member 8 上下
+  文缺失（`~x`/`-x`/`+x`/Slice/YieldFrom/<lambda>/__NESTED_FUNC__/
+  SETUP_ANNOTATIONS）＋guard 12 守卫恒假）＋guard-6（so=False）so-flip 形态（预分析
+  在案）；`subscr` 豁免登记随下批；K（`ASTGeneratorV2.stack`）产品缺陷另轮。
+

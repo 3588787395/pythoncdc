@@ -1,0 +1,89 @@
+RULE RULE-4f50e56b6e25
+  symbol: STORE_FAST
+  anchor: core/cfg/ast_generator_v2.py:938
+  verdict: None
+  reason: None
+  measurement: ev=34 t=3 f=31 fo=1
+  pyc_runs_reaching_site=4 pyc_runs_with_true=3
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-e77fbe9ddbee
+  symbol: STORE_GLOBAL
+  anchor: core/cfg/ast_generator_v2.py:938
+  verdict: None
+  reason: None
+  measurement: ev=34 t=3 f=31 fo=1
+  pyc_runs_reaching_site=4 pyc_runs_with_true=3
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-840c719d57c6
+  symbol: STORE_NAME
+  anchor: core/cfg/ast_generator_v2.py:938
+  verdict: None
+  reason: None
+  measurement: ev=34 t=3 f=31 fo=1
+  pyc_runs_reaching_site=4 pyc_runs_with_true=3
+  symbol_observed=True guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-87685c80e83d
+  symbol: CACHE
+  anchor: core/cfg/ast_generator_v2.py:2684
+  verdict: None
+  reason: None
+  measurement: ev=8 t=4 f=4 fo=0
+  pyc_runs_reaching_site=4 pyc_runs_with_true=4
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-e255ab564575
+  symbol: subscr
+  anchor: core/cfg/region_ast_generator.py:53656
+  verdict: None
+  reason: None
+  measurement: ev=0 t=0 f=0 fo=0
+  pyc_runs_reaching_site=0 pyc_runs_with_true=0
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-103bb62f62c8
+  symbol: _frame_heads
+  anchor: core/cfg/comprehension_generator.py:840
+  verdict: None
+  reason: None
+  measurement: ev=4 t=1 f=3 fo=2
+  pyc_runs_reaching_site=3 pyc_runs_with_true=1
+  symbol_observed=True guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-ab1d4cc5ec5e
+  symbol: _STORE_TYPES_R61
+  anchor: core/cfg/region_ast_generator.py:55225
+  verdict: None
+  reason: None
+  measurement: ev=0 t=0 f=0 fo=0
+  pyc_runs_reaching_site=0 pyc_runs_with_true=0
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+RULE RULE-572fd2eb12b9
+  symbol: _STORE_TYPES_R61_chk
+  anchor: core/cfg/region_ast_generator.py:55601
+  verdict: None
+  reason: None
+  measurement: ev=0 t=0 f=0 fo=0
+  pyc_runs_reaching_site=0 pyc_runs_with_true=0
+  symbol_observed=False guard_only=None
+  positive=None
+  negative=None
+
+top-level keys: ['checker_id', 'counts', 'definition', 'elapsed_seconds', 'g4_check_rehearsal', 'inputs', 'options', 'rules', 'runs', 'tool', 'version']

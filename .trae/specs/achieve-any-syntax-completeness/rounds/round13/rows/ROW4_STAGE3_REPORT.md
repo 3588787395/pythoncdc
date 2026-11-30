@@ -257,3 +257,27 @@ N22U D2162EFEC841482E、N22E 4A255C42D4119C9E、N22P 1B25B7A6D6095671。
 - §9 移交清单更新：neg_missing 19→**8**；no_occ (c) 类→**25**；GO open→**6**
   （含 #18）；新增 round-3 结构负证豁免裁决批候选（三件套/CACHE/R61 对/
   `_frame_heads`；[D] 已证出列）。
+
+## 11. R3N 负见证批增补（r221，2026-12-01）
+
+- §10 移交的 round-3 负见证批落定（详 `ROW4_STAGE3_R3N.md`）：neg 8→**2**。
+  严格闭合 4——三件套 STORE_FAST/STORE_GLOBAL/STORE_NAME 经语料首个零 STORE
+  模块（`r3n_zero_store.py`＝2 字节裸 Name `x`，JS-B1-R3NA，观测 LOAD_NAME→false）
+  一次闭合三条；`_frame_heads` 经 `r3n_asyncforbody_awaitstore.py` async-for 体
+  内部 await-comp（JS-B1-R3NC，cg:840 观测 SEND→false-only）。豁免闭合 2——R61
+  对（`dominating_guard_first_iteration_true`／`structural_implication_same_
+  member_set`），`rule_proof_check` 1.2.0→1.3.0，豁免集 4→**6**（＋
+  RULE-ab1d4cc5ec5e/RULE-572fd2eb12b9）。诚实留 open 2——CACHE（guard_only 耦
+  合，so=False 下严格负见证不改变状态）；`subscr`（rag:53656 评估即真，false-only
+  结构不可能，待豁免式登记）。
+- 读数（v6 链 jspace 1611 `4594B47BD9F8EFC8`/records `8D500FF8BF9DA579`/
+  manifest `F02086F95A1359EA`，186 runs，卫生三键全净）：264 全量 proved
+  190→**196**（strict 190＋豁免 6）/open 74→**68**（no_occ 40、neg 2、pfas 20、
+  guard 6）；249 口径 196/53。compare_b1 GREEN（0/6/0）；双轮 proved 见证级 diff
+  恰 1 条＝RULE-4708211fe343 负见证升级（rank 1→0，改进）；金丝雀 fo=0；冻结
+  pytest 2F/282P/2XP 命中；G4 彩排 FAIL 不变（empty_cov 82＝61 open＋21 proved，
+  traces_v5 重放路线已定型）。父代理独立复核全绿后提交。
+- §9 移交清单更新：neg_missing 8→**2**（CACHE＋`subscr`，均定性在案）；GO open
+  6 不变；新增 R4 批候选＝pfas-20（t=0 恒假）＋guard-6（so=False）so-flip 形态
+  （预分析在 `_r3n_v5_open_dump.txt`/`_r3n_v5_query2.txt`）；`subscr` 豁免登记随
+  下批。

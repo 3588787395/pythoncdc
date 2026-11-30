@@ -1,0 +1,16 @@
+==============================================================================
+r3n_await_comp (test_repros/round13_b1/r3n_await_comp.pyc)
+  cg:177 try_generate_comprehension_assign entry               -
+  cg:728 per-comp loop                                         -
+  cg:731 pending-value elif                                    -
+  cg:766 _find_returns_pending_value_successor entry           -
+  cg:840 frame-head check                                      -
+  ra:34685 merge scan                                          -
+  ra:34690 STORE_* name kind                                   -
+  ra:34694 STORE_ATTR kind                                     -
+  ra:34699 STORE_SUBSCR kind                                   -
+  rag:53596 _build_boolop_augassign_target entry               -
+  rag:53656 'subscr' check                                     -
+  rag:55094 boolop-augassign gate                              -
+  rag:55104 augassign-target call                              -
+  rag:72508 comp claim call                                    6

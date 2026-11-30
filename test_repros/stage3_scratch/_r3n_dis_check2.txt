@@ -1,0 +1,249 @@
+[1] r3n_zero_store: module opnames=['RESUME', 'LOAD_NAME', 'POP_TOP', 'LOAD_CONST', 'RETURN_VALUE']
+    nested code objects=0; store/make_cell anywhere=[]
+    [PASS]
+[2] r3n_attr_augassign: fn (opname,arg)=[('RESUME', 0), ('LOAD_FAST', 0), ('COPY', 1), ('LOAD_ATTR', 0), ('LOAD_FAST', 1), ('JUMP_IF_FALSE_OR_POP', 1), ('LOAD_FAST', 2), ('BINARY_OP', 13), ('SWAP', 2), ('STORE_ATTR', 0), ('LOAD_CONST', 0), ('RETURN_VALUE', None)]
+    subscr opcodes anywhere=[]
+    [PASS]
+[3] r3n_await_comp: frame-head opcodes in whole module=[]
+    outer fn opnames=['MAKE_CELL', 'RETURN_GENERATOR', 'POP_TOP', 'RESUME', 'LOAD_CLOSURE', 'BUILD_TUPLE', 'LOAD_CONST', 'MAKE_FUNCTION', 'LOAD_FAST', 'GET_ITER', 'PRECALL', 'CALL', 'GET_AWAITABLE', 'LOAD_CONST', 'SEND', 'YIELD_VALUE', 'RESUME', 'JUMP_BACKWARD_NO_INTERRUPT', 'RETURN_VALUE']
+    outer fn exception table=b''
+    comp-call trigger prerequisites (MAKE_FUNCTION/GET_ITER/CALL/GET_AWAITABLE/SEND): True
+    [PASS]
+[4] r3n_for_await_comp: frame-head opcodes in whole module=[]
+    outer fn opnames=['MAKE_CELL', 'RETURN_GENERATOR', 'POP_TOP', 'RESUME', 'PUSH_NULL', 'LOAD_FAST', 'PRECALL', 'CALL', 'GET_AITER', 'GET_ANEXT', 'LOAD_CONST', 'SEND', 'YIELD_VALUE', 'RESUME', 'JUMP_BACKWARD_NO_INTERRUPT', 'STORE_FAST', 'LOAD_FAST', 'POP_JUMP_FORWARD_IF_FALSE', 'LOAD_CLOSURE', 'BUILD_TUPLE', 'LOAD_CONST', 'MAKE_FUNCTION', 'LOAD_FAST', 'GET_ITER', 'PRECALL', 'CALL', 'GET_AWAITABLE', 'LOAD_CONST', 'SEND', 'YIELD_VALUE', 'RESUME', 'JUMP_BACKWARD_NO_INTERRUPT', 'SWAP', 'POP_TOP', 'RETURN_VALUE', 'JUMP_BACKWARD', 'END_ASYNC_FOR', 'BUILD_LIST', 'RETURN_VALUE']
+    outer fn exception table=b'\x8e\x06.\x02'
+    comp-call trigger prerequisites (MAKE_FUNCTION/GET_ITER/CALL/GET_AWAITABLE/SEND): True
+    [PASS]
+[5] r3n_tryfin_comp: frame-head opcodes=[('r3n_tryfin_comp', 'PUSH_EXC_INFO', 48)]
+    outer fn exception table=b'\x82\x0b\x18\x00\x98\x0c$\x03'
+    (evidence shape: finally handler successor starts with PUSH_EXC_INFO => comprehension_generator.py:840 TRUE; this shape cannot be the rule-6 negative)
+    [EVIDENCE]
+
+SUMMARY: ALL STRUCTURAL CHECKS PASS
+==============================================================================
+[r3n_zero_store] co_name='<module>' firstlineno=1 flags=0x0 exc_table=b''
+  0           0 RESUME                   0
+
+  1           2 LOAD_NAME                0 (x)
+              4 POP_TOP
+              6 LOAD_CONST               0 (None)
+              8 RETURN_VALUE
+==============================================================================
+[r3n_attr_augassign] co_name='<module>' firstlineno=1 flags=0x0 exc_table=b''
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_attr_target at 0x000001B8A9AB2F10, file "test_repros\round13_b1\r3n_attr_augassign.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_attr_target)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+==============================================================================
+[r3n_attr_augassign] co_name='r3n_attr_target' firstlineno=1 flags=0x3 exc_table=b''
+  1           0 RESUME                   0
+
+  2           2 LOAD_FAST                0 (obj)
+              4 COPY                     1
+              6 LOAD_ATTR                0 (attr)
+             16 LOAD_FAST                1 (lhs)
+             18 JUMP_IF_FALSE_OR_POP     1 (to 22)
+             20 LOAD_FAST                2 (rhs)
+        >>   22 BINARY_OP               13 (+=)
+             26 SWAP                     2
+             28 STORE_ATTR               0 (attr)
+             38 LOAD_CONST               0 (None)
+             40 RETURN_VALUE
+==============================================================================
+[r3n_await_comp] co_name='<module>' firstlineno=1 flags=0x0 exc_table=b''
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_await_comp at 0x000001B8A9AB1E30, file "test_repros\round13_b1\r3n_await_comp.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_await_comp)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+==============================================================================
+[r3n_await_comp] co_name='r3n_await_comp' firstlineno=1 flags=0x83 exc_table=b''
+              0 MAKE_CELL                1 (g)
+
+  1           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+
+  2           8 LOAD_CLOSURE             1 (g)
+             10 BUILD_TUPLE              1
+             12 LOAD_CONST               1 (<code object <listcomp> at 0x000001B8A9AB22E0, file "test_repros\round13_b1\r3n_await_comp.py", line 2>)
+             14 MAKE_FUNCTION            8 (closure)
+             16 LOAD_FAST                0 (xs)
+             18 GET_ITER
+             20 PRECALL                  0
+             24 CALL                     0
+             34 GET_AWAITABLE            0
+             36 LOAD_CONST               0 (None)
+        >>   38 SEND                     3 (to 46)
+             40 YIELD_VALUE
+             42 RESUME                   3
+             44 JUMP_BACKWARD_NO_INTERRUPT     4 (to 38)
+        >>   46 RETURN_VALUE
+==============================================================================
+[r3n_await_comp] co_name='<listcomp>' firstlineno=2 flags=0x93 exc_table=b''
+              0 COPY_FREE_VARS           1
+
+  2           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 BUILD_LIST               0
+             10 LOAD_FAST                0 (.0)
+        >>   12 FOR_ITER                19 (to 52)
+             14 STORE_FAST               1 (x)
+             16 PUSH_NULL
+             18 LOAD_DEREF               2 (g)
+             20 LOAD_FAST                1 (x)
+             22 PRECALL                  1
+             26 CALL                     1
+             36 GET_AWAITABLE            0
+             38 LOAD_CONST               0 (None)
+        >>   40 SEND                     3 (to 48)
+             42 YIELD_VALUE
+             44 RESUME                   3
+             46 JUMP_BACKWARD_NO_INTERRUPT     4 (to 40)
+        >>   48 LIST_APPEND              2
+             50 JUMP_BACKWARD           20 (to 12)
+        >>   52 RETURN_VALUE
+==============================================================================
+[r3n_for_await_comp] co_name='<module>' firstlineno=1 flags=0x0 exc_table=b''
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_for_await_comp at 0x000001B8A9A996B0, file "test_repros\round13_b1\r3n_for_await_comp.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_for_await_comp)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+==============================================================================
+[r3n_for_await_comp] co_name='r3n_for_await_comp' firstlineno=1 flags=0x83 exc_table=b'\x8e\x06.\x02'
+              0 MAKE_CELL                2 (g)
+
+  1           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+
+  2           8 PUSH_NULL
+             10 LOAD_FAST                0 (ait)
+             12 PRECALL                  0
+             16 CALL                     0
+             26 GET_AITER
+        >>   28 GET_ANEXT
+             30 LOAD_CONST               0 (None)
+        >>   32 SEND                     3 (to 40)
+             34 YIELD_VALUE
+             36 RESUME                   3
+             38 JUMP_BACKWARD_NO_INTERRUPT     4 (to 32)
+        >>   40 STORE_FAST               3 (i)
+
+  3          42 LOAD_FAST                3 (i)
+             44 POP_JUMP_FORWARD_IF_FALSE    22 (to 90)
+
+  4          46 LOAD_CLOSURE             2 (g)
+             48 BUILD_TUPLE              1
+             50 LOAD_CONST               1 (<code object <listcomp> at 0x000001B8A9AB2F10, file "test_repros\round13_b1\r3n_for_await_comp.py", line 4>)
+             52 MAKE_FUNCTION            8 (closure)
+             54 LOAD_FAST                1 (xs)
+             56 GET_ITER
+             58 PRECALL                  0
+             62 CALL                     0
+             72 GET_AWAITABLE            0
+             74 LOAD_CONST               0 (None)
+        >>   76 SEND                     3 (to 84)
+             78 YIELD_VALUE
+             80 RESUME                   3
+             82 JUMP_BACKWARD_NO_INTERRUPT     4 (to 76)
+        >>   84 SWAP                     2
+             86 POP_TOP
+             88 RETURN_VALUE
+
+  3     >>   90 JUMP_BACKWARD           32 (to 28)
+
+  2     >>   92 END_ASYNC_FOR
+
+  5          94 BUILD_LIST               0
+             96 RETURN_VALUE
+ExceptionTable:
+  28 to 38 -> 92 [1]
+==============================================================================
+[r3n_for_await_comp] co_name='<listcomp>' firstlineno=4 flags=0x93 exc_table=b''
+              0 COPY_FREE_VARS           1
+
+  4           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 BUILD_LIST               0
+             10 LOAD_FAST                0 (.0)
+        >>   12 FOR_ITER                19 (to 52)
+             14 STORE_FAST               1 (x)
+             16 PUSH_NULL
+             18 LOAD_DEREF               2 (g)
+             20 LOAD_FAST                1 (x)
+             22 PRECALL                  1
+             26 CALL                     1
+             36 GET_AWAITABLE            0
+             38 LOAD_CONST               0 (None)
+        >>   40 SEND                     3 (to 48)
+             42 YIELD_VALUE
+             44 RESUME                   3
+             46 JUMP_BACKWARD_NO_INTERRUPT     4 (to 40)
+        >>   48 LIST_APPEND              2
+             50 JUMP_BACKWARD           20 (to 12)
+        >>   52 RETURN_VALUE
+==============================================================================
+[r3n_tryfin_comp] co_name='<module>' firstlineno=1 flags=0x0 exc_table=b''
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_tryfin_comp at 0x000001B8A9AA6AB0, file "test_repros\round13_b1\r3n_tryfin_comp.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_tryfin_comp)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+==============================================================================
+[r3n_tryfin_comp] co_name='r3n_tryfin_comp' firstlineno=1 flags=0x3 exc_table=b'\x82\x0b\x18\x00\x98\x0c$\x03'
+  1           0 RESUME                   0
+
+  2           2 NOP
+
+  3           4 LOAD_CONST               1 (<code object <listcomp> at 0x000001B8A9C763F0, file "test_repros\round13_b1\r3n_tryfin_comp.py", line 3>)
+              6 MAKE_FUNCTION            0
+              8 LOAD_FAST                0 (xs)
+             10 GET_ITER
+             12 PRECALL                  0
+             16 CALL                     0
+
+  5          26 PUSH_NULL
+             28 LOAD_FAST                1 (cleanup)
+             30 PRECALL                  0
+             34 CALL                     0
+             44 POP_TOP
+             46 RETURN_VALUE
+        >>   48 PUSH_EXC_INFO
+             50 PUSH_NULL
+             52 LOAD_FAST                1 (cleanup)
+             54 PRECALL                  0
+             58 CALL                     0
+             68 POP_TOP
+             70 RERAISE                  0
+        >>   72 COPY                     3
+             74 POP_EXCEPT
+             76 RERAISE                  1
+ExceptionTable:
+  4 to 24 -> 48 [0]
+  48 to 70 -> 72 [1] lasti
+==============================================================================
+[r3n_tryfin_comp] co_name='<listcomp>' firstlineno=3 flags=0x13 exc_table=b''
+  3           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                 7 (to 22)
+              8 STORE_FAST               1 (x)
+             10 LOAD_FAST                1 (x)
+             12 LOAD_CONST               0 (1)
+             14 BINARY_OP                0 (+)
+             18 LIST_APPEND              2
+             20 JUMP_BACKWARD            8 (to 6)
+        >>   22 RETURN_VALUE

@@ -1,0 +1,200 @@
+========================================================================
+[1] ZERO-STORE module: '1' (no docstring)
+========================================================================
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (None)
+              4 RETURN_VALUE
+
+module opnames: ['RESUME', 'LOAD_CONST', 'RETURN_VALUE']
+nested code objects: 0
+STORE*/MAKE_CELL in module code: []  -> PASS (none)
+STORE*/MAKE_CELL anywhere (incl. nested): [] -> PASS (none)
+
+========================================================================
+[2] ATTR-AUGASSIGN-BOOLOP module
+========================================================================
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_attr_target at 0x000001E1191F1F20, file "test_repros\round13_b1\r3n_attr_augassign.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_attr_target)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+
+-- function body dis --
+  1           0 RESUME                   0
+
+  2           2 LOAD_FAST                0 (obj)
+              4 COPY                     1
+              6 LOAD_ATTR                0 (attr)
+             16 LOAD_FAST                1 (lhs)
+             18 JUMP_IF_FALSE_OR_POP     1 (to 22)
+             20 LOAD_FAST                2 (rhs)
+        >>   22 BINARY_OP               13 (+=)
+             26 SWAP                     2
+             28 STORE_ATTR               0 (attr)
+             38 LOAD_CONST               0 (None)
+             40 RETURN_VALUE
+
+  STORE_ATTR present                         PASS
+  BINARY_OP present                          PASS
+  boolop JUMP_IF_FALSE_OR_POP present        PASS
+  no STORE_SUBSCR                            PASS
+  no BINARY_SUBSCR                           PASS
+  BINARY_OP args (need >=13 for inplace): [('BINARY_OP', 13)]
+
+========================================================================
+[3] TRY/FINALLY + RETURN LISTCOMP module dis
+========================================================================
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_tryfin_comp at 0x000001E1191E6BC0, file "test_repros\round13_b1\r3n_tryfin_comp.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_tryfin_comp)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+
+-- function body dis --
+  1           0 RESUME                   0
+
+  2           2 NOP
+
+  3           4 LOAD_CONST               1 (<code object <listcomp> at 0x000001E1193ADD70, file "test_repros\round13_b1\r3n_tryfin_comp.py", line 3>)
+              6 MAKE_FUNCTION            0
+              8 LOAD_FAST                0 (xs)
+             10 GET_ITER
+             12 PRECALL                  0
+             16 CALL                     0
+
+  5          26 PUSH_NULL
+             28 LOAD_FAST                1 (cleanup)
+             30 PRECALL                  0
+             34 CALL                     0
+             44 POP_TOP
+             46 RETURN_VALUE
+        >>   48 PUSH_EXC_INFO
+             50 PUSH_NULL
+             52 LOAD_FAST                1 (cleanup)
+             54 PRECALL                  0
+             58 CALL                     0
+             68 POP_TOP
+             70 RERAISE                  0
+        >>   72 COPY                     3
+             74 POP_EXCEPT
+             76 RERAISE                  1
+ExceptionTable:
+  4 to 24 -> 48 [0]
+  48 to 70 -> 72 [1] lasti
+
+-- function exception table --
+ExceptionTable:
+  4 to 24 -> 48 [0]
+  48 to 70 -> 72 [1] lasti
+  PUSH_EXC_INFO in function: True
+  RESUME positions: [0]
+
+========================================================================
+[4] TRY/FINALLY + RETURN DICTCOMP module dis
+========================================================================
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 (<code object r3n_tryfin_dictcomp at 0x000001E119218FA0, file "test_repros\round13_b1\r3n_tryfin_dictcomp.py", line 1>)
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (r3n_tryfin_dictcomp)
+              8 LOAD_CONST               1 (None)
+             10 RETURN_VALUE
+
+-- function body dis --
+  1           0 RESUME                   0
+
+  2           2 NOP
+
+  3           4 LOAD_CONST               1 (<code object <dictcomp> at 0x000001E11932DA70, file "test_repros\round13_b1\r3n_tryfin_dictcomp.py", line 3>)
+              6 MAKE_FUNCTION            0
+              8 LOAD_FAST                0 (d)
+             10 LOAD_METHOD              0 (items)
+             32 PRECALL                  0
+             36 CALL                     0
+             46 GET_ITER
+             48 PRECALL                  0
+             52 CALL                     0
+
+  5          62 PUSH_NULL
+             64 LOAD_FAST                1 (cleanup)
+             66 PRECALL                  0
+             70 CALL                     0
+             80 POP_TOP
+             82 RETURN_VALUE
+        >>   84 PUSH_EXC_INFO
+             86 PUSH_NULL
+             88 LOAD_FAST                1 (cleanup)
+             90 PRECALL                  0
+             94 CALL                     0
+            104 POP_TOP
+            106 RERAISE                  0
+        >>  108 COPY                     3
+            110 POP_EXCEPT
+            112 RERAISE                  1
+ExceptionTable:
+  4 to 60 -> 84 [0]
+  84 to 106 -> 108 [1] lasti
+
+-- function exception table --
+ExceptionTable:
+  4 to 60 -> 84 [0]
+  84 to 106 -> 108 [1] lasti
+  PUSH_EXC_INFO in function: True
+  RESUME positions: [0]
+
+========================================================================
+[5] e09b_g6_async_comps.pyc (known positive run) - a_one
+========================================================================
+  2           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+
+  3           6 PUSH_NULL
+              8 LOAD_FAST                0 (ait)
+             10 PRECALL                  0
+             14 CALL                     0
+             24 GET_AITER
+        >>   26 GET_ANEXT
+             28 LOAD_CONST               0 (None)
+        >>   30 SEND                     3 (to 38)
+             32 YIELD_VALUE
+             34 RESUME                   3
+             36 JUMP_BACKWARD_NO_INTERRUPT     4 (to 30)
+        >>   38 STORE_FAST               2 (i)
+
+  4          40 LOAD_FAST                2 (i)
+             42 POP_JUMP_FORWARD_IF_FALSE    20 (to 84)
+
+  5          44 LOAD_CONST               1 (<code object <listcomp> at 0x000001E1191A2A30, file "F:\Downloads\pythoncdc-main\test_repros\round3\e09b_g6_async_comps.py", line 5>)
+             46 MAKE_FUNCTION            0
+             48 LOAD_FAST                1 (xs)
+             50 GET_ITER
+             52 PRECALL                  0
+             56 CALL                     0
+             66 GET_AWAITABLE            0
+             68 LOAD_CONST               0 (None)
+        >>   70 SEND                     3 (to 78)
+             72 YIELD_VALUE
+             74 RESUME                   3
+             76 JUMP_BACKWARD_NO_INTERRUPT     4 (to 70)
+        >>   78 SWAP                     2
+             80 POP_TOP
+             82 RETURN_VALUE
+
+  4     >>   84 JUMP_BACKWARD           30 (to 26)
+
+  3     >>   86 END_ASYNC_FOR
+
+  6          88 BUILD_LIST               0
+             90 RETURN_VALUE
+ExceptionTable:
+  26 to 36 -> 86 [1]
+
+-- a_one exception table --
+ExceptionTable:
+  26 to 36 -> 86 [1]
