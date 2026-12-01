@@ -99,7 +99,7 @@ import os
 import sys
 import time
 
-TOOL_VERSION = "1.3.0"
+TOOL_VERSION = "1.4.0"
 DEFINITION_VERSION = ("G4 proof theory v1.1 (draft, pending review; guard-scope predicates "
                       "and separate IR-marker kinds)")
 DEFINITION_DOC = "fresh/gate_g4/G4_PROOF_THEORY.md"
@@ -435,6 +435,71 @@ STRUCTURAL_NEGATIVE_EXEMPTIONS = {
             "single false evaluation falls inside the true-owning run).  "
             "Positive witness JS-BOOLOP-055 measured the rule true (observed "
             "STORE_FAST at bytecode_offset 16830)."
+        ),
+    },
+    # ---- R4a batch (round 13 B1, stage-3 R4a, r4a-builder 2026-12-01):
+    # the subscr augassign-target branch of _build_boolop_augassign_target
+    # (core/cfg/region_ast_generator.py, def firstlineno 53596).  The kind
+    # dispatch guard at rag L53610 admits only ('attr', 'subscr'); the attr
+    # arm (L53622-53655) returns on every path, so rag L53656 is evaluated
+    # only with kind == 'subscr' and the predicate is true at every
+    # evaluation: a strict 4.1(3) false-only run cannot exist, and the rule
+    # is registered under ruling 4 instead of a constructed negative.
+    "RULE-e255ab564575": {
+        "symbol": "subscr",
+        "pattern": "dominating_guard_branch_tail_true",
+        "positive_witness_entry": "JS-B1-N23G",
+        "min_true_evaluations": 1,
+        "anchor": "core/cfg/region_ast_generator.py:53656",
+        "structural_evidence": {
+            "dominating_guard": {
+                "file": "core/cfg/region_ast_generator.py",
+                "guard_lines": [53609, 53610, 53611],
+                "guard_text": (
+                    "kind = getattr(region, 'augassign_target_kind', None)\n"
+                    "if kind not in ('attr', 'subscr'):\n"
+                    "    return None"
+                ),
+                "attr_arm_lines": [53622, 53655],
+                "attr_arm_all_paths_return": [
+                    [53628, 53629, "no LOAD_ATTR in the block -> return None"],
+                    [53637, 53638, "empty obj_instrs -> return None"],
+                    [53647, 53648,
+                     "reconstruction failed and no fallback load "
+                     "instruction -> return None"],
+                    [53650, 53655, "return the Attribute dict (Store ctx)"],
+                ],
+                "predicate_line": 53656,
+                "predicate_text": "if kind == 'subscr':",
+                "branch_tail_argument": (
+                    "The dispatch guard at rag L53609-53611 binds kind from "
+                    "region.augassign_target_kind and returns None unless "
+                    "kind is 'attr' or 'subscr'; the attr arm (L53622-53655) "
+                    "returns on every path, so execution reaches L53656 only "
+                    "with kind == 'subscr' and every evaluation of the "
+                    "predicate at L53656 is true."
+                ),
+            },
+            "measured_v6": {
+                "runs_with_true": 1, "runs_false_only": 0,
+                "true_evaluations": 1, "false_evaluations": 0,
+            },
+        },
+        "rationale": (
+            "subscr (rag L53656, \"if kind == 'subscr':\") is the "
+            "augassign-subscript target branch of "
+            "_build_boolop_augassign_target, the only site of "
+            "RULE-e255ab564575 (single anchor).  The dispatch guard at rag "
+            "L53609-53611 requires region.augassign_target_kind to be 'attr' "
+            "or 'subscr' before the body runs, the attr arm (L53622-53655) "
+            "returns on every path, and the only remaining way to reach "
+            "L53656 is kind == 'subscr', so every evaluation of the "
+            "predicate is true and a strict 4.1(3) negative (a false-only "
+            "run) is structurally impossible (v6: 1/1 reaching runs measured "
+            "true, 0 false evaluations, 0 false-only runs).  Positive "
+            "witness JS-B1-N23G (n23_subscr_augassign, x[i] += augassign "
+            "target) measured the rule true (observed 'subscr' at "
+            "bytecode_offset 640)."
         ),
     },
 }

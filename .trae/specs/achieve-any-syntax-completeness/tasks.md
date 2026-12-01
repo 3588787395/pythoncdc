@@ -2791,4 +2791,44 @@ core/ 只经子代理改动。
   文缺失（`~x`/`-x`/`+x`/Slice/YieldFrom/<lambda>/__NESTED_FUNC__/
   SETUP_ANNOTATIONS）＋guard 12 守卫恒假）＋guard-6（so=False）so-flip 形态（预分析
   在案）；`subscr` 豁免登记随下批；K（`ASTGeneratorV2.stack`）产品缺陷另轮。
+- [x] **127（已完成，2026-12-01，r222）** R4a so-flip 批（Task 126 移交项：R4＝
+  pfas-20＋guard-6；26 目标拆 R4a/R4b，R4a 收敛可银行项）。**11/27 闭合**：
+  严格 10——UNARY_NEGATIVE/UNARY_POSITIVE（`if -x:`/`if +x:` 形态，agv2:6589
+  三成员共享守卫 so-flip；判官 tracer 的 run_resolved 语义（单 pyc run 内首对
+  真假后解析规则）使 -x/+x 必须分立文件——r4_unary.py/r4_unary_pos.py）＋
+  _LITERAL_BUILD_OPS/_lit_skip_ops（walrus 对偶文件互为负见证）＋
+  _BIND_UNPACK_OPS/_STORE_CHK_P21/_pad/_v105_sub_attr（pfas 8）＋DELETE_GLOBAL/
+  STORE_DEREF（guard 2；STORE_DEREF 经嵌套函数根提升 r4_store_deref__f.pyc——
+  模块根无 cellvar 结构不可达（判官 top_level_code 语义），walrus (w := 3) 使
+  w 成嵌套 f 的 cellvar，提升 f 根走区域管线 rag:71598 四成员守卫成员位观测；
+  提升纪律 7 条件全合规：真编译产物/co_name 确定性选取/双编译＋跨进程 sha16
+  稳定/非模块根强制/input_model 披露）；豁免 1——subscr（R3N §5 定性兑现：
+  rag:53609-53611 kind∈('attr','subscr') 门控＋attr 分支 rag:53622-53655 全路径
+  返回 → 锚点 rag:53656 评估即真，false-only 结构不可能；rule_proof_check
+  1.3.0→1.4.0，STRUCTURAL_NEGATIVE_EXEMPTIONS ＋1＝7，模式
+  dominating_guard_branch_tail_true，正见证 JS-B1-N23G（t=1，offset 640））。
+  **16 诚实留 open（R4b）**：pfas 12（<lambda>/Iter/SETUP_ANNOTATIONS/Slice/
+  UNARY_INVERT/YieldFrom/__NESTED_FUNC__/_b113_stop_ops/_b68_machinery/
+  _kop_names/_TRUE_POLARITY_COND_JUMP/_pre_store_ops——硬 cg 锚）＋guard 4
+  （EXTENDED_ARG（t 181→192 so=False：dis 指令流疑似消解 EXTENDED_ARG 前缀）/
+  GenExpr/LOAD_CLASSDEREF（类体根提升 r4_load_classderef__C.pyc 未翻 so：agv2:
+  1121 投影 25 评 0 真，机制移交 R4b 调查）/Lambda）＋neg 1（CACHE guard_only
+  耦合）。读数：264 全量 proved 196→207（strict 200＋豁免 7）/open 68→57
+  （no_occ 40、neg 1、pfas 12、guard 4）；249 口径 207/42；v7 链 jspace 1622 条
+  `CC6E47806DEC1292`（v6 1611＋11：9 模块根＋2 提升根）/records
+  `3E497E73E6B70DDA`/manifest `D44A2F2F275358C0`，197 runs，runtime 249.2s，
+  三卫生键全净（partial 3 与 v6 逐字一致），rule_proof_check/1.4.0。门禁：
+  compare_b1 GREEN（regressions=0/newly_proved=11/other_flips=0/run_failures
+  0/0/added=0，父直跑）；双轮 proved 196 条见证级 diff 4 条＝IS_OP/CONTAINS_OP/
+  _WALRUS_INTEGRATING_OPS/_STORE_OPS_R19N3 负见证选择位移（新语料 rank 更高，
+  正见证/证据签名全不变，严格性无损，逐条登记）；264 规则 ev/t/f/fo/reach/
+  with_true 单调性零违例；金丝雀 fo=0（with_true 186→197）；冻结 pytest
+  2F/282P/2XP 命中（B01＋BOUNDARY_02）；G4 彩排 FAIL 不变（empty_cov 82）。
+  过程披露：r4 前驱批 10.5h 上下文耗尽亡故（26 目标诊断＋23 探针链在案移交）；
+  r4a-builder 三亡（上下文递进耗尽），第三亡后父代理直接接管机械化尾部（v7
+  构建/判官/门禁全父直跑）；构建脚本跨进程确定性验证（11 pyc sha16 两轮逐一
+  相同）。详见 `round13/rows/ROW4_STAGE3_R4A.md`。移交：R4b＝pfas 12＋guard 4
+  硬锚批（前驱探针/诊断/试验在案：_r4_probe_src*、_r4_diag_*、src2 变体）＋
+  LOAD_CLASSDEREF 提升机制调查＋EXTENDED_ARG dis 消解定性；G4 traces_v5 重放；
+  K 产品缺陷另轮。
 

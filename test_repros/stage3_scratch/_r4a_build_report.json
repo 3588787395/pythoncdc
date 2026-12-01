@@ -1,0 +1,203 @@
+{
+ "mode": "v7",
+ "pycs": [
+  {
+   "entry": "JS-B1-R4A01",
+   "pyc": "test_repros/round13_b1/r4_delete_global.pyc",
+   "pyc_sha16": "569728c150dd7ef5",
+   "pyc_sha256": "569728c150dd7ef5996edd0c33c06aa79bcfe6a257106163762fab131c769788",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A02",
+   "pyc": "test_repros/round13_b1/r4_unary.pyc",
+   "pyc_sha16": "5d056d0727863423",
+   "pyc_sha256": "5d056d0727863423a814bfb70083b3f437bbe05b5f9819e7aea7734234493851",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A03",
+   "pyc": "test_repros/round13_b1/r4_unary_pos.pyc",
+   "pyc_sha16": "abe391bc03b4b2b2",
+   "pyc_sha256": "abe391bc03b4b2b2684186bfce56256cb5f9bb0ccc893eaa048e62a125e653c5",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A04",
+   "pyc": "test_repros/round13_b1/r4_literal_build.pyc",
+   "pyc_sha16": "0b8162857a4f5c96",
+   "pyc_sha256": "0b8162857a4f5c96a4ba2fd23abe9ec3ea325301a9aa88bf86b1d4469c3226a1",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A05",
+   "pyc": "test_repros/round13_b1/r4_lit_skip.pyc",
+   "pyc_sha16": "2134e9c88c08a281",
+   "pyc_sha256": "2134e9c88c08a28154da53c26f695ed8519719793bc53479eb5f5fc33238a56e",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A06",
+   "pyc": "test_repros/round13_b1/r4_bind_unpack.pyc",
+   "pyc_sha16": "64f3dcd1486aa993",
+   "pyc_sha256": "64f3dcd1486aa99397e909e42040b1a761dd3912aeb0ab0baafdbd7922a0386b",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A07",
+   "pyc": "test_repros/round13_b1/r4_store_chk_p21.pyc",
+   "pyc_sha16": "d728a1a32de8f9ad",
+   "pyc_sha256": "d728a1a32de8f9ad38a80a438dde8b09b92cffaf6dbff529cf11c3c520698c27",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A08",
+   "pyc": "test_repros/round13_b1/r4_pad.pyc",
+   "pyc_sha16": "efdaa654591cb5c0",
+   "pyc_sha256": "efdaa654591cb5c01ff1e0e631b73a13e2b0838a516d9869fa00ceb1b710fe12",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A09",
+   "pyc": "test_repros/round13_b1/r4_v105_sub_attr.pyc",
+   "pyc_sha16": "2c3f9bd714055eec",
+   "pyc_sha256": "2c3f9bd714055eec4856184166822784dd9577b72300bc259deb0af6113e6574",
+   "kind": "module-root"
+  },
+  {
+   "entry": "JS-B1-R4A10",
+   "pyc": "test_repros/round13_b1/r4_store_deref__f.pyc",
+   "pyc_sha16": "70ac39b8302c8422",
+   "pyc_sha256": "70ac39b8302c84223a947a6cd790b502f69ac439adb3feef2cda63914be8f54f",
+   "kind": "promoted-root",
+   "root_co_name": "f",
+   "root_firstlineno": 23,
+   "root_cellvars": [
+    "w"
+   ],
+   "root_freevars": []
+  },
+  {
+   "entry": "JS-B1-R4A11",
+   "pyc": "test_repros/round13_b1/r4_load_classderef__C.pyc",
+   "pyc_sha16": "f71ba3cb751b3899",
+   "pyc_sha256": "f71ba3cb751b3899b6b43499c94ecc10a3357375701ce0d9fc2af7da10672b86",
+   "kind": "promoted-root",
+   "root_co_name": "C",
+   "root_firstlineno": 25,
+   "root_cellvars": [],
+   "root_freevars": [
+    "x"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "JS-B1-R4A01",
+   "p_j": "test_repros/round13_b1/r4_delete_global.py",
+   "pyc": "test_repros/round13_b1/r4_delete_global.pyc",
+   "form": "Delete",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "del-global"
+  },
+  {
+   "id": "JS-B1-R4A02",
+   "p_j": "test_repros/round13_b1/r4_unary.py",
+   "pyc": "test_repros/round13_b1/r4_unary.pyc",
+   "form": "If",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "unary-neg-if"
+  },
+  {
+   "id": "JS-B1-R4A03",
+   "p_j": "test_repros/round13_b1/r4_unary_pos.py",
+   "pyc": "test_repros/round13_b1/r4_unary_pos.pyc",
+   "form": "If",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "unary-pos-if"
+  },
+  {
+   "id": "JS-B1-R4A04",
+   "p_j": "test_repros/round13_b1/r4_literal_build.py",
+   "pyc": "test_repros/round13_b1/r4_literal_build.pyc",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "literal-build-walrus"
+  },
+  {
+   "id": "JS-B1-R4A05",
+   "p_j": "test_repros/round13_b1/r4_lit_skip.py",
+   "pyc": "test_repros/round13_b1/r4_lit_skip.pyc",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "lit-skip-walrus"
+  },
+  {
+   "id": "JS-B1-R4A06",
+   "p_j": "test_repros/round13_b1/r4_bind_unpack.py",
+   "pyc": "test_repros/round13_b1/r4_bind_unpack.pyc",
+   "form": "With",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "with-unpack"
+  },
+  {
+   "id": "JS-B1-R4A07",
+   "p_j": "test_repros/round13_b1/r4_store_chk_p21.py",
+   "pyc": "test_repros/round13_b1/r4_store_chk_p21.pyc",
+   "form": "Expr",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "store-chk-p21"
+  },
+  {
+   "id": "JS-B1-R4A08",
+   "p_j": "test_repros/round13_b1/r4_pad.py",
+   "pyc": "test_repros/round13_b1/r4_pad.pyc",
+   "form": "DictComp",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "pad-cond-key"
+  },
+  {
+   "id": "JS-B1-R4A09",
+   "p_j": "test_repros/round13_b1/r4_v105_sub_attr.py",
+   "pyc": "test_repros/round13_b1/r4_v105_sub_attr.pyc",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "v105-sub-attr"
+  },
+  {
+   "id": "JS-B1-R4A10",
+   "p_j": "test_repros/round13_b1/r4_store_deref.py",
+   "pyc": "test_repros/round13_b1/r4_store_deref__f.pyc",
+   "form": "NamedExpr",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "store-deref-func-root"
+  },
+  {
+   "id": "JS-B1-R4A11",
+   "p_j": "test_repros/round13_b1/r4_load_classderef.py",
+   "pyc": "test_repros/round13_b1/r4_load_classderef__C.pyc",
+   "form": "ClassDef",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "load-classderef-class-root"
+  }
+ ],
+ "v7": {
+  "path": "test_repros/stage3_scratch/judgment_space_stage3_b1_v7.json",
+  "entries": 1622,
+  "v6_entries": 1611,
+  "new_entries": 11,
+  "sha16": "cc6e47806dec1292",
+  "sha256": "cc6e47806dec12921df89c7ceea8de63ebf476c689d8e99dece1acd75f84d3ae"
+ }
+}

@@ -1,0 +1,1589 @@
+{
+ "source": "test_repros/stage3_scratch/proof_records_stage3_b1_v6.json",
+ "predicate_false_at_site": [
+  {
+   "rule_id": "RULE-4773744d80c4",
+   "symbol": "<lambda>",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": null,
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/code_generator.py:1419",
+   "anchors": [
+    "core/cfg/code_generator.py:1419"
+   ],
+   "measurement": {
+    "predicate_evaluations": 1938,
+    "true_evaluations": 0,
+    "false_evaluations": 1938,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 175,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 175,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-d46e58a97d98",
+   "symbol": "Iter",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": null,
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/code_generator.py:2775",
+   "anchors": [
+    "core/cfg/code_generator.py:2775"
+   ],
+   "measurement": {
+    "predicate_evaluations": 461,
+    "true_evaluations": 0,
+    "false_evaluations": 461,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 24,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 24,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-bed4750b6923",
+   "symbol": "SETUP_ANNOTATIONS",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": null,
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:957",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:957",
+    "core/cfg/region_ast_generator.py:58932"
+   ],
+   "measurement": {
+    "predicate_evaluations": 700,
+    "true_evaluations": 0,
+    "false_evaluations": 700,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 28,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 28,
+    "trace_hit_entries": 0,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-1dc9e2f98754",
+   "symbol": "Slice",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": null,
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/code_generator.py:2915",
+   "anchors": [
+    "core/cfg/code_generator.py:2915"
+   ],
+   "measurement": {
+    "predicate_evaluations": 381,
+    "true_evaluations": 0,
+    "false_evaluations": 381,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 21,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 21,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-097f2c50ba6b",
+   "symbol": "UNARY_INVERT",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "UNARY_NEGATIVE",
+     "UNARY_NOT",
+     "UNARY_POSITIVE",
+     "UNARY_INVERT"
+    ],
+    "name": null,
+    "member_count": 4,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "_ki.opname == 'UNARY_INVERT'",
+    "evaluations_at_true_guard": 0,
+    "true": 0,
+    "false_at_true_guard": 0,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:52096",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:52096",
+    "core/cfg/region_ast_generator.py:52869",
+    "core/cfg/region_ast_generator.py:60495",
+    "core/cfg/region_ast_generator.py:60701"
+   ],
+   "measurement": {
+    "predicate_evaluations": 70,
+    "true_evaluations": 0,
+    "false_evaluations": 70,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 10,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 10,
+    "trace_hit_entries": 0,
+    "anchors_located": 4,
+    "anchors_declared": 4
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-da070a431a90",
+   "symbol": "UNARY_NEGATIVE",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "UNARY_NOT",
+     "UNARY_POSITIVE",
+     "UNARY_NEGATIVE"
+    ],
+    "name": null,
+    "member_count": 3,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "opname == 'UNARY_NEGATIVE'",
+    "evaluations_at_true_guard": 0,
+    "true": 0,
+    "false_at_true_guard": 0,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/ast_generator_v2.py:6589",
+   "anchors": [
+    "core/cfg/ast_generator_v2.py:6589",
+    "core/cfg/ast_generator_v2.py:10673",
+    "core/cfg/ast_generator_v2.py:16448",
+    "core/cfg/comprehension_generator.py:2216",
+    "core/cfg/region_ast_generator.py:52092",
+    "core/cfg/region_ast_generator.py:52865",
+    "core/cfg/region_ast_generator.py:60495",
+    "core/cfg/region_ast_generator.py:60701"
+   ],
+   "measurement": {
+    "predicate_evaluations": 290,
+    "true_evaluations": 0,
+    "false_evaluations": 290,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 48,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 48,
+    "trace_hit_entries": 0,
+    "anchors_located": 8,
+    "anchors_declared": 8
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-b85ddfe6b1a8",
+   "symbol": "UNARY_POSITIVE",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "UNARY_NOT",
+     "UNARY_POSITIVE",
+     "UNARY_NEGATIVE"
+    ],
+    "name": null,
+    "member_count": 3,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "opname == 'UNARY_POSITIVE'",
+    "evaluations_at_true_guard": 0,
+    "true": 0,
+    "false_at_true_guard": 0,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/ast_generator_v2.py:6589",
+   "anchors": [
+    "core/cfg/ast_generator_v2.py:6589",
+    "core/cfg/ast_generator_v2.py:10673",
+    "core/cfg/ast_generator_v2.py:16448",
+    "core/cfg/comprehension_generator.py:2216",
+    "core/cfg/region_ast_generator.py:52094",
+    "core/cfg/region_ast_generator.py:52867",
+    "core/cfg/region_ast_generator.py:60495",
+    "core/cfg/region_ast_generator.py:60701"
+   ],
+   "measurement": {
+    "predicate_evaluations": 290,
+    "true_evaluations": 0,
+    "false_evaluations": 290,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 48,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 48,
+    "trace_hit_entries": 0,
+    "anchors_located": 8,
+    "anchors_declared": 8
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-0453cb2cf048",
+   "symbol": "YieldFrom",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "Yield",
+     "YieldFrom"
+    ],
+    "name": null,
+    "member_count": 2,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "node_type == 'YieldFrom'",
+    "evaluations_at_true_guard": 0,
+    "true": 0,
+    "false_at_true_guard": 0,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/code_generator.py:2981",
+   "anchors": [
+    "core/cfg/code_generator.py:2981",
+    "core/cfg/code_generator.py:4742"
+   ],
+   "measurement": {
+    "predicate_evaluations": 385,
+    "true_evaluations": 0,
+    "false_evaluations": 385,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 21,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 21,
+    "trace_hit_entries": 0,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-a6c5590d7e93",
+   "symbol": "_BIND_UNPACK_OPS",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_BIND_UNPACK_OPS",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_analyzer.py:16990",
+   "anchors": [
+    "core/cfg/region_analyzer.py:16990"
+   ],
+   "measurement": {
+    "predicate_evaluations": 1,
+    "true_evaluations": 0,
+    "false_evaluations": 1,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 1,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 1,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-b6cb0f6833d9",
+   "symbol": "_LITERAL_BUILD_OPS",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_LITERAL_BUILD_OPS",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:74270",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:74270"
+   ],
+   "measurement": {
+    "predicate_evaluations": 12,
+    "true_evaluations": 0,
+    "false_evaluations": 12,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 3,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 3,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-4982a763071c",
+   "symbol": "_STORE_CHK_P21",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_STORE_CHK_P21",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:54888",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:54888"
+   ],
+   "measurement": {
+    "predicate_evaluations": 50,
+    "true_evaluations": 0,
+    "false_evaluations": 50,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 7,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 7,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-d0e49b29cc07",
+   "symbol": "_TRUE_POLARITY_COND_JUMP_OPS",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_TRUE_POLARITY_COND_JUMP_OPS",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:56597",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:56597"
+   ],
+   "measurement": {
+    "predicate_evaluations": 3,
+    "true_evaluations": 0,
+    "false_evaluations": 3,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 3,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 3,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-938087af729e",
+   "symbol": "__NESTED_FUNC__",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "member",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": null,
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/code_generator.py:3083",
+   "anchors": [
+    "core/cfg/code_generator.py:3083"
+   ],
+   "measurement": {
+    "predicate_evaluations": 23569,
+    "true_evaluations": 0,
+    "false_evaluations": 23569,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 185,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 185,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-4743f0da62f0",
+   "symbol": "_b113_stop_ops",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_b113_stop_ops",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/comprehension_generator.py:2379",
+   "anchors": [
+    "core/cfg/comprehension_generator.py:2379"
+   ],
+   "measurement": {
+    "predicate_evaluations": 134,
+    "true_evaluations": 0,
+    "false_evaluations": 134,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 41,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 41,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-e4932ccfc508",
+   "symbol": "_b68_machinery",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_b68_machinery",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:5498",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:5498"
+   ],
+   "measurement": {
+    "predicate_evaluations": 197,
+    "true_evaluations": 0,
+    "false_evaluations": 197,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 12,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 12,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-aca0cb9d01d5",
+   "symbol": "_kop_names",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_kop_names",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/comprehension_generator.py:3977",
+   "anchors": [
+    "core/cfg/comprehension_generator.py:3977"
+   ],
+   "measurement": {
+    "predicate_evaluations": 196,
+    "true_evaluations": 0,
+    "false_evaluations": 196,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 8,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 8,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-8b54bff8cdbb",
+   "symbol": "_lit_skip_ops",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_lit_skip_ops",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:74263",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:74263",
+    "core/cfg/region_ast_generator.py:74299"
+   ],
+   "measurement": {
+    "predicate_evaluations": 16,
+    "true_evaluations": 0,
+    "false_evaluations": 16,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 3,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 3,
+    "trace_hit_entries": 0,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-51cc986d9724",
+   "symbol": "_pad",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_pad",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/comprehension_generator.py:6301",
+   "anchors": [
+    "core/cfg/comprehension_generator.py:6301"
+   ],
+   "measurement": {
+    "predicate_evaluations": 5,
+    "true_evaluations": 0,
+    "false_evaluations": 5,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 2,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 2,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-1ebd3fdc3786",
+   "symbol": "_pre_store_ops",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_pre_store_ops",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:59341",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:59341"
+   ],
+   "measurement": {
+    "predicate_evaluations": 7,
+    "true_evaluations": 0,
+    "false_evaluations": 7,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 2,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 2,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  },
+  {
+   "rule_id": "RULE-048e69dc7408",
+   "symbol": "_v105_sub_attr",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "predicate_false_at_site",
+    "anchor_source_drift"
+   ],
+   "guard": {
+    "kind": "in_name",
+    "members": null,
+    "name": "_v105_sub_attr",
+    "member_count": null,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": null,
+   "symbol_observed": false,
+   "guard_only": false,
+   "anchor": "core/cfg/region_ast_generator.py:56262",
+   "anchors": [
+    "core/cfg/region_ast_generator.py:56262"
+   ],
+   "measurement": {
+    "predicate_evaluations": 11,
+    "true_evaluations": 0,
+    "false_evaluations": 11,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 2,
+    "pyc_runs_with_true": 0,
+    "pyc_runs_false_only": 2,
+    "trace_hit_entries": 0,
+    "anchors_located": 1,
+    "anchors_declared": 1
+   },
+   "witnesses": {
+    "positive": [],
+    "negative": []
+   },
+   "notes": []
+  }
+ ],
+ "guard_only_symbol_not_observed": [
+  {
+   "rule_id": "RULE-8a6101820c9d",
+   "symbol": "DELETE_GLOBAL",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "STORE_FAST",
+     "STORE_NAME",
+     "STORE_GLOBAL",
+     "STORE_DEREF",
+     "STORE_ATTR",
+     "STORE_SUBSCR",
+     "BINARY_OP",
+     "DELETE_NAME",
+     "DELETE_FAST",
+     "DELETE_GLOBAL",
+     "DELETE_ATTR",
+     "DELETE_SUBSCR"
+    ],
+    "name": null,
+    "member_count": 12,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "_ei.opname == 'DELETE_GLOBAL'",
+    "evaluations_at_true_guard": 10,
+    "true": 0,
+    "false_at_true_guard": 10,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/region_analyzer.py:23701",
+   "anchors": [
+    "core/cfg/region_analyzer.py:23701",
+    "core/cfg/region_ast_generator.py:43903",
+    "core/cfg/region_ast_generator.py:43979",
+    "core/cfg/region_ast_generator.py:44584",
+    "core/cfg/region_ast_generator.py:74766"
+   ],
+   "measurement": {
+    "predicate_evaluations": 15331,
+    "true_evaluations": 10,
+    "false_evaluations": 15321,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 185,
+    "pyc_runs_with_true": 10,
+    "pyc_runs_false_only": 175,
+    "trace_hit_entries": 425,
+    "anchors_located": 5,
+    "anchors_declared": 5
+   },
+   "witnesses": {
+    "positive": [
+     "JS-AUGASSIGN-004"
+    ],
+    "negative": [
+     "JS-AUGASSIGN-003"
+    ]
+   },
+   "notes": [
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  },
+  {
+   "rule_id": "RULE-9b74da19b3e2",
+   "symbol": "EXTENDED_ARG",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "RESUME",
+     "NOP",
+     "CACHE",
+     "EXTENDED_ARG"
+    ],
+    "name": null,
+    "member_count": 4,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "i.opname == 'EXTENDED_ARG'",
+    "evaluations_at_true_guard": 181,
+    "true": 0,
+    "false_at_true_guard": 181,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/region_analyzer.py:4837",
+   "anchors": [
+    "core/cfg/region_analyzer.py:4837",
+    "core/cfg/region_analyzer.py:4868",
+    "core/cfg/region_analyzer.py:34590",
+    "core/cfg/region_analyzer.py:35183",
+    "core/cfg/region_analyzer.py:35219",
+    "core/cfg/region_analyzer.py:35381",
+    "core/cfg/region_analyzer.py:37326",
+    "core/cfg/region_ast_generator.py:4825",
+    "core/cfg/region_ast_generator.py:5554",
+    "core/cfg/region_ast_generator.py:8581",
+    "core/cfg/region_ast_generator.py:9669",
+    "core/cfg/region_ast_generator.py:18525",
+    "core/cfg/region_ast_generator.py:24265",
+    "core/cfg/region_ast_generator.py:43798",
+    "core/cfg/region_ast_generator.py:45551",
+    "core/cfg/region_ast_generator.py:49274",
+    "core/cfg/region_ast_generator.py:50265",
+    "core/cfg/region_ast_generator.py:69525",
+    "core/cfg/region_ast_generator.py:69572",
+    "core/cfg/region_ast_generator.py:74490",
+    "core/cfg/region_ast_generator.py:74520",
+    "core/cfg/region_ast_generator.py:77450",
+    "core/cfg/region_ast_generator.py:77475",
+    "core/cfg/region_ast_generator.py:77491"
+   ],
+   "measurement": {
+    "predicate_evaluations": 451,
+    "true_evaluations": 181,
+    "false_evaluations": 270,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 186,
+    "pyc_runs_with_true": 180,
+    "pyc_runs_false_only": 6,
+    "trace_hit_entries": 1514,
+    "anchors_located": 24,
+    "anchors_declared": 24
+   },
+   "witnesses": {
+    "positive": [
+     "JS-AUGASSIGN-021"
+    ],
+    "negative": [
+     "JS-AUGASSIGN-006"
+    ]
+   },
+   "notes": [
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  },
+  {
+   "rule_id": "RULE-014265ded990",
+   "symbol": "GenExpr",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "Constant",
+     "Name",
+     "Attribute",
+     "Tuple",
+     "List",
+     "Dict",
+     "Set",
+     "JoinedStr",
+     "FormattedValue",
+     "ListComp",
+     "SetComp",
+     "DictComp",
+     "GeneratorExp",
+     "GenExpr",
+     "Lambda",
+     "Subscript",
+     "Call"
+    ],
+    "name": null,
+    "member_count": 17,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "node_type == 'GenExpr'",
+    "evaluations_at_true_guard": 3,
+    "true": 0,
+    "false_at_true_guard": 3,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/code_generator.py:2773",
+   "anchors": [
+    "core/cfg/code_generator.py:2773",
+    "core/cfg/code_generator.py:4744"
+   ],
+   "measurement": {
+    "predicate_evaluations": 333,
+    "true_evaluations": 3,
+    "false_evaluations": 330,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 24,
+    "pyc_runs_with_true": 3,
+    "pyc_runs_false_only": 21,
+    "trace_hit_entries": 12,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [
+     "JS-B1-N19"
+    ],
+    "negative": [
+     "JS-B1-N20"
+    ]
+   },
+   "notes": [
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  },
+  {
+   "rule_id": "RULE-b620fe7fb512",
+   "symbol": "LOAD_CLASSDEREF",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "LOAD_NAME",
+     "LOAD_GLOBAL",
+     "LOAD_FAST",
+     "LOAD_DEREF",
+     "LOAD_CLOSURE",
+     "LOAD_CLASSDEREF"
+    ],
+    "name": null,
+    "member_count": 6,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "opname == 'LOAD_CLASSDEREF'",
+    "evaluations_at_true_guard": 198,
+    "true": 0,
+    "false_at_true_guard": 198,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/ast_generator_v2.py:1121",
+   "anchors": [
+    "core/cfg/ast_generator_v2.py:1121",
+    "core/cfg/ast_generator_v2.py:3205"
+   ],
+   "measurement": {
+    "predicate_evaluations": 605,
+    "true_evaluations": 198,
+    "false_evaluations": 407,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 184,
+    "pyc_runs_with_true": 184,
+    "pyc_runs_false_only": 0,
+    "trace_hit_entries": 1556,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [
+     "JS-AUGASSIGN-021"
+    ],
+    "negative": [
+     "JS-AUGASSIGN-006"
+    ]
+   },
+   "notes": [
+    "weak_negative_available",
+    "structural_negative_same_anchor_diff_pyc",
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  },
+  {
+   "rule_id": "RULE-bfbc22d0d1e3",
+   "symbol": "Lambda",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "mixed:guard,member",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "Constant",
+     "Name",
+     "Attribute",
+     "Tuple",
+     "List",
+     "Dict",
+     "Set",
+     "JoinedStr",
+     "FormattedValue",
+     "ListComp",
+     "SetComp",
+     "DictComp",
+     "GeneratorExp",
+     "GenExpr",
+     "Lambda",
+     "Subscript",
+     "Call"
+    ],
+    "name": null,
+    "member_count": 17,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "node_type == 'Lambda'",
+    "evaluations_at_true_guard": 3,
+    "true": 0,
+    "false_at_true_guard": 3,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/code_generator.py:2876",
+   "anchors": [
+    "core/cfg/code_generator.py:2876",
+    "core/cfg/code_generator.py:4744"
+   ],
+   "measurement": {
+    "predicate_evaluations": 328,
+    "true_evaluations": 3,
+    "false_evaluations": 325,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 24,
+    "pyc_runs_with_true": 3,
+    "pyc_runs_false_only": 21,
+    "trace_hit_entries": 12,
+    "anchors_located": 2,
+    "anchors_declared": 2
+   },
+   "witnesses": {
+    "positive": [
+     "JS-B1-N19"
+    ],
+    "negative": [
+     "JS-B1-N20"
+    ]
+   },
+   "notes": [
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  },
+  {
+   "rule_id": "RULE-5949b5021f68",
+   "symbol": "STORE_DEREF",
+   "pattern_kind": "opcode_eq",
+   "predicate_scope": "guard",
+   "status": "open",
+   "reasons": [
+    "guard_only_symbol_not_observed"
+   ],
+   "guard": {
+    "kind": "in_literal",
+    "members": [
+     "STORE_NAME",
+     "STORE_FAST",
+     "STORE_GLOBAL",
+     "STORE_DEREF"
+    ],
+    "name": null,
+    "member_count": 4,
+    "note": "one scope for the whole guard (checker 1.1.0): the rule predicate is the guard as written, not the single member"
+   },
+   "member_projection": {
+    "predicate": "opname == 'STORE_DEREF'",
+    "evaluations_at_true_guard": 186,
+    "true": 0,
+    "false_at_true_guard": 186,
+    "pyc_runs_with_true": 0,
+    "symbol_observed": false,
+    "note": "diagnostic only (checker 1.2.0): measured when the guard was true; the projection never decides predicate truth, but under b1 counting the rule-level symbol_observed it feeds gates proved (adjudication 2)"
+   },
+   "symbol_observed": false,
+   "guard_only": true,
+   "anchor": "core/cfg/ast_generator_v2.py:938",
+   "anchors": [
+    "core/cfg/ast_generator_v2.py:938",
+    "core/cfg/ast_generator_v2.py:3394",
+    "core/cfg/ast_generator_v2.py:5043",
+    "core/cfg/ast_generator_v2.py:5568",
+    "core/cfg/ast_generator_v2.py:5949",
+    "core/cfg/ast_generator_v2.py:6254",
+    "core/cfg/ast_generator_v2.py:6265",
+    "core/cfg/ast_generator_v2.py:6595",
+    "core/cfg/ast_generator_v2.py:6661",
+    "core/cfg/ast_generator_v2.py:6774",
+    "core/cfg/ast_generator_v2.py:6991",
+    "core/cfg/ast_generator_v2.py:7243",
+    "core/cfg/ast_generator_v2.py:7530",
+    "core/cfg/ast_generator_v2.py:10341",
+    "core/cfg/ast_generator_v2.py:10406",
+    "core/cfg/ast_generator_v2.py:10516",
+    "core/cfg/ast_generator_v2.py:10601",
+    "core/cfg/ast_generator_v2.py:10678",
+    "core/cfg/ast_generator_v2.py:10741",
+    "core/cfg/ast_generator_v2.py:10751",
+    "core/cfg/ast_generator_v2.py:10802",
+    "core/cfg/ast_generator_v2.py:11424",
+    "core/cfg/ast_generator_v2.py:11447",
+    "core/cfg/ast_generator_v2.py:11830",
+    "core/cfg/ast_generator_v2.py:11853",
+    "core/cfg/ast_generator_v2.py:12514",
+    "core/cfg/ast_generator_v2.py:12619",
+    "core/cfg/ast_generator_v2.py:12638",
+    "core/cfg/ast_generator_v2.py:12853",
+    "core/cfg/ast_generator_v2.py:12913",
+    "core/cfg/ast_generator_v2.py:13195",
+    "core/cfg/ast_generator_v2.py:13218",
+    "core/cfg/ast_generator_v2.py:16393",
+    "core/cfg/ast_generator_v2.py:16457",
+    "core/cfg/ast_generator_v2.py:23541",
+    "core/cfg/ast_generator_v2.py:26873",
+    "core/cfg/ast_generator_v2.py:27083",
+    "core/cfg/ast_generator_v2.py:27136",
+    "core/cfg/ast_generator_v2.py:27160",
+    "core/cfg/ast_generator_v2.py:27183",
+    "core/cfg/ast_generator_v2.py:27203",
+    "core/cfg/ast_generator_v2.py:27223",
+    "core/cfg/comprehension_generator.py:347",
+    "core/cfg/comprehension_generator.py:351",
+    "core/cfg/comprehension_generator.py:471",
+    "core/cfg/comprehension_generator.py:573",
+    "core/cfg/comprehension_generator.py:580",
+    "core/cfg/comprehension_generator.py:940",
+    "core/cfg/comprehension_generator.py:1048",
+    "core/cfg/comprehension_generator.py:1575",
+    "core/cfg/comprehension_generator.py:2263",
+    "core/cfg/comprehension_generator.py:2298",
+    "core/cfg/exception_handler.py:1183",
+    "core/cfg/region_analyzer.py:583",
+    "core/cfg/region_analyzer.py:2385",
+    "core/cfg/region_analyzer.py:2463",
+    "core/cfg/region_analyzer.py:4684",
+    "core/cfg/region_analyzer.py:4738",
+    "core/cfg/region_analyzer.py:4757",
+    "core/cfg/region_analyzer.py:7169",
+    "core/cfg/region_analyzer.py:9790",
+    "core/cfg/region_analyzer.py:9827",
+    "core/cfg/region_analyzer.py:13662",
+    "core/cfg/region_analyzer.py:15680",
+    "core/cfg/region_analyzer.py:16856",
+    "core/cfg/region_analyzer.py:16884",
+    "core/cfg/region_analyzer.py:17002",
+    "core/cfg/region_analyzer.py:20305",
+    "core/cfg/region_analyzer.py:23701",
+    "core/cfg/region_analyzer.py:27430",
+    "core/cfg/region_analyzer.py:27485",
+    "core/cfg/region_analyzer.py:27645",
+    "core/cfg/region_analyzer.py:29998",
+    "core/cfg/region_analyzer.py:30085",
+    "core/cfg/region_analyzer.py:30571",
+    "core/cfg/region_analyzer.py:30591",
+    "core/cfg/region_analyzer.py:31217",
+    "core/cfg/region_analyzer.py:32237",
+    "core/cfg/region_analyzer.py:33046",
+    "core/cfg/region_analyzer.py:34686",
+    "core/cfg/region_analyzer.py:35159",
+    "core/cfg/region_analyzer.py:39663",
+    "core/cfg/region_ast_generator.py:1016",
+    "core/cfg/region_ast_generator.py:1034",
+    "core/cfg/region_ast_generator.py:1047",
+    "core/cfg/region_ast_generator.py:1067",
+    "core/cfg/region_ast_generator.py:1091",
+    "core/cfg/region_ast_generator.py:1449",
+    "core/cfg/region_ast_generator.py:1462",
+    "core/cfg/region_ast_generator.py:1482",
+    "core/cfg/region_ast_generator.py:1534",
+    "core/cfg/region_ast_generator.py:1700",
+    "core/cfg/region_ast_generator.py:1715",
+    "core/cfg/region_ast_generator.py:1852",
+    "core/cfg/region_ast_generator.py:1865",
+    "core/cfg/region_ast_generator.py:1886",
+    "core/cfg/region_ast_generator.py:3493",
+    "core/cfg/region_ast_generator.py:6058",
+    "core/cfg/region_ast_generator.py:6722",
+    "core/cfg/region_ast_generator.py:7128",
+    "core/cfg/region_ast_generator.py:7348",
+    "core/cfg/region_ast_generator.py:7365",
+    "core/cfg/region_ast_generator.py:9734",
+    "core/cfg/region_ast_generator.py:10256",
+    "core/cfg/region_ast_generator.py:10551",
+    "core/cfg/region_ast_generator.py:10618",
+    "core/cfg/region_ast_generator.py:10783",
+    "core/cfg/region_ast_generator.py:10837",
+    "core/cfg/region_ast_generator.py:10870",
+    "core/cfg/region_ast_generator.py:10894",
+    "core/cfg/region_ast_generator.py:11175",
+    "core/cfg/region_ast_generator.py:11330",
+    "core/cfg/region_ast_generator.py:11515",
+    "core/cfg/region_ast_generator.py:12788",
+    "core/cfg/region_ast_generator.py:13739",
+    "core/cfg/region_ast_generator.py:13754",
+    "core/cfg/region_ast_generator.py:13899",
+    "core/cfg/region_ast_generator.py:13940",
+    "core/cfg/region_ast_generator.py:14076",
+    "core/cfg/region_ast_generator.py:15468",
+    "core/cfg/region_ast_generator.py:15568",
+    "core/cfg/region_ast_generator.py:15677",
+    "core/cfg/region_ast_generator.py:15841",
+    "core/cfg/region_ast_generator.py:15851",
+    "core/cfg/region_ast_generator.py:15868",
+    "core/cfg/region_ast_generator.py:15885",
+    "core/cfg/region_ast_generator.py:15926",
+    "core/cfg/region_ast_generator.py:16072",
+    "core/cfg/region_ast_generator.py:16842",
+    "core/cfg/region_ast_generator.py:17049",
+    "core/cfg/region_ast_generator.py:17200",
+    "core/cfg/region_ast_generator.py:17455",
+    "core/cfg/region_ast_generator.py:17786",
+    "core/cfg/region_ast_generator.py:18716",
+    "core/cfg/region_ast_generator.py:19003",
+    "core/cfg/region_ast_generator.py:22640",
+    "core/cfg/region_ast_generator.py:23824",
+    "core/cfg/region_ast_generator.py:23924",
+    "core/cfg/region_ast_generator.py:24130",
+    "core/cfg/region_ast_generator.py:24236",
+    "core/cfg/region_ast_generator.py:24297",
+    "core/cfg/region_ast_generator.py:26879",
+    "core/cfg/region_ast_generator.py:27958",
+    "core/cfg/region_ast_generator.py:34159",
+    "core/cfg/region_ast_generator.py:36667",
+    "core/cfg/region_ast_generator.py:37068",
+    "core/cfg/region_ast_generator.py:37197",
+    "core/cfg/region_ast_generator.py:37258",
+    "core/cfg/region_ast_generator.py:37454",
+    "core/cfg/region_ast_generator.py:39139",
+    "core/cfg/region_ast_generator.py:39785",
+    "core/cfg/region_ast_generator.py:40975",
+    "core/cfg/region_ast_generator.py:42204",
+    "core/cfg/region_ast_generator.py:43903",
+    "core/cfg/region_ast_generator.py:43979",
+    "core/cfg/region_ast_generator.py:44425",
+    "core/cfg/region_ast_generator.py:44446",
+    "core/cfg/region_ast_generator.py:44487",
+    "core/cfg/region_ast_generator.py:44511",
+    "core/cfg/region_ast_generator.py:44526",
+    "core/cfg/region_ast_generator.py:44690",
+    "core/cfg/region_ast_generator.py:45052",
+    "core/cfg/region_ast_generator.py:46648",
+    "core/cfg/region_ast_generator.py:46750",
+    "core/cfg/region_ast_generator.py:47553",
+    "core/cfg/region_ast_generator.py:47792",
+    "core/cfg/region_ast_generator.py:48359",
+    "core/cfg/region_ast_generator.py:48575",
+    "core/cfg/region_ast_generator.py:49141",
+    "core/cfg/region_ast_generator.py:49285",
+    "core/cfg/region_ast_generator.py:50045",
+    "core/cfg/region_ast_generator.py:53776",
+    "core/cfg/region_ast_generator.py:54761",
+    "core/cfg/region_ast_generator.py:55246",
+    "core/cfg/region_ast_generator.py:55662",
+    "core/cfg/region_ast_generator.py:59003",
+    "core/cfg/region_ast_generator.py:59204",
+    "core/cfg/region_ast_generator.py:60040",
+    "core/cfg/region_ast_generator.py:60374",
+    "core/cfg/region_ast_generator.py:60391",
+    "core/cfg/region_ast_generator.py:60506",
+    "core/cfg/region_ast_generator.py:61179",
+    "core/cfg/region_ast_generator.py:61259",
+    "core/cfg/region_ast_generator.py:61696",
+    "core/cfg/region_ast_generator.py:61858",
+    "core/cfg/region_ast_generator.py:63437",
+    "core/cfg/region_ast_generator.py:63741",
+    "core/cfg/region_ast_generator.py:63795",
+    "core/cfg/region_ast_generator.py:64699",
+    "core/cfg/region_ast_generator.py:65785",
+    "core/cfg/region_ast_generator.py:65978",
+    "core/cfg/region_ast_generator.py:66255",
+    "core/cfg/region_ast_generator.py:66610",
+    "core/cfg/region_ast_generator.py:66631",
+    "core/cfg/region_ast_generator.py:67822",
+    "core/cfg/region_ast_generator.py:67852",
+    "core/cfg/region_ast_generator.py:68090",
+    "core/cfg/region_ast_generator.py:68136",
+    "core/cfg/region_ast_generator.py:68742",
+    "core/cfg/region_ast_generator.py:70696",
+    "core/cfg/region_ast_generator.py:71598",
+    "core/cfg/region_ast_generator.py:71730",
+    "core/cfg/region_ast_generator.py:72015",
+    "core/cfg/region_ast_generator.py:72023",
+    "core/cfg/region_ast_generator.py:72212",
+    "core/cfg/region_ast_generator.py:72221",
+    "core/cfg/region_ast_generator.py:72273",
+    "core/cfg/region_ast_generator.py:72583",
+    "core/cfg/region_ast_generator.py:72613",
+    "core/cfg/region_ast_generator.py:72618",
+    "core/cfg/region_ast_generator.py:72624",
+    "core/cfg/region_ast_generator.py:72831",
+    "core/cfg/region_ast_generator.py:73317",
+    "core/cfg/region_ast_generator.py:73399",
+    "core/cfg/region_ast_generator.py:73428",
+    "core/cfg/region_ast_generator.py:73738",
+    "core/cfg/region_ast_generator.py:73802",
+    "core/cfg/region_ast_generator.py:73820",
+    "core/cfg/region_ast_generator.py:73833",
+    "core/cfg/region_ast_generator.py:73853",
+    "core/cfg/region_ast_generator.py:74077",
+    "core/cfg/region_ast_generator.py:74120",
+    "core/cfg/region_ast_generator.py:74189",
+    "core/cfg/region_ast_generator.py:74265",
+    "core/cfg/region_ast_generator.py:74331",
+    "core/cfg/region_ast_generator.py:74954",
+    "core/cfg/region_ast_generator.py:75040",
+    "core/cfg/region_ast_generator.py:75434",
+    "core/cfg/region_ast_generator.py:75452",
+    "core/cfg/region_ast_generator.py:75465",
+    "core/cfg/region_ast_generator.py:75485",
+    "core/cfg/region_ast_generator.py:75836",
+    "core/cfg/region_ast_generator.py:75851",
+    "core/cfg/region_ast_generator.py:75859",
+    "core/cfg/region_ast_generator.py:75865",
+    "core/cfg/region_ast_generator.py:75954",
+    "core/cfg/region_ast_generator.py:75967",
+    "core/cfg/region_ast_generator.py:75985",
+    "core/cfg/region_ast_generator.py:76221",
+    "core/cfg/region_ast_generator.py:76565",
+    "core/cfg/region_ast_generator.py:77527",
+    "core/cfg/structured_analyzer.py:2545"
+   ],
+   "measurement": {
+    "predicate_evaluations": 667,
+    "true_evaluations": 186,
+    "false_evaluations": 481,
+    "error_evaluations": 0,
+    "first_error": null,
+    "pyc_runs_reaching_site": 186,
+    "pyc_runs_with_true": 184,
+    "pyc_runs_false_only": 2,
+    "trace_hit_entries": 1556,
+    "anchors_located": 253,
+    "anchors_declared": 242
+   },
+   "witnesses": {
+    "positive": [
+     "JS-AUGASSIGN-021"
+    ],
+    "negative": [
+     "JS-B1-N23E"
+    ]
+   },
+   "notes": [
+    "guard_true_without_symbol_observed",
+    "file_drifted_but_declared_anchor_resolved",
+    "b1_downgraded_from_b2_proved"
+   ]
+  }
+ ]
+}

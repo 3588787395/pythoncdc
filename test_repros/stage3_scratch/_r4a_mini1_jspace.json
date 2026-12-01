@@ -1,0 +1,886 @@
+{
+ "entries": [
+  {
+   "id": "JS-B1-R4A01",
+   "form": "Delete",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "del-global",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_delete_global.pyc",
+     "note": "R4a 证明位语料：四类 del-global 形态，为 RULE-8a6101820c9d (DELETE_GLOBAL) 提供 guard-true 下 DELETE_GLOBAL 成员观测（probe23 链已证 so=Y）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Delete",
+    "variant": "del-global",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_delete_global.py",
+   "p_j_sha256": "f680f59801e4c9a7e0b5f6d69eea555db6043b89ee1a9274de431efc5da5237a",
+   "p_j_lines": 35,
+   "pyc": "test_repros/round13_b1/r4_delete_global.pyc",
+   "pyc_sha256": "569728c150dd7ef5996edd0c33c06aa79bcfe6a257106163762fab131c769788",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A02",
+   "form": "If",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "unary-neg-if",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_unary.pyc",
+     "note": "R4a 证明位语料：`if -x:` IfStructure 入口形态，为 RULE-da070a431a90 (UNARY_NEGATIVE) 提供 agv2:6589 guard-true 下 UNARY_NEGATIVE 成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "unary-neg-if",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_unary.py",
+   "p_j_sha256": "d1702f43c106aa6df87bc9b416b762b5f42ef8caaa58f95e3c30d8352a41963c",
+   "p_j_lines": 14,
+   "pyc": "test_repros/round13_b1/r4_unary.pyc",
+   "pyc_sha256": "5d056d0727863423a814bfb70083b3f437bbe05b5f9819e7aea7734234493851",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A03",
+   "form": "If",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "unary-pos-if",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_unary_pos.pyc",
+     "note": "R4a 证明位语料：`if +x:` 伴生形态（run_resolved 使 -x/+x 不能同文件），为 RULE-b85ddfe6b1a8 (UNARY_POSITIVE) 提供 agv2:6589 guard-true 下 UNARY_POSITIVE 成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "unary-pos-if",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_unary_pos.py",
+   "p_j_sha256": "438d95c71d72e41bac6921c69aeef4e4ce07d8393a155ded8ea6d257b9fec55f",
+   "p_j_lines": 14,
+   "pyc": "test_repros/round13_b1/r4_unary_pos.pyc",
+   "pyc_sha256": "abe391bc03b4b2b2684186bfce56256cb5f9bb0ccc893eaa048e62a125e653c5",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A04",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "literal-build-walrus",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_literal_build.pyc",
+     "note": "R4a 证明位语料：字面量内 walrus 形态，为 RULE-b6cb0f6833d9 (_LITERAL_BUILD_OPS) 提供成员观测（probe23 链已证 so=Y）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Assign",
+    "variant": "literal-build-walrus",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_literal_build.py",
+   "p_j_sha256": "a68de208dc21c378e296ebf1f061f52f8515b1960e729df406f2b95b0eb61711",
+   "p_j_lines": 22,
+   "pyc": "test_repros/round13_b1/r4_literal_build.pyc",
+   "pyc_sha256": "0b8162857a4f5c96a4ba2fd23abe9ec3ea325301a9aa88bf86b1d4469c3226a1",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A05",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "lit-skip-walrus",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_lit_skip.pyc",
+     "note": "R4a 证明位语料：walrus + 调用链形态，为 RULE-8b54bff8cdbb (_lit_skip_ops) 提供成员观测（probe23 链已证 so=Y）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Assign",
+    "variant": "lit-skip-walrus",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_lit_skip.py",
+   "p_j_sha256": "ef3acc5bff65047fec3409659f3c0d20645f60905832e063c2690c7259e91ee7",
+   "p_j_lines": 21,
+   "pyc": "test_repros/round13_b1/r4_lit_skip.pyc",
+   "pyc_sha256": "2134e9c88c08a28154da53c26f695ed8519719793bc53479eb5f5fc33238a56e",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A06",
+   "form": "With",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "with-unpack",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_bind_unpack.pyc",
+     "note": "R4a 证明位语料：with-as 元组/列表/星号解包形态，为 RULE-a6c5590d7e93 (_BIND_UNPACK_OPS) 提供 rag:16990 guard-true 下成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "With",
+    "variant": "with-unpack",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_bind_unpack.py",
+   "p_j_sha256": "98124cf3b8df2ae73979be5eea77d3a4ebdd8f01de1d192e204ddd93267c931d",
+   "p_j_lines": 31,
+   "pyc": "test_repros/round13_b1/r4_bind_unpack.pyc",
+   "pyc_sha256": "64f3dcd1486aa99397e909e42040b1a761dd3912aeb0ab0baafdbd7922a0386b",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A07",
+   "form": "Expr",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "store-chk-p21",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_store_chk_p21.pyc",
+     "note": "R4a 证明位语料：t=1 后 boolop sink 形态，为 RULE-4982a763071c (_STORE_CHK_P21) 提供成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Expr",
+    "variant": "store-chk-p21",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_store_chk_p21.py",
+   "p_j_sha256": "696174bf1fb19de682447c4df10eb2c06b1a81f6fe46a751f067abc675e14dc4",
+   "p_j_lines": 29,
+   "pyc": "test_repros/round13_b1/r4_store_chk_p21.pyc",
+   "pyc_sha256": "d728a1a32de8f9ad38a80a438dde8b09b92cffaf6dbff529cf11c3c520698c27",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A08",
+   "form": "DictComp",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "pad-cond-key",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_pad.pyc",
+     "note": "R4a 证明位语料：字典推导条件/or 键形态，为 RULE-51cc986d9724 (_pad) 提供成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "DictComp",
+    "variant": "pad-cond-key",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_pad.py",
+   "p_j_sha256": "84f9dbbf8a77b334400d6da2ffccff48a5ca40996b9dd7f23535ab38f8007a64",
+   "p_j_lines": 21,
+   "pyc": "test_repros/round13_b1/r4_pad.pyc",
+   "pyc_sha256": "efdaa654591cb5c01ff1e0e631b73a13e2b0838a516d9869fa00ceb1b710fe12",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A09",
+   "form": "Assign",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "v105-sub-attr",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_v105_sub_attr.pyc",
+     "note": "R4a 证明位语料：下标/属性存储后三元形态，为 RULE-048e69dc7408 (_v105_sub_attr) 提供成员观测"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Assign",
+    "variant": "v105-sub-attr",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_v105_sub_attr.py",
+   "p_j_sha256": "c3efdf436bd6b5f00d49c958112ccd7861c0bec5f2d759c88239b18dcda8e5d7",
+   "p_j_lines": 29,
+   "pyc": "test_repros/round13_b1/r4_v105_sub_attr.pyc",
+   "pyc_sha256": "2c3f9bd714055eec4856184166822784dd9577b72300bc259deb0af6113e6574",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A10",
+   "form": "NamedExpr",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "store-deref-func-root",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_store_deref__f.pyc",
+     "note": "R4a 根提升语料（新形态）：r4_store_deref.py 的嵌套 code object 'f'（CPython 3.11 编译产物，按 co_name 确定性选取）提升为 r4_store_deref__f.pyc 的根；为 RULE-5949b5021f68 (STORE_DEREF) 提供 agv2:938 guard-true 下 STORE_DEREF 成员观测（模块根结构性不可达：3.11 模块层无 cellvar）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "NamedExpr",
+    "variant": "store-deref-func-root",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_store_deref.py",
+   "p_j_sha256": "05925d4a83e22dc087348ae84271af30215885d9600f2d41830fd3f09774e739",
+   "p_j_lines": 29,
+   "pyc": "test_repros/round13_b1/r4_store_deref__f.pyc",
+   "pyc_sha256": "70ac39b8302c84223a947a6cd790b502f69ac439adb3feef2cda63914be8f54f",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a promoted-root entry: nested code object 'f' of test_repros/round13_b1/r4_store_deref.py (CPython 3.11 compile product, selected by co_name) promoted to the pyc root of test_repros/round13_b1/r4_store_deref__f.pyc; judge co_name branch runs top_level_code=None (product default path); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A11",
+   "form": "ClassDef",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "load-classderef-class-root",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4_load_classderef__C.pyc",
+     "note": "R4a 根提升语料（新形态）：r4_load_classderef.py 的嵌套类体 code object 'C'（CPython 3.11 编译产物，按 co_name 确定性选取）提升为 r4_load_classderef__C.pyc 的根；为 RULE-b620fe7fb512 (LOAD_CLASSDEREF) 提供 agv2:1121 guard-true 下 LOAD_CLASSDEREF 成员观测（该 opcode 仅存在于类体 code object，模块根结构性不可达）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "ClassDef",
+    "variant": "load-classderef-class-root",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4_load_classderef.py",
+   "p_j_sha256": "4d559f6cf217d2e816bdb6f5cb7ff32bcb6f4b26bc2f2c406205578a3a31ae54",
+   "p_j_lines": 29,
+   "pyc": "test_repros/round13_b1/r4_load_classderef__C.pyc",
+   "pyc_sha256": "f71ba3cb751b3899b6b43499c94ecc10a3357375701ce0d9fc2af7da10672b86",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a promoted-root entry: nested code object 'C' of test_repros/round13_b1/r4_load_classderef.py (CPython 3.11 compile product, selected by co_name) promoted to the pyc root of test_repros/round13_b1/r4_load_classderef__C.pyc; judge co_name branch runs top_level_code=None (product default path); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A12",
+   "form": "Lambda",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "lambda-expr",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p05b_lambda_expr.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-4773744d80c4 <lambda> / RULE-bfbc22d0d1e3 Lambda）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Lambda",
+    "variant": "lambda-expr",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p05b_lambda_expr.py",
+   "p_j_sha256": "210167ba6c9fb1370a3f175a92c1be4ed140121391895d254c0a68464408b0fc",
+   "p_j_lines": 23,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p05b_lambda_expr.pyc",
+   "pyc_sha256": "67a506d1fc32896d4d9d11cfdfc66e9e4b6aac06d2a793bbdad0ce4211f22882",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A13",
+   "form": "Lambda",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "lambda-default",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p05c_lambda_default.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-4773744d80c4 <lambda> / RULE-bfbc22d0d1e3 Lambda）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Lambda",
+    "variant": "lambda-default",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p05c_lambda_default.py",
+   "p_j_sha256": "ac86cb1540a127f58a14b9a18f31459521c2a1fd16829ca2140f8e239aece2c4",
+   "p_j_lines": 11,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p05c_lambda_default.pyc",
+   "pyc_sha256": "c61f4b07f27aa274e524d5ed3bbc002dd504a4cc6225280242ab126cf1963614",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A14",
+   "form": "While",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "while-true",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07b_while_true.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "While",
+    "variant": "while-true",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07b_while_true.py",
+   "p_j_sha256": "e0967cfd7743c30df6c8055402a28840b5104de39f7f3d971c387d89b34bcfd6",
+   "p_j_lines": 3,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07b_while_true.pyc",
+   "pyc_sha256": "6cc32d8ee1933434d8a16d128cb35da11efa176d36046cc7f8dc29446fe04fdf",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A15",
+   "form": "While",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "walrus-while",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07c_walrus_while.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "While",
+    "variant": "walrus-while",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07c_walrus_while.py",
+   "p_j_sha256": "59d3c0a7b5ec64c42f8bdb988198aaa52e8388fa63bde4958a6998df86b56cd8",
+   "p_j_lines": 6,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07c_walrus_while.pyc",
+   "pyc_sha256": "f28c84a0f60bb51db01ae329b9cc38bbc85da32ee6f6a23a46afab594658e122",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A16",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "head-consts",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07d_head_consts.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "head-consts",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07d_head_consts.py",
+   "p_j_sha256": "902c81d616077fdf19fcb78ccb894d80b8f1951eb1966c4d991156d477028cd5",
+   "p_j_lines": 5,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07d_head_consts.pyc",
+   "pyc_sha256": "c00f34d83e820c723eeb90980a889d58e350fe532fc869a8d33fad71f64ad845",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A17",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "tuple-if",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07e_tuple_if.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "tuple-if",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07e_tuple_if.py",
+   "p_j_sha256": "90040d0b9f4fcc637a87944599137aa50775b0e8e01bbc84da084580da79696d",
+   "p_j_lines": 5,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07e_tuple_if.pyc",
+   "pyc_sha256": "6fc4c5f7c0a417b7cc0a41b8f90d56cf7efd7fc7c3557ac7291756283f449bd6",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A18",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "walrus-tuple-if",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07f_walrus_tuple_if.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "walrus-tuple-if",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07f_walrus_tuple_if.py",
+   "p_j_sha256": "9fd5b3eb2275ecf1f93f9223cee77ad31af7d6b05eab3b204f8025065224b568",
+   "p_j_lines": 6,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07f_walrus_tuple_if.pyc",
+   "pyc_sha256": "5fd1174c28ccc049958fa488bd9bf914602527979011a8fbb5d50264ab1512cd",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A19",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "walrus-if-while",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07g_walrus_if_while.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "walrus-if-while",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07g_walrus_if_while.py",
+   "p_j_sha256": "25bdab33bda1b1faf5bb1620ac1d5a25c21eb7cf14fcf4bddd05258628e0a773",
+   "p_j_lines": 6,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07g_walrus_if_while.pyc",
+   "pyc_sha256": "004b597abbee0a83c661c10db9c9d63f8197aedfc2d9ddb325e0f332e065787b",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A20",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "walrus-while-inside",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07h_walrus_while_inside.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "walrus-while-inside",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07h_walrus_while_inside.py",
+   "p_j_sha256": "9ef46c2813304dbd4f3ce3bca9c4479850b9995326747b661bb14e4d37aeabf3",
+   "p_j_lines": 6,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07h_walrus_while_inside.pyc",
+   "pyc_sha256": "32b347f204bf49a514b8acd6c0be32c8d484049defe5478c59ade1e68b1aab2a",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4A21",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "walrus-pass-then",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07i_walrus_pass_then.pyc",
+     "note": "R4a src2 试链变体（小链验证，未落地语料；目标：RULE-d46e58a97d98 Iter）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4a_build_v7.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "walrus-pass-then",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/stage3_scratch/_r4_probe_src2/p07i_walrus_pass_then.py",
+   "p_j_sha256": "ef3cb399f2c155a65eb825429e58c6f71bcb3ecd83d9c8bd5bcbcb2e293115b5",
+   "p_j_lines": 7,
+   "pyc": "test_repros/stage3_scratch/_r4a_mini_pyc/p07i_walrus_pass_then.pyc",
+   "pyc_sha256": "7abbbf8ec25bca8b4552056d2eac94515fc3a4ac5ee2b803554fcb786cf8b35c",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4a src2 trial variant (mini-chain only); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  }
+ ]
+}

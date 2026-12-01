@@ -281,3 +281,33 @@ N22U D2162EFEC841482E、N22E 4A255C42D4119C9E、N22P 1B25B7A6D6095671。
   6 不变；新增 R4 批候选＝pfas-20（t=0 恒假）＋guard-6（so=False）so-flip 形态
   （预分析在 `_r3n_v5_open_dump.txt`/`_r3n_v5_query2.txt`）；`subscr` 豁免登记随
   下批。
+
+## 12. R4a so-flip 批增补（r222，2026-12-01）
+
+- §11 移交的 round-4 批落定（拆 R4a/R4b，R4a 详 `ROW4_STAGE3_R4A.md`）：
+  **11/27 闭合**。严格 10——pfas 8（UNARY_NEGATIVE/UNARY_POSITIVE
+  （agv2:6589 共享守卫 so-flip，run_resolved 语义下 `-x`/`+x` 分立文件）、
+  _LITERAL_BUILD_OPS/_lit_skip_ops（walrus 对偶文件互为负见证）、
+  _BIND_UNPACK_OPS/_STORE_CHK_P21/_pad/_v105_sub_attr）＋guard 2
+  （DELETE_GLOBAL；STORE_DEREF 经嵌套函数根提升 `r4_store_deref__f.pyc`——
+  模块根无 cellvar 结构不可达，提升 f 代码对象为 pyc 根走区域管线 rag:71598
+  四成员守卫成员位观测，提升纪律 7 条件全合规：真编译产物/双编译确定性/
+  跨进程 sha16 稳定/input_model 披露）。豁免 1——`subscr`（R3N §5 定性兑现：
+  kind 门控＋attr 分支全路径返回 → rag:53656 评估即真，`rule_proof_check`
+  1.3.0→1.4.0，STRUCTURAL_NEGATIVE_EXEMPTIONS ＋1＝7，正见证 JS-B1-N23G）。
+  诚实留 open 16（R4b）——pfas 12 硬 cg 锚＋guard 4（EXTENDED_ARG（dis 消解
+  疑似）/GenExpr/LOAD_CLASSDEREF（类体根提升未翻 so：agv2:1121 投影 25 评
+  0 真，机制移交）/Lambda）＋CACHE。
+- 读数（v7 链 jspace 1622 条 `CC6E47806DEC1292`/records `3E497E73E6B70DDA`/
+  manifest `D44A2F2F275358C0`，197 runs，卫生三键全净，partial 3 与 v6 逐字
+  一致）：264 全量 proved 196→**207**（strict 200＋豁免 7）/open 68→**57**
+  （no_occ 40、neg 1、pfas 12、guard 4）；249 口径 207/42。compare_b1 GREEN
+  （0/11/0）；双轮 196 条 proved 见证级 diff 4 条＝IS_OP/CONTAINS_OP/
+  _WALRUS_INTEGRATING_OPS/_STORE_OPS_R19N3 负见证选择位移（正见证全不变、
+  证据签名不变、严格性无损）；264 规则单调性零违例；金丝雀 fo=0（with_true
+  186→197）；冻结 pytest 2F/282P/2XP 命中；G4 彩排 FAIL 不变（empty_cov 82）。
+  过程披露：r4 前驱批亡故移交，r4a-builder 三亡后父代理直接接管机械化尾部
+  （v7 构建/判官/门禁全父直跑），独立复核全绿后提交。
+- 移交更新：R4b＝pfas 12＋guard 4 硬锚批（前驱探针/诊断在案）＋
+  LOAD_CLASSDEREF 提升机制调查＋EXTENDED_ARG dis 消解定性；G4 traces_v5
+  重放；K 产品缺陷另轮。
