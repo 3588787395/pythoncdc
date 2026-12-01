@@ -313,6 +313,45 @@ diff 16+/16− 纯注释/注解/路径行，全文件行数零变化（锚点不
   收敛读数非门禁通过声明。
 - 复用扫描 26/26 穷尽（无可复用纯负条目，负见证必须新构造）。
 
+## G4 traces_v5 谓词感知重放（2026-12-02，r224，子代理 g4v5-builder 实施，父代理验收）
+
+阶段三后彩排恒 FAIL empty_cov 82/mapping_or_proof_gap——traces_v4 是旧
+344-universe/round2 pyc 的 131 次回放（round9 jspace 空间），round13_b1 新语料从未
+回放。本批把谓词感知追踪扩到当前全量链（universe_v6_rebased＋judgment_space v8＋
+judgment_manifest_v8）：
+
+- **工具**：新建 `fresh/gate_g4/trace_g4_v5.py`（~790 行；谓词机制全部 import 自
+  `tools/completeness/rule_proof_check.py`——build_rule_index/_scan_file/Measurer/
+  norm，未重实现；判官 run_measurement 双管线失败语义逐字对齐；append-only JSONL
+  checkpoint 断点续跑，恢复等价冒烟验证逐字节一致）。
+- **全量回放**：207/207 pycs、1632/1632 entries、failed=0、partial=3（三条与判官
+  v8 逐字一致）；candidates_located=5377/unmapped=519 与判官逐字一致；谓词求值
+  1,526,074 次 errors=0；rules_hit_true=221/264。产物：`gate_g4/traces_v5.json`
+  （18.4MB，sha16 `6e121b4571e61553`，1632 records＝每 v8 entry 一条
+  rules_true/rules_false）、`trace_inventory_v5.json`（sha16 `3a11372c775155b9`）、
+  正式读数 `gate_g4/G4_V5_READINGS.md`。
+- **standalone check 双跑**（`rule_manifest.py --check`）：(a) traces_v4 **逐键复现
+  银行 g4_check_rehearsal**（empty_cov=82、empty_cov_rules 82 条逐规则一致）→
+  standalone 为银行读数忠实重推导；(b) traces_v5 **empty_cov=43**、
+  g4=FAIL/mapping_or_proof_gap，其余键与 (a) 全同（证明侧未动）。
+- **43 分解（全 open，无一 proved）**：40 no_occurrence_in_J＋3
+  predicate_false_at_site；proved-but-uncovered 38→0（216/216 proved 正见证逐条
+  核验）；guard 4＋neg 1（CACHE）全覆盖；YieldFrom 经 JS-B1-R4B10 guard 热迹覆盖；
+  stale entry id 0、v8 未回放 entry 0、1632/1632 覆盖率 100%；v4→v5：39 新覆盖
+  （38 proved＋YieldFrom）、0 新未覆盖、131 共享 pyc gained=1683/lost=0。
+- **门禁**：冻结 pytest 七套件 2F/282P/2XP 逐字命中（exit 1）；tools/ 与 core/
+  零字节改动；判官链 v8 不重跑（安全论证在案：traces 在判官内仅诊断面＋彩排
+  coverage，rule_proof_check.py 14 处用法逐一复核）。**后续判官彩排应改喂
+  `--traces traces_v5.json`**。
+- **父代理独立复核全绿**（`test_repros/stage3_scratch/_g4v5_parent_verify.py`
+  33/33 ALL PASS：父 CLI 直跑双跑 82/43；三方逐键对齐（父＝builder＝银行彩排）；
+  原始 traces_v5 空 cov 重算 43 且集合＝no_occ∪pfas 逐元素相等；216 proved 正见证
+  全 traced；39/0 增减复算；sha16 双验）。R4B 见证规则抽查勘误在案：9 条中 8
+  proved＋1 open（RULE-0453cb2cf048 YieldFrom，b1 降级），与 R4b 轮记录一致。
+- **诚实结论**：G4 仍 FAIL/mapping_or_proof_gap——剩余 43 全为 open 规则（40
+  no_occ＝(a) tool-path 15＋(c) J 形态 25；3 pfas 谓词恒假），trace 层已就位，无
+  G4 PASS/product_complete 宣称。
+
 ## 与 REACHABILITY 行 4 字面命令的对齐（未完成）
 
 表内命令的 universe 是 `round9/rule_universe.json`（339 规则）+ `tools/completeness/
