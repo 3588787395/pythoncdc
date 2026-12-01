@@ -1,0 +1,285 @@
+{
+ "per_pyc": [
+  {
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQCommon.util.trade_info_utils ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQCommon.util.trade_info_utils ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQCommon/util/trade_info_utils.pyc --name IQCommon.util.trade_info_utils --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQCommon/util/trade_info_utils.pyc --name IQCommon.util.trade_info_utils",
+   "import_chain_fresh": [
+    "FAIL IQCommon.util.trade_info_utils ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/IQCommon/util/trade_info_utils.py\", line 51, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/__init__.py\", line 8, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/main.py\", line 92, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_simulation.live ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_simulation.live ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc --name IQEngine.plugins.plugin_system_simulation.live --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc --name IQEngine.plugins.plugin_system_simulation.live",
+   "import_chain_fresh": [
+    "FAIL IQEngine.plugins.plugin_system_simulation.live ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/IQEngine/plugins/plugin_system_simulation/live.py\", line 11, in <module>",
+    "  File \"./fly_docker_py311/IQEngine/core/__init__.py\", line 16, in <module>",
+    "  File \"./fly_docker_py311/IQEngine/core/bar.py\", line 17, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_trade.function ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_trade.function ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_trade/function.pyc --name IQEngine.plugins.plugin_system_trade.function --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_trade/function.pyc --name IQEngine.plugins.plugin_system_trade.function",
+   "import_chain_fresh": [
+    "FAIL IQEngine.plugins.plugin_system_trade.function ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/IQEngine/plugins/plugin_system_trade/function.py\", line 35, in <module>",
+    "  File \"./fly_docker_py311/fly/data/__init__.py\", line 6, in <module>",
+    "  File \"./fly_docker_py311/fly/data/quote_handler.py\", line 32, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_trade.trade_live_broker ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.plugins.plugin_system_trade.trade_live_broker ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc --name IQEngine.plugins.plugin_system_trade.trade_live_broker --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc --name IQEngine.plugins.plugin_system_trade.trade_live_broker",
+   "import_chain_fresh": [
+    "FAIL IQEngine.plugins.plugin_system_trade.trade_live_broker ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/IQEngine/plugins/plugin_system_trade/trade_live_broker.py\", line 54, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/__init__.py\", line 8, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/main.py\", line 92, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.utils.scheduler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL IQEngine.utils.scheduler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/utils/scheduler.pyc --name IQEngine.utils.scheduler --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/IQEngine/utils/scheduler.pyc --name IQEngine.utils.scheduler",
+   "import_chain_fresh": [
+    "FAIL IQEngine.utils.scheduler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/IQEngine/utils/scheduler.py\", line 17, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/__init__.py\", line 8, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/main.py\", line 92, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  },
+  {
+   "pyc": "site-packages/fly/common/aes_encrypt.pyc",
+   "bank": {
+    "status": "OK",
+    "exit_code": 0,
+    "error_type": "",
+    "first_line": "OK fly.common.aes_encrypt globals 22"
+   },
+   "new": {
+    "status": "OK",
+    "exit_code": 0,
+    "error_type": "",
+    "first_line": "OK fly.common.aes_encrypt globals 22"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/fly/common/aes_encrypt.pyc --name fly.common.aes_encrypt --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/fly/common/aes_encrypt.pyc --name fly.common.aes_encrypt",
+   "import_chain_fresh": [
+    "OK fly.common.aes_encrypt globals 22"
+   ]
+  },
+  {
+   "pyc": "site-packages/fly/data/quote_handler.pyc",
+   "bank": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL fly.data.quote_handler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "new": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_type": "ModuleNotFoundError",
+    "first_line": "FAIL fly.data.quote_handler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   },
+   "verdict_fields_equal": true,
+   "output_tail_equal": true,
+   "command_bank": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/fly/data/quote_handler.pyc --name fly.data.quote_handler --deps D:\\temp\\opencode\\j3deps",
+   "command_new": "D:\\Python\\python.exe -X utf8 F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py --root F:\\Downloads\\pythoncdc-main --pyc F:\\Downloads\\pythoncdc-main\\site-packages/fly/data/quote_handler.pyc --name fly.data.quote_handler",
+   "import_chain_fresh": [
+    "FAIL fly.data.quote_handler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'",
+    "  File \"F:\\Downloads\\pythoncdc-main\\.trae\\specs\\achieve-any-syntax-completeness\\rounds\\round13\\jspace_v3\\fresh\\probe_real_package_module.py\", line 72, in main",
+    "  File \"./fly_docker_py311/fly/data/quote_handler.py\", line 32, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/__init__.py\", line 8, in <module>",
+    "  File \"./fly_docker_py311/IQCommon/common/main.py\", line 92, in <module>",
+    "ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+   ]
+  }
+ ],
+ "summary_bank": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "pyc_ok": 1,
+  "pyc_blocked": 6,
+  "module_level": 10,
+  "module_level_pyc_ok": 1,
+  "module_level_claimed_host_present": 9,
+  "module_level_closable_now": 0,
+  "non_module_level": 366,
+  "dedicated_probe_entries": 364,
+  "no_dedicated_probe_entries": 12,
+  "closable_now": 0,
+  "host_counts": {
+   "assign-rhs": 22,
+   "boolop-operand": 6,
+   "call-arg": 25,
+   "class-body": 6,
+   "decorator-expr": 4,
+   "else-arm": 38,
+   "else-of-try": 2,
+   "except-handler": 29,
+   "function-body": 45,
+   "if-arm": 61,
+   "loop-body": 44,
+   "module-level": 10,
+   "return-value-expr": 7,
+   "subscript-index": 24,
+   "try-body": 34,
+   "with-body": 19
+  }
+ },
+ "summary_new": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "pyc_ok": 1,
+  "pyc_blocked": 6,
+  "module_level": 10,
+  "module_level_pyc_ok": 1,
+  "module_level_claimed_host_present": 9,
+  "module_level_closable_now": 0,
+  "non_module_level": 366,
+  "dedicated_probe_entries": 364,
+  "no_dedicated_probe_entries": 12,
+  "closable_now": 0,
+  "host_counts": {
+   "assign-rhs": 22,
+   "boolop-operand": 6,
+   "call-arg": 25,
+   "class-body": 6,
+   "decorator-expr": 4,
+   "else-arm": 38,
+   "else-of-try": 2,
+   "except-handler": 29,
+   "function-body": 45,
+   "if-arm": 61,
+   "loop-body": 44,
+   "module-level": 10,
+   "return-value-expr": 7,
+   "subscript-index": 24,
+   "try-body": 34,
+   "with-body": 19
+  }
+ },
+ "all_probe_records_equal_excluding_command": true,
+ "probes_key_order_bank": [
+  "site-packages/IQCommon/util/trade_info_utils.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+  "site-packages/IQEngine/utils/scheduler.pyc",
+  "site-packages/fly/common/aes_encrypt.pyc",
+  "site-packages/fly/data/quote_handler.pyc"
+ ],
+ "probes_key_order_new": [
+  "site-packages/IQCommon/util/trade_info_utils.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+  "site-packages/IQEngine/utils/scheduler.pyc",
+  "site-packages/fly/common/aes_encrypt.pyc",
+  "site-packages/fly/data/quote_handler.pyc"
+ ],
+ "readings_new_equal_bank": true,
+ "conclusion_new_equal_bank": true,
+ "deps_new": "",
+ "packages_new": {
+  "logbook": null,
+  "typing_extensions": "4.15.0",
+  "tornado": null,
+  "pyzmq": null,
+  "jsonpickle": null,
+  "six": "1.17.0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.4",
+  "pytz": "2026.2"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "artifacts": {
+  "judgment_space_v3m_b275.json": {
+   "exists": true,
+   "sha256": "1e5b789949c679122aa807e95340aeb7a6c59e0f187027e6c003496eaa71d6fe",
+   "sha16": "1e5b789949c67912",
+   "size": 3274206
+  },
+  "coverage_v3m_b275.json": {
+   "exists": true,
+   "sha256": "e8f553f57c76a5f1164b1a8922886f78e16c5c93db2697ebc76ef37e492ad750",
+   "sha16": "e8f553f57c76a5f1",
+   "size": 2805168
+  },
+  "audit_real_packages.py": {
+   "exists": true,
+   "sha256": "7c8215bef51ce5e2c0483df4e16868a45cd47d9ced9364138c8c8a28d7d93394",
+   "sha16": "7c8215bef51ce5e2",
+   "size": 19333
+  },
+  "probe_real_package_module.py": {
+   "exists": true,
+   "sha256": "1a8fe23fcce6ae2972fefe667a8bbd2989d8435cb9590e7114d84d383fe150fe",
+   "sha16": "1a8fe23fcce6ae29",
+   "size": 2847
+  },
+  "REAL_PACKAGE_AUDIT.json": {
+   "exists": true,
+   "sha256": "51f10b4acc687319876f65bcf0942755a7d786d7fbe4ed0fe1461da91dd0479f",
+   "sha16": "51f10b4acc687319",
+   "size": 273927
+  },
+  "REAL_PACKAGE_AUDIT.md": {
+   "exists": true,
+   "sha256": "0af66a5b5190347e983b89e34b320ab26b693e6334498b4525c3f162d89a1e9e",
+   "sha16": "0af66a5b5190347e",
+   "size": 12965
+  },
+  "COVERAGE_V3M_B275.md": {
+   "exists": true,
+   "sha256": "5f63ec75b6f615a3763cdea896f605d37687a4b3c0e77d13610e851ff3b56aa6",
+   "sha16": "5f63ec75b6f615a3",
+   "size": 42745
+  },
+  "TASK5_THREE_LISTS.md": {
+   "exists": true,
+   "sha256": "44ec13a8884186a9a93a86727a94d30310fa9ea9797d5d26559013a3ca021068",
+   "sha16": "44ec13a8884186a9",
+   "size": 224981
+  }
+ },
+ "space_sha16_matches_expected_1e5b789949c67912": true,
+ "coverage_sha16_matches_expected_e8f553f57c76a5f1": true,
+ "space_sha256_matches_bank": true,
+ "coverage_sha256_matches_bank": true,
+ "probe_script_sha256_matches_bank": true,
+ "pycs": [
+  {
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "exists": true,
+   "size": 83014,
+   "size_matches_bank": true,
+   "sha256": "5419f2a32c808d9bb23969dfb559e455609cd0408e6d65a0f43984cce7dc2595",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "exists": true,
+   "size": 212327,
+   "size_matches_bank": true,
+   "sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "exists": true,
+   "size": 41237,
+   "size_matches_bank": true,
+   "sha256": "9d6abeaad7a3e4aa517f3c7933e30523164c778cd8cff0ba2fdb62f5697db018",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/fly/data/quote_handler.pyc",
+   "exists": true,
+   "size": 73417,
+   "size_matches_bank": true,
+   "sha256": "1bfaa1f6e75cc34e38d2558d92e0552dfaa4e94fc2aabc17a16223b0044e5aeb",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+   "exists": true,
+   "size": 92306,
+   "size_matches_bank": true,
+   "sha256": "b67c0b5dfb1e681d0999055add7b7843af6462c09c83f4eb6653e84a183f0e9b",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "exists": true,
+   "size": 21828,
+   "size_matches_bank": true,
+   "sha256": "59cb762398a9ed5289dff9f5c3def994d8a1dbd80024f3119f3800a640f0ca4e",
+   "sha256_matches_bank": true
+  },
+  {
+   "pyc": "site-packages/fly/common/aes_encrypt.pyc",
+   "exists": true,
+   "size": 6883,
+   "size_matches_bank": true,
+   "sha256": "f8901bc60109b49bc2a27baad5a2658e94696fe99e7ed0c3488fb5b551759412",
+   "sha256_matches_bank": true
+  }
+ ],
+ "pycs_all_match": true,
+ "p_j_sources": [
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/trade_info_utils__eqsrc.py",
+   "exists": true,
+   "sha256": "dd1928cc026699cd291dcdcf7d564c8d5ddca77292d85f7d734d8d089f366336",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/trade_live_broker__eqsrc.py",
+   "exists": true,
+   "sha256": "e413aa7aad879ee95e8d3a48040d9c9edbbbd176519e610fecdd4f9102bec897",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/scheduler__eqsrc.py",
+   "exists": true,
+   "sha256": "6942a87d7844e321a374176cffc28a4155025fc3b30b05344a8381af7e296037",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/quote_handler__eqsrc.py",
+   "exists": true,
+   "sha256": "591f97c64a308fa687b043e0745b78a5a5d106f0505fa538e99a70ff86a11d7e",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/function__eqsrc.py",
+   "exists": true,
+   "sha256": "d5a3a1439af2cb91ca5b53ff6df406f00819d25713b380a0544ad6b2db2f2f57",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/live__eqsrc.py",
+   "exists": true,
+   "sha256": "d23799de350d37ccd31e10ceec1dd13b3bda1fe159dd3da46ed72b549c9cf454",
+   "sha256_matches_bank": true
+  },
+  {
+   "p_j": ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/aes_encrypt__eqsrc.py",
+   "exists": true,
+   "sha256": "3e2891d20850404c850908662a9aaea1b7b6f5c0e40b9d771252dc5b5343bd2d",
+   "sha256_matches_bank": true
+  }
+ ],
+ "p_j_all_match": true,
+ "coverage_totals_reread": {
+  "J_total": 1556,
+  "covered_5tuple": 1180,
+  "excluded": 376,
+  "uncovered": 376,
+  "semantic_failures": 0,
+  "green": 1180,
+  "coverage_pct": 75.83547557840618
+ },
+ "coverage_judge_sha256": "dbcb1e246dd549f2c66a1d779f31eba0506f9c99364db02a679523dde84d8174",
+ "coverage_totals_equal_bank_readings": true,
+ "space_entries_recount": 1556,
+ "space_excluded_recount": 376,
+ "space_meta_keys": [
+  "version",
+  "j_schema_version",
+  "generator_version",
+  "generator_sha256",
+  "seed",
+  "excluded",
+  "created",
+  "generator",
+  "counting_rules",
+  "dimensions",
+  "families",
+  "task5_restore_note",
+  "base_space_sha256",
+  "preparer",
+  "entry_status_policy",
+  "fresh_repair",
+  "async_family",
+  "module_family",
+  "module_family_results"
+ ],
+ "vendored_listing": {
+  "logbook": {
+   "in_site_packages_listing": true
+  },
+  "tornado": {
+   "in_site_packages_listing": true
+  },
+  "zmq": {
+   "in_site_packages_listing": true
+  },
+  "typing_extensions": {
+   "in_site_packages_listing": false
+  }
+ },
+ "site_packages_root_entries": [
+  "IQCommon",
+  "IQData",
+  "IQEngine",
+  "__pycache__",
+  "fly",
+  "logbook",
+  "logbook-1.10.1.dist-info",
+  "pyzmq-27.3.0.dist-info",
+  "tornado",
+  "tornado-6.6.1.dist-info",
+  "typing_extensions-4.16.0.dist-info",
+  "typing_extensions.py",
+  "zmq"
+ ]
+}

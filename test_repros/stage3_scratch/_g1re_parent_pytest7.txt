@@ -1,0 +1,10 @@
+.....F.........................F........................................ [ 25%]
+........................................................................ [ 50%]
+........................................................................ [ 75%]
+.....X...........X....................................................   [100%]
+=========================== short test summary info ===========================
+FAILED tests/test_algorithm_correctness.py::TestDominanceFrontierIf::test_B01_simple_if_then_else_merge
+FAILED tests/test_deep_nesting_pressure.py::TestBoundaryConditions::test_BOUNDARY_02_large_function
+2 failed, 282 passed, 2 xpassed in 34.99s
+
+[stderr]

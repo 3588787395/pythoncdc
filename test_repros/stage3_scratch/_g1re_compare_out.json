@@ -1,0 +1,780 @@
+{
+ "top_key_order_bank": [
+  "tool",
+  "version",
+  "space",
+  "space_sha256",
+  "coverage",
+  "coverage_sha256",
+  "python",
+  "platform",
+  "probe_script",
+  "probe_script_sha256",
+  "deps",
+  "packages",
+  "summary",
+  "probes",
+  "pycs",
+  "module_level",
+  "entries",
+  "readings",
+  "conclusion"
+ ],
+ "top_key_order_runA_equal": true,
+ "top_key_order_runB_equal": true,
+ "diffs_runA_count": 36,
+ "diffs_runA_kinds": {
+  "type_mismatch": 18,
+  "value_mismatch": 18
+ },
+ "diffs_runA_collapsed": {
+  "type_mismatch|$.packages.jsonpickle": 1,
+  "type_mismatch|$.packages.logbook": 1,
+  "type_mismatch|$.packages.pyzmq": 1,
+  "type_mismatch|$.packages.tornado": 1,
+  "type_mismatch|$.probes.site-packages/IQCommon/util/trade_info_utils.pyc": 1,
+  "type_mismatch|$.probes.site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc": 1,
+  "type_mismatch|$.probes.site-packages/IQEngine/plugins/plugin_system_trade/function.pyc": 1,
+  "type_mismatch|$.probes.site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc": 1,
+  "type_mismatch|$.probes.site-packages/IQEngine/utils/scheduler.pyc": 1,
+  "type_mismatch|$.probes.site-packages/fly/common/aes_encrypt.pyc": 1,
+  "type_mismatch|$.probes.site-packages/fly/data/quote_handler.pyc": 1,
+  "type_mismatch|$.pycs[0].probe": 1,
+  "type_mismatch|$.pycs[1].probe": 1,
+  "type_mismatch|$.pycs[2].probe": 1,
+  "type_mismatch|$.pycs[3].probe": 1,
+  "type_mismatch|$.pycs[4].probe": 1,
+  "type_mismatch|$.pycs[5].probe": 1,
+  "type_mismatch|$.pycs[6].probe": 1,
+  "value_mismatch|$.deps": 1,
+  "value_mismatch|$.entries[364].reason": 1,
+  "value_mismatch|$.entries[365].reason": 1,
+  "value_mismatch|$.entries[366].reason": 1,
+  "value_mismatch|$.entries[367].reason": 1,
+  "value_mismatch|$.entries[368].reason": 1,
+  "value_mismatch|$.entries[369].reason": 1,
+  "value_mismatch|$.entries[370].reason": 1,
+  "value_mismatch|$.entries[371].reason": 1,
+  "value_mismatch|$.entries[372].reason": 1,
+  "value_mismatch|$.entries[373].reason": 1,
+  "value_mismatch|$.entries[374].reason": 1,
+  "value_mismatch|$.entries[375].reason": 1,
+  "value_mismatch|$.module_level[9].reason": 1,
+  "value_mismatch|$.packages.typing_extensions": 1,
+  "value_mismatch|$.summary.module_level_pyc_ok": 1,
+  "value_mismatch|$.summary.pyc_blocked": 1,
+  "value_mismatch|$.summary.pyc_ok": 1
+ },
+ "diffs_runA_detail_non_probe": [
+  [
+   "$.deps",
+   "value_mismatch",
+   "\"D:\\\\temp\\\\opencode\\\\j3deps\"",
+   "\"\""
+  ],
+  [
+   "$.packages.logbook",
+   "type_mismatch",
+   "\"1.10.1\"",
+   "null"
+  ],
+  [
+   "$.packages.typing_extensions",
+   "value_mismatch",
+   "\"4.16.0\"",
+   "\"4.15.0\""
+  ],
+  [
+   "$.packages.tornado",
+   "type_mismatch",
+   "\"6.6\"",
+   "null"
+  ],
+  [
+   "$.packages.pyzmq",
+   "type_mismatch",
+   "\"27.2.0\"",
+   "null"
+  ],
+  [
+   "$.packages.jsonpickle",
+   "type_mismatch",
+   "\"4.1.4\"",
+   "null"
+  ],
+  [
+   "$.summary.pyc_ok",
+   "value_mismatch",
+   "1",
+   "0"
+  ],
+  [
+   "$.summary.pyc_blocked",
+   "value_mismatch",
+   "6",
+   "7"
+  ],
+  [
+   "$.summary.module_level_pyc_ok",
+   "value_mismatch",
+   "1",
+   "0"
+  ]
+ ],
+ "diffs_runA_reason_rows": [
+  [
+   "JS-DECORATOR-009",
+   "\"p_j_lacks_claimed_host\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-001",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-002",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-005",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-006",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-007",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-008",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-009",
+   "\"p_j_lacks_claimed_host\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-010",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-011",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-012",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-015",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ],
+  [
+   "JS-DECORATOR-016",
+   "\"host_specific_call_witness_required\"",
+   "\"pyc_import_blocked\""
+  ]
+ ],
+ "diffs_runB_count": 6,
+ "diffs_runB_kinds": {
+  "type_mismatch": 4,
+  "value_mismatch": 2
+ },
+ "diffs_runB_collapsed": {
+  "type_mismatch|$.packages.jsonpickle": 1,
+  "type_mismatch|$.packages.logbook": 1,
+  "type_mismatch|$.packages.pyzmq": 1,
+  "type_mismatch|$.packages.tornado": 1,
+  "value_mismatch|$.deps": 1,
+  "value_mismatch|$.packages.typing_extensions": 1
+ },
+ "diffs_runB_detail_non_probe": [
+  [
+   "$.deps",
+   "value_mismatch",
+   "\"D:\\\\temp\\\\opencode\\\\j3deps\"",
+   "\"\""
+  ],
+  [
+   "$.packages.logbook",
+   "type_mismatch",
+   "\"1.10.1\"",
+   "null"
+  ],
+  [
+   "$.packages.typing_extensions",
+   "value_mismatch",
+   "\"4.16.0\"",
+   "\"4.15.0\""
+  ],
+  [
+   "$.packages.tornado",
+   "type_mismatch",
+   "\"6.6\"",
+   "null"
+  ],
+  [
+   "$.packages.pyzmq",
+   "type_mismatch",
+   "\"27.2.0\"",
+   "null"
+  ],
+  [
+   "$.packages.jsonpickle",
+   "type_mismatch",
+   "\"4.1.4\"",
+   "null"
+  ]
+ ],
+ "diffs_runB_reason_rows": [],
+ "summary_bank": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "pyc_ok": 1,
+  "pyc_blocked": 6,
+  "module_level": 10,
+  "module_level_pyc_ok": 1,
+  "module_level_claimed_host_present": 9,
+  "module_level_closable_now": 0,
+  "non_module_level": 366,
+  "dedicated_probe_entries": 364,
+  "no_dedicated_probe_entries": 12,
+  "closable_now": 0,
+  "host_counts": {
+   "assign-rhs": 22,
+   "boolop-operand": 6,
+   "call-arg": 25,
+   "class-body": 6,
+   "decorator-expr": 4,
+   "else-arm": 38,
+   "else-of-try": 2,
+   "except-handler": 29,
+   "function-body": 45,
+   "if-arm": 61,
+   "loop-body": 44,
+   "module-level": 10,
+   "return-value-expr": 7,
+   "subscript-index": 24,
+   "try-body": 34,
+   "with-body": 19
+  }
+ },
+ "summary_runA": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "pyc_ok": 0,
+  "pyc_blocked": 7,
+  "module_level": 10,
+  "module_level_pyc_ok": 0,
+  "module_level_claimed_host_present": 9,
+  "module_level_closable_now": 0,
+  "non_module_level": 366,
+  "dedicated_probe_entries": 364,
+  "no_dedicated_probe_entries": 12,
+  "closable_now": 0,
+  "host_counts": {
+   "assign-rhs": 22,
+   "boolop-operand": 6,
+   "call-arg": 25,
+   "class-body": 6,
+   "decorator-expr": 4,
+   "else-arm": 38,
+   "else-of-try": 2,
+   "except-handler": 29,
+   "function-body": 45,
+   "if-arm": 61,
+   "loop-body": 44,
+   "module-level": 10,
+   "return-value-expr": 7,
+   "subscript-index": 24,
+   "try-body": 34,
+   "with-body": 19
+  }
+ },
+ "summary_runB": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "pyc_ok": 1,
+  "pyc_blocked": 6,
+  "module_level": 10,
+  "module_level_pyc_ok": 1,
+  "module_level_claimed_host_present": 9,
+  "module_level_closable_now": 0,
+  "non_module_level": 366,
+  "dedicated_probe_entries": 364,
+  "no_dedicated_probe_entries": 12,
+  "closable_now": 0,
+  "host_counts": {
+   "assign-rhs": 22,
+   "boolop-operand": 6,
+   "call-arg": 25,
+   "class-body": 6,
+   "decorator-expr": 4,
+   "else-arm": 38,
+   "else-of-try": 2,
+   "except-handler": 29,
+   "function-body": 45,
+   "if-arm": 61,
+   "loop-body": 44,
+   "module-level": 10,
+   "return-value-expr": 7,
+   "subscript-index": 24,
+   "try-body": 34,
+   "with-body": 19
+  }
+ },
+ "readings_bank": {
+  "J_total": 1556,
+  "covered_5tuple": 1180,
+  "excluded": 376,
+  "uncovered": 376,
+  "semantic_failures": 0,
+  "green": 1180,
+  "coverage_pct": 75.83547557840618,
+  "judge_sha256": "dbcb1e246dd549f2c66a1d779f31eba0506f9c99364db02a679523dde84d8174",
+  "space_path": ".trae/specs/achieve-any-syntax-completeness/rounds/round13/jspace_v3/fresh/judgment_space_v3m_b275.json",
+  "evidence_path": ".trae/specs/achieve-any-syntax-completeness/rounds/round13/jspace_v3/fresh/semantic_v3m_b275_merged.json",
+  "consistent": true
+ },
+ "readings_runA_equal": true,
+ "readings_runB_equal": true,
+ "conclusion_runA_equal": true,
+ "conclusion_runB_equal": true,
+ "deps_bank": "D:\\temp\\opencode\\j3deps",
+ "deps_runA": "",
+ "deps_runB": "",
+ "packages_bank": {
+  "logbook": "1.10.1",
+  "typing_extensions": "4.16.0",
+  "tornado": "6.6",
+  "pyzmq": "27.2.0",
+  "jsonpickle": "4.1.4",
+  "six": "1.17.0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.4",
+  "pytz": "2026.2"
+ },
+ "packages_runA": {
+  "logbook": null,
+  "typing_extensions": "4.15.0",
+  "tornado": null,
+  "pyzmq": null,
+  "jsonpickle": null,
+  "six": "1.17.0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.4",
+  "pytz": "2026.2"
+ },
+ "packages_runB": {
+  "logbook": null,
+  "typing_extensions": "4.15.0",
+  "tornado": null,
+  "pyzmq": null,
+  "jsonpickle": null,
+  "six": "1.17.0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.4",
+  "pytz": "2026.2"
+ },
+ "probes_bank": {
+  "site-packages/IQCommon/util/trade_info_utils.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQCommon.util.trade_info_utils ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_simulation.live ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_trade.function ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_trade.trade_live_broker ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/utils/scheduler.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.utils.scheduler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/fly/common/aes_encrypt.pyc": [
+   "OK",
+   0,
+   "",
+   "OK fly.common.aes_encrypt globals 22"
+  ],
+  "site-packages/fly/data/quote_handler.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL fly.data.quote_handler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ]
+ },
+ "probes_runA": {
+  "site-packages/IQCommon/util/trade_info_utils.pyc": null,
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc": null,
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc": null,
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc": null,
+  "site-packages/IQEngine/utils/scheduler.pyc": null,
+  "site-packages/fly/common/aes_encrypt.pyc": null,
+  "site-packages/fly/data/quote_handler.pyc": null
+ },
+ "probes_runB": {
+  "site-packages/IQCommon/util/trade_info_utils.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQCommon.util.trade_info_utils ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_simulation.live ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_trade.function ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.plugins.plugin_system_trade.trade_live_broker ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/IQEngine/utils/scheduler.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL IQEngine.utils.scheduler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ],
+  "site-packages/fly/common/aes_encrypt.pyc": [
+   "OK",
+   0,
+   "",
+   "OK fly.common.aes_encrypt globals 22"
+  ],
+  "site-packages/fly/data/quote_handler.pyc": [
+   "FAIL",
+   1,
+   "ModuleNotFoundError",
+   "FAIL fly.data.quote_handler ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'"
+  ]
+ },
+ "pyc_facts_bank": [
+  {
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "size": 83014,
+   "sha256": "5419f2a32c808d9bb23969dfb559e455609cd0408e6d65a0f43984cce7dc2595",
+   "entries": 203,
+   "dedicated": 203,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/trade_info_utils__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "dd1928cc026699cd291dcdcf7d564c8d5ddca77292d85f7d734d8d089f366336"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "size": 212327,
+   "sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "entries": 42,
+   "dedicated": 42,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/trade_live_broker__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "e413aa7aad879ee95e8d3a48040d9c9edbbbd176519e610fecdd4f9102bec897"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "size": 41237,
+   "sha256": "9d6abeaad7a3e4aa517f3c7933e30523164c778cd8cff0ba2fdb62f5697db018",
+   "entries": 39,
+   "dedicated": 39,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/scheduler__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "6942a87d7844e321a374176cffc28a4155025fc3b30b05344a8381af7e296037"
+   ]
+  },
+  {
+   "pyc": "site-packages/fly/data/quote_handler.pyc",
+   "size": 73417,
+   "sha256": "1bfaa1f6e75cc34e38d2558d92e0552dfaa4e94fc2aabc17a16223b0044e5aeb",
+   "entries": 28,
+   "dedicated": 28,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/quote_handler__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "591f97c64a308fa687b043e0745b78a5a5d106f0505fa538e99a70ff86a11d7e"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+   "size": 92306,
+   "sha256": "b67c0b5dfb1e681d0999055add7b7843af6462c09c83f4eb6653e84a183f0e9b",
+   "entries": 27,
+   "dedicated": 27,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/function__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "d5a3a1439af2cb91ca5b53ff6df406f00819d25713b380a0544ad6b2db2f2f57"
+   ]
+  },
+  {
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "size": 21828,
+   "sha256": "59cb762398a9ed5289dff9f5c3def994d8a1dbd80024f3119f3800a640f0ca4e",
+   "entries": 25,
+   "dedicated": 25,
+   "no_dedicated": 0,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/live__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "d23799de350d37ccd31e10ceec1dd13b3bda1fe159dd3da46ed72b549c9cf454"
+   ]
+  },
+  {
+   "pyc": "site-packages/fly/common/aes_encrypt.pyc",
+   "size": 6883,
+   "sha256": "f8901bc60109b49bc2a27baad5a2658e94696fe99e7ed0c3488fb5b551759412",
+   "entries": 12,
+   "dedicated": 0,
+   "no_dedicated": 12,
+   "p_j": [
+    ".trae/specs/attack-completeness-claims/rounds/round9/jspace_sources/aes_encrypt__eqsrc.py"
+   ],
+   "p_j_sha256": [
+    "3e2891d20850404c850908662a9aaea1b7b6f5c0e40b9d771252dc5b5343bd2d"
+   ]
+  }
+ ],
+ "module_level_bank": [
+  {
+   "id": "JS-IMPORT-001",
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "form": "Import",
+   "variant": "import-plain",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-IMPORT-021",
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "form": "Import",
+   "variant": "import-from",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-IMPORT-029",
+   "pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "form": "Import",
+   "variant": "import-from-as",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-IMPORT-015",
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "form": "Import",
+   "variant": "import-as",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-DECORATOR-004",
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "form": "Decorator",
+   "variant": "deco-on-function",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-DECORATOR-014",
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "form": "Decorator",
+   "variant": "deco-single",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-DECORATOR-019",
+   "pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "form": "Decorator",
+   "variant": "deco-with-args",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-TRY-020",
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "form": "Try",
+   "variant": "try-with-handler",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-TRY-057",
+   "pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "form": "Try",
+   "variant": "try-handler-typed",
+   "reason": "pyc_import_blocked",
+   "claimed": true,
+   "dedicated_probe": true
+  },
+  {
+   "id": "JS-DECORATOR-009",
+   "pyc": "site-packages/fly/common/aes_encrypt.pyc",
+   "form": "Decorator",
+   "variant": "deco-on-class",
+   "reason": "p_j_lacks_claimed_host",
+   "claimed": false,
+   "dedicated_probe": false
+  }
+ ],
+ "reason_counts_bank": {
+  "host_specific_call_witness_required": 11,
+  "p_j_lacks_claimed_host": 1,
+  "pyc_import_blocked": 364
+ },
+ "reason_counts_runA": {
+  "pyc_import_blocked": 376
+ },
+ "reason_counts_runB": {
+  "host_specific_call_witness_required": 11,
+  "p_j_lacks_claimed_host": 1,
+  "pyc_import_blocked": 364
+ },
+ "aes_encrypt_entries_bank": [
+  {
+   "id": "JS-DECORATOR-001",
+   "host": "decorator-expr",
+   "variant": "deco-on-function",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-002",
+   "host": "function-body",
+   "variant": "deco-on-function",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-005",
+   "host": "call-arg",
+   "variant": "deco-on-function",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-006",
+   "host": "decorator-expr",
+   "variant": "deco-on-class",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-007",
+   "host": "function-body",
+   "variant": "deco-on-class",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-008",
+   "host": "class-body",
+   "variant": "deco-on-class",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-009",
+   "host": "module-level",
+   "variant": "deco-on-class",
+   "reason": "p_j_lacks_claimed_host",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-010",
+   "host": "call-arg",
+   "variant": "deco-on-class",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-011",
+   "host": "decorator-expr",
+   "variant": "deco-single",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-012",
+   "host": "function-body",
+   "variant": "deco-single",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-015",
+   "host": "call-arg",
+   "variant": "deco-single",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  },
+  {
+   "id": "JS-DECORATOR-016",
+   "host": "decorator-expr",
+   "variant": "deco-stack",
+   "reason": "host_specific_call_witness_required",
+   "dedicated_probe": false
+  }
+ ]
+}

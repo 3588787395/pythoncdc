@@ -2909,3 +2909,38 @@ core/ 只经子代理改动。
   no_occ 剩余路线。详见 `round13/jspace_v3/fresh/gate_g4/G4_V5_READINGS.md`＋
   `round13/rows/ROW4_RULE_COVERAGE.md`「G4 traces_v5」节。
 
+- [x] **130（已完成，2026-12-02，r225）** G1 376 排除项重审（长程项二，子代理
+  g1-recheck-builder 实施，父代理验收）。rr-v5r76 银行审计在 r224 树上完整确定性
+  复现：**确定性复跑 Run A**（audit_real_packages.py 无 --run-probes，全新 --out，
+  银行 JSON 全程只读）对银行 36 处差异全部登记且全部可归因（j3deps 消失→deps
+  ""/5 包版本/探针块复用语义 probes→null）；**Run B**（种子=银行字节副本）仅 6
+  处环境差异，probes/entries/module_level/summary/readings/conclusion 逐键相等。
+  **探针复跑 7/7**（--run-probes，依赖经 --root 从 repo site-packages 解析）：
+  6 FAIL＋1 OK，status/exit_code/first_line/output_tail 与银行逐字节相等（唯一差
+  异 command 去 --deps，j3deps 不存在所致）；6 FAIL 全部终止于
+  ModuleNotFoundError: No module named 'IQCommon.data.TickDataCache'（Linux
+  x86_64 .so，Windows 不可导入；导入链逐条在案：trade_info_utils→IQCommon/
+  common/main:92 等 6 条）；aes_encrypt OK 'globals 22'。**挂账核对**：
+  TASK5_THREE_LISTS.md rr-v5r76 段（L1795-1801）聚合全部复算命中；审计⟷空间逐条
+  1:1（376 ID 集合相等＋pyc/pyc_sha256/p_j/p_j_sha256 对盘重算 0 mismatch）；专属
+  探针 364/无专属 12（12 条＝JS-DECORATOR-001/002/005/006/007/008/009/010/011/
+  012/015/016，全 aes_encrypt）；module-level 10=9+1（JS-DECORATOR-009 唯一缺
+  claimed host）；7 份 staged 副本与源 pyc 字节相同（导入证据非调用见证，定性维
+  持）。**稳定性**：7 pyc＋7 p_j SHA256 磁盘重算全匹配；space sha16
+  1E5B789949C67912、coverage sha16 E8F553F57C76A5F1；读数 1556/1180/376/376/
+  75.83547557840618 四方逐字节恒同。**环境**：wsl exit 50、docker/podman 无、
+  收口条件（Linux x86_64＋匹配 .so＋受审计沙箱）未解除；如实登记文档完备性观察：
+  TASK5_THREE_LISTS 为聚合口径挂账，逐条明细在审计 JSON entries[]＋space 逐条
+  excluded，两处一致，非收口机会。**门禁**：冻结 pytest 七套件 2F/282P/2XP 逐字
+  命中（builder 14.40s）；整目录字面命令 22 收集错误为 HEAD 既有（tests/nook 导
+  入的 tests.async_tests 从未存在于任何提交，tests/ porcelain 0 行），非回归非冻
+  结口径；tools/ 与 core/ 零改动。**父代理独立复验 32/32 全绿**（
+  `test_repros/stage3_scratch/_g1re_parent_verify.py`：父自跑确定性复跑与探针复
+  跑均与 builder 产物**逐字节相等**；1:1/聚合/sha16/环境全父自测；冻结 pytest 父
+  自跑逐字命中）。**诚实结论**：closable_now 维持 0/376，G1 维持 FAIL/BLOCKED 安
+  全闸，无 G1 PASS 宣称；12 条 aes_encrypt 中 11 条需宿主特定调用见证、
+  JS-DECORATOR-009 需新造专属探针，本地无法闭合任何条目。证据
+  `round13/jspace_v3/fresh/REAL_PACKAGE_AUDIT_R224RECHECK.md`（sha16
+  0E1AA8D67B7AA7EE）＋同名 .json（BA856396B825D59B）＋13 件 _g1re_ scratch＋父
+  验证产物。
+

@@ -1,0 +1,247 @@
+﻿
+=================================== ERRORS ====================================
+_______________ ERROR collecting tests/nook/test_async_await.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_await.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_await.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+___________ ERROR collecting tests/nook/test_async_comprehension.py ___________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_comprehension.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_comprehension.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+______________ ERROR collecting tests/nook/test_async_context.py ______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_context.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_context.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+_____________ ERROR collecting tests/nook/test_async_exception.py _____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_exception.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_exception.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+________________ ERROR collecting tests/nook/test_async_for.py ________________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_for.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_for.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+_____________ ERROR collecting tests/nook/test_async_generator.py _____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_generator.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_generator.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+______________ ERROR collecting tests/nook/test_async_with_2.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_async_with_2.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_async_with_2.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+___________ ERROR collecting tests/nook/test_chain_compare_basic.py ___________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_chain_compare_basic.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_chain_compare_basic.py:12: in <module>
+    from tests.batch10.test_utils import test_bytecode_match
+E   ModuleNotFoundError: No module named 'tests.batch10'
+___________ ERROR collecting tests/nook/test_complex_expressions.py ___________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_complex_expressions.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_complex_expressions.py:12: in <module>
+    from tests.batch11.test_utils import test_bytecode_match
+E   ModuleNotFoundError: No module named 'tests.batch11'
+____________ ERROR collecting tests/nook/test_complex_scenarios.py ____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_complex_scenarios.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_complex_scenarios.py:12: in <module>
+    from tests.batch14.test_utils import test_bytecode_match
+E   ModuleNotFoundError: No module named 'tests.batch14'
+_______________ ERROR collecting tests/nook/test_elif_basic.py ________________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_elif_basic.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_elif_basic.py:11: in <module>
+    from pythoncdc.core.cfg.cfg_builder import build_cfg
+E   ModuleNotFoundError: No module named 'pythoncdc'
+_________ ERROR collecting tests/nook/test_elif_complex_conditions.py _________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_elif_complex_conditions.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_elif_complex_conditions.py:11: in <module>
+    from pythoncdc.core.cfg.cfg_builder import build_cfg
+E   ModuleNotFoundError: No module named 'pythoncdc'
+_______________ ERROR collecting tests/nook/test_elif_nested.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_elif_nested.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_elif_nested.py:11: in <module>
+    from pythoncdc.core.cfg.cfg_builder import build_cfg
+E   ModuleNotFoundError: No module named 'pythoncdc'
+__________ ERROR collecting tests/nook/test_elif_with_exceptions.py ___________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_elif_with_exceptions.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_elif_with_exceptions.py:11: in <module>
+    from pythoncdc.core.cfg.cfg_builder import build_cfg
+E   ModuleNotFoundError: No module named 'pythoncdc'
+_____________ ERROR collecting tests/nook/test_elif_with_loops.py _____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_elif_with_loops.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_elif_with_loops.py:11: in <module>
+    from pythoncdc.core.cfg.cfg_builder import build_cfg
+E   ModuleNotFoundError: No module named 'pythoncdc'
+_____________ ERROR collecting tests/nook/test_integration_cfg.py _____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_integration_cfg.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_integration_cfg.py:14: in <module>
+    from core.cfg.ast_generator import generate_ast, ASTBuilder
+E   ModuleNotFoundError: No module named 'core.cfg.ast_generator'
+_______________ ERROR collecting tests/nook/test_logic_final.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_logic_final.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_logic_final.py:7: in <module>
+    from merged_four_rounds_test import MergedFourRoundsTest
+E   ModuleNotFoundError: No module named 'merged_four_rounds_test'
+_______________ ERROR collecting tests/nook/test_mixed_async.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_mixed_async.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_mixed_async.py:19: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+____________ ERROR collecting tests/nook/test_nested_exceptions.py ____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_nested_exceptions.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_nested_exceptions.py:12: in <module>
+    from tests.batch12.test_utils import test_bytecode_match
+E   ModuleNotFoundError: No module named 'tests.batch12'
+______________ ERROR collecting tests/nook/test_simple_async.py _______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_simple_async.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_simple_async.py:20: in <module>
+    from tests.async_tests.test_utils import AsyncTestCase, run_test_suite, print_test_summary
+E   ModuleNotFoundError: No module named 'tests.async_tests'
+_____________ ERROR collecting tests/nook/test_single_function.py _____________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_single_function.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_single_function.py:15: in <module>
+    from tests.bytecode_comparator import compare_bytecode_detailed
+E   ModuleNotFoundError: No module named 'tests.bytecode_comparator'
+______________ ERROR collecting tests/nook/test_with_variants.py ______________
+ImportError while importing test module 'F:\Downloads\pythoncdc-main\tests\nook\test_with_variants.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\nook\test_with_variants.py:12: in <module>
+    from tests.batch13.test_utils import test_bytecode_match
+E   ModuleNotFoundError: No module named 'tests.batch13'
+=========================== short test summary info ===========================
+ERROR tests/nook/test_async_await.py
+ERROR tests/nook/test_async_comprehension.py
+ERROR tests/nook/test_async_context.py
+ERROR tests/nook/test_async_exception.py
+ERROR tests/nook/test_async_for.py
+ERROR tests/nook/test_async_generator.py
+ERROR tests/nook/test_async_with_2.py
+ERROR tests/nook/test_chain_compare_basic.py
+ERROR tests/nook/test_complex_expressions.py
+ERROR tests/nook/test_complex_scenarios.py
+ERROR tests/nook/test_elif_basic.py
+ERROR tests/nook/test_elif_complex_conditions.py
+ERROR tests/nook/test_elif_nested.py
+ERROR tests/nook/test_elif_with_exceptions.py
+ERROR tests/nook/test_elif_with_loops.py
+ERROR tests/nook/test_integration_cfg.py
+ERROR tests/nook/test_logic_final.py
+ERROR tests/nook/test_mixed_async.py
+ERROR tests/nook/test_nested_exceptions.py
+ERROR tests/nook/test_simple_async.py
+ERROR tests/nook/test_single_function.py
+ERROR tests/nook/test_with_variants.py
+!!!!!!!!!!!!!!!!!! Interrupted: 22 errors during collection !!!!!!!!!!!!!!!!!!!
+22 errors in 209.47s (0:03:29)

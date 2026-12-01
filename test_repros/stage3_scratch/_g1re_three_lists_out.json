@@ -1,0 +1,164 @@
+{
+ "audit_entries_count": 376,
+ "audit_ids_unique": true,
+ "space_excluded_count": 376,
+ "id_sets_equal": true,
+ "ml_table_count": 10,
+ "ml_table_subset_of_entries": true,
+ "per_id_all_consistent": true,
+ "per_id_mismatch_count": 0,
+ "per_id_mismatches_first10": [],
+ "aggregates": {
+  "excluded": 376,
+  "distinct_pyc": 7,
+  "probes_fail_bank": 6,
+  "probes_ok_bank": 1,
+  "module_level": 10,
+  "non_module_level": 366,
+  "non_module_on_blocked_pycs": 355,
+  "non_module_no_dedicated": 11,
+  "dedicated_total": 364,
+  "no_dedicated_total": 12,
+  "closable_now": 0,
+  "no_dedicated_ids": [
+   "JS-DECORATOR-001",
+   "JS-DECORATOR-002",
+   "JS-DECORATOR-005",
+   "JS-DECORATOR-006",
+   "JS-DECORATOR-007",
+   "JS-DECORATOR-008",
+   "JS-DECORATOR-009",
+   "JS-DECORATOR-010",
+   "JS-DECORATOR-011",
+   "JS-DECORATOR-012",
+   "JS-DECORATOR-015",
+   "JS-DECORATOR-016"
+  ],
+  "module_level_ids": [
+   "JS-DECORATOR-004",
+   "JS-DECORATOR-009",
+   "JS-DECORATOR-014",
+   "JS-DECORATOR-019",
+   "JS-IMPORT-001",
+   "JS-IMPORT-015",
+   "JS-IMPORT-021",
+   "JS-IMPORT-029",
+   "JS-TRY-020",
+   "JS-TRY-057"
+  ],
+  "ml_claimed_host_count": 9,
+  "ml_claimed_variants": [
+   "deco-on-function",
+   "deco-single",
+   "deco-with-args",
+   "import-as",
+   "import-from",
+   "import-from-as",
+   "import-plain",
+   "try-handler-typed",
+   "try-with-handler"
+  ],
+  "ml_unclaimed": [
+   {
+    "id": "JS-DECORATOR-009",
+    "variant": "deco-on-class"
+   }
+  ],
+  "reason_counts": {
+   "pyc_import_blocked": 364,
+   "host_specific_call_witness_required": 11,
+   "p_j_lacks_claimed_host": 1
+  }
+ },
+ "task5_claims_check": {
+  "376_excluded": true,
+  "7_pycs": true,
+  "6_fail_1_ok_bank": true,
+  "ml_10_eq_9_claimed_plus_1": true,
+  "claimed_4import_3deco_2try": true,
+  "non_ml_366_eq_355_blocked_plus_11_aes": true,
+  "dedicated_364": true,
+  "no_dedicated_12_aes": true,
+  "closable_0": true,
+  "reasons_364_11_1": true
+ },
+ "staged_probes": [
+  {
+   "probe": "tiu",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round6\\rec1_tiu_trade_info_utils.pyc",
+   "staged_exists": true,
+   "staged_sha256": "5419f2a32c808d9bb23969dfb559e455609cd0408e6d65a0f43984cce7dc2595",
+   "source_pyc": "site-packages/IQCommon/util/trade_info_utils.pyc",
+   "source_sha256": "5419f2a32c808d9bb23969dfb559e455609cd0408e6d65a0f43984cce7dc2595",
+   "byte_identical": true
+  },
+  {
+   "probe": "tlb_r6",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round6\\rec1_tlb_trade_live_broker.pyc",
+   "staged_exists": true,
+   "staged_sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "source_pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "source_sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "byte_identical": true
+  },
+  {
+   "probe": "tlb_r7",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round7\\rec1_tlb_trade_live_broker.pyc",
+   "staged_exists": true,
+   "staged_sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "source_pyc": "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc",
+   "source_sha256": "34dbb235b6372e67d3098273006bb1ec1428b868252106d6faa19499c9f329d7",
+   "byte_identical": true
+  },
+  {
+   "probe": "sched",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round6\\rec1_sched_scheduler.pyc",
+   "staged_exists": true,
+   "staged_sha256": "9d6abeaad7a3e4aa517f3c7933e30523164c778cd8cff0ba2fdb62f5697db018",
+   "source_pyc": "site-packages/IQEngine/utils/scheduler.pyc",
+   "source_sha256": "9d6abeaad7a3e4aa517f3c7933e30523164c778cd8cff0ba2fdb62f5697db018",
+   "byte_identical": true
+  },
+  {
+   "probe": "qh",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round6\\rec1_qh_quote_handler.pyc",
+   "staged_exists": true,
+   "staged_sha256": "1bfaa1f6e75cc34e38d2558d92e0552dfaa4e94fc2aabc17a16223b0044e5aeb",
+   "source_pyc": "site-packages/fly/data/quote_handler.pyc",
+   "source_sha256": "1bfaa1f6e75cc34e38d2558d92e0552dfaa4e94fc2aabc17a16223b0044e5aeb",
+   "byte_identical": true
+  },
+  {
+   "probe": "fn",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round7\\rec1_fn_function.pyc",
+   "staged_exists": true,
+   "staged_sha256": "b67c0b5dfb1e681d0999055add7b7843af6462c09c83f4eb6653e84a183f0e9b",
+   "source_pyc": "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc",
+   "source_sha256": "b67c0b5dfb1e681d0999055add7b7843af6462c09c83f4eb6653e84a183f0e9b",
+   "byte_identical": true
+  },
+  {
+   "probe": "live",
+   "staged_path": ".trae\\specs\\attain-true-completeness\\test_repros\\round6\\rec1_live_live.pyc",
+   "staged_exists": true,
+   "staged_sha256": "59cb762398a9ed5289dff9f5c3def994d8a1dbd80024f3119f3800a640f0ca4e",
+   "source_pyc": "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc",
+   "source_sha256": "59cb762398a9ed5289dff9f5c3def994d8a1dbd80024f3119f3800a640f0ca4e",
+   "byte_identical": true
+  }
+ ],
+ "staged_all_byte_identical": true,
+ "runA_entry_ids_equal_bank": true,
+ "runA_dedicated_flags_equal_bank": true,
+ "runA_reasons_equal_bank": false,
+ "probe_rerun_status_by_pyc": {
+  "site-packages/IQCommon/util/trade_info_utils.pyc": "FAIL",
+  "site-packages/IQEngine/plugins/plugin_system_simulation/live.pyc": "FAIL",
+  "site-packages/IQEngine/plugins/plugin_system_trade/function.pyc": "FAIL",
+  "site-packages/IQEngine/plugins/plugin_system_trade/trade_live_broker.pyc": "FAIL",
+  "site-packages/IQEngine/utils/scheduler.pyc": "FAIL",
+  "site-packages/fly/common/aes_encrypt.pyc": "OK",
+  "site-packages/fly/data/quote_handler.pyc": "FAIL"
+ },
+ "probe_rerun_6fail_1ok": true
+}

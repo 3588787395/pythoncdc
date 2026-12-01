@@ -1,0 +1,20 @@
+{
+ "entries_reasons_equal": true,
+ "entries_ids_equal": true,
+ "entries_dedicated_equal": true,
+ "module_level_equal": true,
+ "summary_equal": true,
+ "readings_equal": true,
+ "conclusion_equal": true,
+ "reason_counts_new": {
+  "pyc_import_blocked": 364,
+  "host_specific_call_witness_required": 11,
+  "p_j_lacks_claimed_host": 1
+ },
+ "top_level_diff_keys": [
+  "deps",
+  "packages",
+  "probes",
+  "pycs"
+ ]
+}

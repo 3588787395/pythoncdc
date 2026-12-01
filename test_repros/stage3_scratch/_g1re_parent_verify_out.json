@@ -1,0 +1,167 @@
+{
+ "round": "r225",
+ "n_pass": 32,
+ "n_total": 32,
+ "gates": [
+  {
+   "gate": "P01 RECHECK.json sha16+size",
+   "pass": true,
+   "detail": "ba856396b825d59b"
+  },
+  {
+   "gate": "P02 RECHECK.md sha16+size",
+   "pass": true,
+   "detail": "0e1aa8d67b7aa7ee"
+  },
+  {
+   "gate": "P03 13 scratch sha16",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "P04 banked 7 files porcelain empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P05 tools/core porcelain empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P06 tests porcelain empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P07 probe script sha == banked; audit script sha16 == 7c8215bef51ce5e2",
+   "pass": true,
+   "detail": "7c8215bef51ce5e2"
+  },
+  {
+   "gate": "P08 space sha16",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P09 coverage sha16",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P10 space 1556/excluded 376",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P11 coverage totals exact",
+   "pass": true,
+   "detail": "{\"J_total\": 1556, \"covered_5tuple\": 1180, \"probe_only\": 0, \"unexecuted\": 0, \"n/a\": 0, \"inconclusive\": 0, \"excluded\": 376, \"uncovered\": 376, \"semantic_failures\": 0, \"green\": 1180, \"coverage_pct\": 75.83"
+  },
+  {
+   "gate": "P12 banked readings == coverage totals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P13 7 pyc sha256+size disk recompute",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "P13b pyc entries sum 376",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P14 7 p_j sha256 disk recompute",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "P15 376 ID set equality (audit⟷space)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P16 1:1 376×(pyc,pyc_sha,p_j,p_j_sha) vs disk",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "P17 dedicated 364/12; 12 = aes JS-DECORATOR 集",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P18 module_level 10=9+1, JS-DECORATOR-009 唯一缺 claimed host",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P19 banked summary values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P20 banked conclusion 0 of 376",
+   "pass": true,
+   "detail": "0 of 376 real-package entries are honestly closable in this environment. 364 hav"
+  },
+  {
+   "gate": "P21a Run A exit0 + stdout 读数",
+   "pass": true,
+   "detail": "[audit] excluded=376 pyc=7 ok=0 blocked=7 module_level=10 claimed_host=9 closable=0\r\n[audit] module-level JS-IMPORT-001 "
+  },
+  {
+   "gate": "P21b 父 Run A == builder RECHECK.json 逐字节",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P22a Run B exit0 + 6 FAIL + 1 OK",
+   "pass": true,
+   "detail": "[audit] excluded=376 pyc=7 ok=1 blocked=6 module_level=10 claimed_host=9 closable=0\r\n[audit] module-level JS-IMPORT-001 "
+  },
+  {
+   "gate": "P22b Run B 7 探针判定字段+output_tail == 银行, 新命令无 --deps",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "P23 6 FAIL 全 TickDataCache + aes OK globals 22",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P24 父 Run B == builder 探针产物逐字节",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "gate": "P25 TASK5_THREE_LISTS sha256",
+   "pass": true,
+   "detail": "44ec13a8884186a9"
+  },
+  {
+   "gate": "P26 挂账段聚合词命中",
+   "pass": true,
+   "detail": "## Real-package 审计：376 条、0 条可诚实闭合（rr-v5r76，2026-10-27）"
+  },
+  {
+   "gate": "P27 env: wsl rc=50, docker/podman 无, j3deps 无",
+   "pass": true,
+   "detail": "wsl=50 docker=1 podman=1"
+  },
+  {
+   "gate": "P28 冻结 pytest 逐字命中",
+   "pass": true,
+   "detail": "2 failed, 282 passed, 2 xpassed in 34.99s"
+  },
+  {
+   "gate": "P29 RECHECK.md 关键读数在场",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
