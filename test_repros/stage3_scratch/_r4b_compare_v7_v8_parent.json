@@ -1,0 +1,570 @@
+{
+ "old": "test_repros/stage3_scratch/proof_records_stage3_b1_v7.json",
+ "new": "test_repros/stage3_scratch/proof_records_stage3_b1_v8.json",
+ "old_summary": null,
+ "new_summary": null,
+ "regressions": [],
+ "regression_count": 0,
+ "newly_proved": [
+  {
+   "rule_id": "RULE-097f2c50ba6b",
+   "symbol": "UNARY_INVERT",
+   "old": {
+    "status": "open",
+    "symbol": "UNARY_INVERT",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 87,
+     "true_evaluations": 0,
+     "false_evaluations": 87,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 11,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 11,
+     "trace_hit_entries": 0,
+     "anchors_located": 4,
+     "anchors_declared": 4
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "UNARY_INVERT",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 92,
+     "true_evaluations": 1,
+     "false_evaluations": 91,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 13,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 12,
+     "trace_hit_entries": 0,
+     "anchors_located": 4,
+     "anchors_declared": 4
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B04"
+     ],
+     "negative": [
+      "JS-AUGASSIGN-004"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-1dc9e2f98754",
+   "symbol": "Slice",
+   "old": {
+    "status": "open",
+    "symbol": "Slice",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 381,
+     "true_evaluations": 0,
+     "false_evaluations": 381,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 21,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 21,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "Slice",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 386,
+     "true_evaluations": 1,
+     "false_evaluations": 385,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 23,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 22,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B03"
+     ],
+     "negative": [
+      "JS-SLICE-001"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-1ebd3fdc3786",
+   "symbol": "_pre_store_ops",
+   "old": {
+    "status": "open",
+    "symbol": "_pre_store_ops",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 7,
+     "true_evaluations": 0,
+     "false_evaluations": 7,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 2,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 2,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "_pre_store_ops",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 13,
+     "true_evaluations": 1,
+     "false_evaluations": 12,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 3,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 2,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B07"
+     ],
+     "negative": [
+      "JS-DELETE-024"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-938087af729e",
+   "symbol": "__NESTED_FUNC__",
+   "old": {
+    "status": "open",
+    "symbol": "__NESTED_FUNC__",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 23898,
+     "true_evaluations": 0,
+     "false_evaluations": 23898,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 196,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 196,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "__NESTED_FUNC__",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 23990,
+     "true_evaluations": 1,
+     "false_evaluations": 23989,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 206,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 205,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B05"
+     ],
+     "negative": [
+      "JS-ANNASSIGN-001"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-9b74da19b3e2",
+   "symbol": "EXTENDED_ARG",
+   "old": {
+    "status": "open",
+    "symbol": "EXTENDED_ARG",
+    "reasons": [
+     "guard_only_symbol_not_observed"
+    ],
+    "notes": [
+     "guard_true_without_symbol_observed",
+     "file_drifted_but_declared_anchor_resolved",
+     "b1_downgraded_from_b2_proved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 478,
+     "true_evaluations": 192,
+     "false_evaluations": 286,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 197,
+     "pyc_runs_with_true": 191,
+     "pyc_runs_false_only": 6,
+     "trace_hit_entries": 1514,
+     "anchors_located": 24,
+     "anchors_declared": 24
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [
+      "JS-AUGASSIGN-021"
+     ],
+     "negative": [
+      "JS-AUGASSIGN-006"
+     ]
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "EXTENDED_ARG",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 497,
+     "true_evaluations": 201,
+     "false_evaluations": 296,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 207,
+     "pyc_runs_with_true": 200,
+     "pyc_runs_false_only": 7,
+     "trace_hit_entries": 1514,
+     "anchors_located": 24,
+     "anchors_declared": 24
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-AUGASSIGN-021"
+     ],
+     "negative": [
+      "JS-AUGASSIGN-006"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-aca0cb9d01d5",
+   "symbol": "_kop_names",
+   "old": {
+    "status": "open",
+    "symbol": "_kop_names",
+    "reasons": [
+     "predicate_false_at_site"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 206,
+     "true_evaluations": 0,
+     "false_evaluations": 206,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 9,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 9,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "_kop_names",
+    "reasons": [],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 210,
+     "true_evaluations": 1,
+     "false_evaluations": 209,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 10,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 9,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B06"
+     ],
+     "negative": [
+      "JS-AWAIT-003"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-bed4750b6923",
+   "symbol": "SETUP_ANNOTATIONS",
+   "old": {
+    "status": "open",
+    "symbol": "SETUP_ANNOTATIONS",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 720,
+     "true_evaluations": 0,
+     "false_evaluations": 720,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 29,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 29,
+     "trace_hit_entries": 0,
+     "anchors_located": 2,
+     "anchors_declared": 2
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "SETUP_ANNOTATIONS",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 731,
+     "true_evaluations": 1,
+     "false_evaluations": 730,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 32,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 31,
+     "trace_hit_entries": 0,
+     "anchors_located": 2,
+     "anchors_declared": 2
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B02"
+     ],
+     "negative": [
+      "JS-ANNASSIGN-012"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-d0e49b29cc07",
+   "symbol": "_TRUE_POLARITY_COND_JUMP_OPS",
+   "old": {
+    "status": "open",
+    "symbol": "_TRUE_POLARITY_COND_JUMP_OPS",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 3,
+     "true_evaluations": 0,
+     "false_evaluations": 3,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 3,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 3,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "_TRUE_POLARITY_COND_JUMP_OPS",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 4,
+     "true_evaluations": 1,
+     "false_evaluations": 3,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 4,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 3,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B08"
+     ],
+     "negative": [
+      "JS-IFEXP-006"
+     ]
+    }
+   }
+  },
+  {
+   "rule_id": "RULE-e4932ccfc508",
+   "symbol": "_b68_machinery",
+   "old": {
+    "status": "open",
+    "symbol": "_b68_machinery",
+    "reasons": [
+     "predicate_false_at_site",
+     "anchor_source_drift"
+    ],
+    "notes": [],
+    "measurement": {
+     "predicate_evaluations": 197,
+     "true_evaluations": 0,
+     "false_evaluations": 197,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 12,
+     "pyc_runs_with_true": 0,
+     "pyc_runs_false_only": 12,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": false,
+    "witnesses": {
+     "positive": [],
+     "negative": []
+    }
+   },
+   "new": {
+    "status": "proved",
+    "symbol": "_b68_machinery",
+    "reasons": [],
+    "notes": [
+     "file_drifted_but_declared_anchor_resolved"
+    ],
+    "measurement": {
+     "predicate_evaluations": 205,
+     "true_evaluations": 1,
+     "false_evaluations": 204,
+     "error_evaluations": 0,
+     "first_error": null,
+     "pyc_runs_reaching_site": 13,
+     "pyc_runs_with_true": 1,
+     "pyc_runs_false_only": 12,
+     "trace_hit_entries": 0,
+     "anchors_located": 1,
+     "anchors_declared": 1
+    },
+    "symbol_observed": true,
+    "witnesses": {
+     "positive": [
+      "JS-B1-R4B09"
+     ],
+     "negative": [
+      "JS-TRY-005"
+     ]
+    }
+   }
+  }
+ ],
+ "newly_proved_count": 9,
+ "other_status_flips": [],
+ "old_run_failures": {},
+ "new_run_failures": {},
+ "run_failures_added": {},
+ "run_failures_removed": {},
+ "zero_regression": true
+}

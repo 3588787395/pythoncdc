@@ -1,0 +1,28 @@
+D:/Python/python.exe -X utf8 tools/completeness/rule_proof_check.py --universe .trae/specs/achieve-any-syntax-completeness/rounds/round13/rows/universe_v6_rebased.json --manifest .trae/specs/achieve-any-syntax-completeness/rounds/round13/jspace_v3/fresh/gate_g4/manifest_v3.json --traces .trae/specs/achieve-any-syntax-completeness/rounds/round13/jspace_v3/fresh/gate_g4/traces_v4.json --jspace test_repros/stage3_scratch/judgment_space_stage3_b1_v8.json --out test_repros/stage3_scratch/_r4b_judge_v8_rerun_records.json --manifest-out test_repros/stage3_scratch/_r4b_judge_v8_rerun_manifest.json --counting b1 --also-legacy --structural-negative
+
+[rule_proof_check] rebuilding predicates, then 207 distinct J pyc runs ...
+Unknown expression type: ImportFromPending
+[rule_proof_check] runs=25/207 rules_located=264/264
+[rule_proof_check] runs=50/207 rules_located=264/264
+[rule_proof_check] runs=75/207 rules_located=264/264
+Unknown expression type: Return
+[rule_proof_check] runs=100/207 rules_located=264/264
+[rule_proof_check] runs=125/207 rules_located=264/264
+Unknown expression type: ImportFromPending
+Unknown expression type: ImportFromPending
+[rule_proof_check] runs=150/207 rules_located=264/264
+[rule_proof_check] runs=175/207 rules_located=264/264
+Unknown expression type: Pass
+[rule_proof_check] runs=200/207 rules_located=264/264
+[rule_proof_check] total=264 proved=216 open=48 open_reasons={"guard_only_symbol_not_observed": 4, "negative_witness_missing": 1, "no_occurrence_in_J": 40, "predicate_false_at_site": 3}
+[rule_proof_check] structural_negative_exemptions: proved=216 strict=209 exempted=7 (RULE-ed5bec7d7a05, RULE-a310f7ea600b, RULE-e7701666d7b5, RULE-2b6f0dcd703d, RULE-ab1d4cc5ec5e, RULE-572fd2eb12b9, RULE-e255ab564575)
+[rule_proof_check] witness_pos=221 witness_neg=213 no_occurrence=40 singleton_composition=0 drift_rules=228 weak_negative_only=2 proved_if_weak=218 runtime=250.4s
+[rule_proof_check] pattern_class={"ast_marker_eq": 16, "ast_marker_in_set": 10, "isinstance_ast": 15, "mixed:ast_marker_eq,ast_marker_in_set": 21, "mixed:opcode_eq,opcode_in_set": 86, "opcode_eq": 7, "opcode_in_named_set": 92, "opcode_in_set": 17}
+[rule_proof_check] proved_by_pattern_class={"ast_marker_eq": 14, "ast_marker_in_set": 4, "mixed:ast_marker_eq,ast_marker_in_set": 18, "mixed:opcode_eq,opcode_in_set": 85, "opcode_eq": 7, "opcode_in_named_set": 73, "opcode_in_set": 15}
+[rule_proof_check] scope={"guard": 119, "member": 38, "mixed:guard,member": 107} guard_only_proved=0 guard_only_open=5 symbol_observed=216 proved_without_symbol_observed=0
+[rule_proof_check] counting=b1 downgraded_from_b2_proved=4
+[rule_proof_check] REHEARSAL rule_manifest --check: proved=216 ready=216 not_ready=0 empty_cov=82 G4=FAIL reason=mapping_or_proof_gap
+[rule_proof_check] wrote F:\Downloads\pythoncdc-main\test_repros\stage3_scratch\_r4b_judge_v8_rerun_records.json
+[rule_proof_check] wrote F:\Downloads\pythoncdc-main\test_repros\stage3_scratch\_r4b_judge_v8_rerun_manifest.json
+
+[exit code: 0]

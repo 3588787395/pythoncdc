@@ -2831,4 +2831,44 @@ core/ 只经子代理改动。
   硬锚批（前驱探针/诊断/试验在案：_r4_probe_src*、_r4_diag_*、src2 变体）＋
   LOAD_CLASSDEREF 提升机制调查＋EXTENDED_ARG dis 消解定性；G4 traces_v5 重放；
   K 产品缺陷另轮。
+- [x] **128（已完成，2026-12-02，r223）** R4b 终态批（Task 127 移交项：pfas 12＋
+  guard 4 硬锚＋LOAD_CLASSDEREF 提升机制调查＋EXTENDED_ARG dis 消解定性＋CACHE
+  定性）。R4 批 16 目标＋CACHE **全部终态**，无悬案。**严格闭合 9**——pfas 8
+  （SETUP_ANNOTATIONS/Slice/UNARY_INVERT/__NESTED_FUNC__/_b68_machinery/
+  _kop_names/_pre_store_ops/_TRUE_POLARITY_COND_JUMP_OPS，正见证 JS-B1-R4B02..09
+  各 1，负见证 JS-ANNASSIGN-012/JS-SLICE-001/JS-AUGASSIGN-004/JS-ANNASSIGN-001/
+  JS-TRY-005/JS-AWAIT-003/JS-DELETE-024/JS-IFEXP-006）＋guard 1（EXTENDED_ARG：
+  p07j 扫描序构造——walrus-if 头块（300 常量元组）不被 24 锚点扫描＋真 then 体
+  常量索引 ≥256 使 then 块首指令即 EXTENDED_ARG 前缀（CPython 3.11 oparg 8 位），
+  成员投影 TRUE 先于 run_resolved 解析（全 run 仅 2 评）；member_projection
+  192/0→201/1；正负见证不变 JS-AUGASSIGN-021/006；观测运行钉死 JS-B1-R4B01
+  （10 新 pyc 唯一 EXTENDED_ARG 持有者＋v7 true=0；勘误：v7 语料并非零
+  EXTENDED_ARG 指令（12 pyc 594 条），so=False 真实主因＝run_resolved 语义，
+  中间报告假设作废，进度文件附父侧勘误节））。**诚实留 open 8**——guard 4
+  （GenExpr/Lambda（IMPOSSIBLE/不可观测：无 raw 生产者/全生产者 cg 前 ASTLambda
+  转换）、LOAD_CLASSDEREF（三层结构证明：区域 run 首对真假解析先于类体（模块
+  def MAKE_FUNCTION FALSE＋类 setup LOAD_CLOSURE TRUE）＋类体 __module__ 前导
+  自解析＋官方驱动先区域后 v2，探针 8-11）、YieldFrom（区域提升＋v2 f-string
+  规格丢失，raw dict 不达 cg:2981/4742））；neg 1（CACHE：死防御分支——dis
+  show_caches=False 使 CACHE 永不进指令列表，v2:2684 守卫 208 评全在 RESUME
+  成员）；pfas 3（<lambda>/Iter（死防御分支/无生产者：ac:1017 全量转 ASTLambda、
+  FOR_ITER 在 builder 内消费）、_b113_stop_ops（134 评全 FALSE，subjects=
+  LOAD_FAST））。读数：264 全量 proved 207→216（strict 209＋豁免 7 逐 id
+  不变）/open 57→48（no_occ 40、neg 1、pfas 3、guard 4）；249 口径 216/33；
+  v8 链 jspace 1632 条 CD7C5CF53130ECBB（v7 1622＋10 模块根语料 round13_b1/
+  r4b_*，mtime=0 确定性 pyc 头跨进程 sha16 稳定）/records 90D15E27568FF72A/
+  manifest C0F446BAC7F6A710，207 runs，runtime 350.4s，rule_proof_check/1.4.0
+  零改动，三卫生键全净（partial 3 与 v7 逐字一致）。门禁：compare_b1 GREEN
+  （regressions=0/newly_proved=9/other_flips=0，父重导一致）；判官确定性双验
+  （官方↔复跑 0/0/0、官方↔父独立重跑 0/0/0）；双轮 207 proved 交集见证级零
+  漂移；264 规则 ev/t/f/fo/reach/with_true 单调性零违例；金丝雀 fo=0（with_true
+  197→207）；冻结 pytest 2F/282P/2XP 命中（B01＋BOUNDARY_02）；G4 彩排 FAIL
+  不变（empty_cov 82，mapping_or_proof_gap）。父代理独立复核全绿
+  （_r4b_parent_gates.py ALL PASS：含 EXTENDED_ARG 观测运行钉死、8 终态
+  reasons 快照、manifest 344/universe_sha256 53df98e5d0fc8198、语料 10/10
+  sha256＋语义恒等）。过程披露：r4-builder 一次上下文耗尽亡故（LOAD_CLASSDEREF
+  调查中段）后经 send_message 携盘上状态简报续行完整收官（分派纪律合规：无
+  改派、无未完成遗留）。详见 `round13/rows/ROW4_STAGE3_R4B.md`。移交：R4 批
+  无遗留；长程＝G4 traces_v5 谓词感知重放、G1 审计、G3 变异、Tasks 11/19/20/
+  B142 变体、Task 8 终态、K（ASTGeneratorV2.stack）产品缺陷另轮。
 

@@ -311,3 +311,35 @@ N22U D2162EFEC841482E、N22E 4A255C42D4119C9E、N22P 1B25B7A6D6095671。
 - 移交更新：R4b＝pfas 12＋guard 4 硬锚批（前驱探针/诊断在案）＋
   LOAD_CLASSDEREF 提升机制调查＋EXTENDED_ARG dis 消解定性；G4 traces_v5
   重放；K 产品缺陷另轮。
+
+## 13. R4b 终态批增补（r223，2026-12-02）
+
+- §12 移交的 R4b 批落定（详 `ROW4_STAGE3_R4B.md`）：R4 批 16 目标＋CACHE
+  **全部终态**。**严格闭合 9**——pfas 8（SETUP_ANNOTATIONS/Slice/UNARY_INVERT/
+  __NESTED_FUNC__/_b68_machinery/_kop_names/_pre_store_ops/
+  _TRUE_POLARITY_COND_JUMP_OPS）＋guard 1（EXTENDED_ARG：p07j 扫描序构造——
+  walrus-if 头块（300 常量元组）不被 24 锚点扫描＋真 then 体常量索引 ≥256 使
+  then 块首指令即 EXTENDED_ARG 前缀（CPython 3.11 oparg 8 位），成员投影 TRUE
+  先于 run_resolved 解析（全 run 仅 2 评）；member_projection 192/0→201/1、
+  观测运行钉死 JS-B1-R4B01；勘误：v7 语料并非零 EXTENDED_ARG 指令（12 pyc
+  594 条），so=False 真实主因＝run_resolved 语义）。**诚实留 open 8**——guard 4
+  （GenExpr/Lambda（IMPOSSIBLE/不可观测：无 raw 生产者/全生产者 cg 前 ASTLambda
+  转换）、LOAD_CLASSDEREF（三层结构证明：区域 run 首对真假解析先于类体＋类体
+  __module__ 前导自解析＋官方驱动先区域后 v2，探针 8-11）、YieldFrom（区域提升
+  ＋v2 f-string 规格丢失））；neg 1（CACHE：死防御分支，dis show_caches=False
+  使 CACHE 永不进指令列表，守卫 208 评全在 RESUME 成员）；pfas 3（`<lambda>`/
+  Iter（死防御分支/无生产者）、_b113_stop_ops（134 评全 FALSE，subjects=
+  LOAD_FAST））。
+- 读数（v8 链 jspace 1632 条 `CD7C5CF53130ECBB`/records `90D15E27568FF72A`/
+  manifest `C0F446BAC7F6A710`，207 runs，卫生三键全净，partial 3 与 v7 逐字
+  一致）：264 全量 proved 207→**216**（strict 209＋豁免 7 逐 id 不变）/open
+  57→**48**（no_occ 40、neg 1、pfas 3、guard 4）；249 口径 216/33。compare_b1
+  GREEN（0/9/0，父重导一致）；判官确定性双验（官方↔复跑 0/0/0、官方↔父独立
+  重跑 0/0/0）；双轮 207 条 proved 交集见证级零漂移；264 规则单调性零违例；
+  金丝雀 fo=0（with_true 197→207）；冻结 pytest 2F/282P/2XP 命中；G4 彩排
+  FAIL 不变（empty_cov 82）。语料 10（round13_b1/r4b_* 模块根，mtime=0 确定性
+  pyc 头，父侧 10/10 sha256＋语义恒等复核）。过程披露：r4-builder 一次亡故后经
+  send_message 续行完整收官；父代理独立复核全绿（`_r4b_parent_gates.py` ALL
+  PASS）后提交。
+- 移交更新：R4 批无遗留；长程＝G4 traces_v5 谓词感知重放、G1 审计、G3 变异、
+  Tasks 11/19/20/B142 变体、Task 8 终态、K 产品缺陷另轮。

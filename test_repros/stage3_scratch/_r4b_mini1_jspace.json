@@ -1,0 +1,424 @@
+{
+ "entries": [
+  {
+   "id": "JS-B1-R4B01",
+   "form": "If",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "extarg-flip-then-const",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_extarg_flip.pyc",
+     "note": "R4b 证明位语料（EXTENDED_ARG 正向见证）：walrus-if 头块藏 300 个常量引用（头块从不被 24 锚扫描——p07 系十探针实测），then 分支块首指令为 EXTENDED_ARG 前缀 LOAD_CONST（常量索引 301≥256，CPython 3.11 oparg 8 位）；then 块是全 run 第一个被扫描块（rag:69525 漏斗），run 首评即守真+投影真，为 RULE-9b74da19b3e2 (EXTENDED_ARG) 提供 guard-true 下 EXTENDED_ARG 成员观测（判官复刻 3 次实测 projection_true=1；v6/v7 语料无任何 EXTENDED_ARG 指令为 so=False 第一层原因，观测面先关闭为第二层原因）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "If",
+    "variant": "extarg-flip-then-const",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_extarg_flip.py",
+   "p_j_sha256": "9c58778a1cab799b1995e75879f79d0ad7322104976a9f8a1f394840e4777c51",
+   "p_j_lines": 4,
+   "pyc": "test_repros/round13_b1/r4b_extarg_flip.pyc",
+   "pyc_sha256": "85545c0065e9b0298a7fe52ed8a12689e73198f8e0aac32a1f3b726ff165a262",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B02",
+   "form": "AnnAssign",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "setup-annotations-ternary-annot",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_setupann_flip.pyc",
+     "note": "R4b 证明位语料（SETUP_ANNOTATIONS 正向见证）：模块级 AnnAssign + 三元初值（x: int = (10 if c else 20)）使模块根出现 SETUP_ANNOTATIONS 指令，为 RULE-bed4750b6923 关闭指令面缺口；probe2 实测 q11 形状 27 evals/1 true"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "AnnAssign",
+    "variant": "setup-annotations-ternary-annot",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_setupann_flip.py",
+   "p_j_sha256": "e1a30b450a1090919d3aaf45548cf059ca896a935a335bea6a56bba6fd2baba4",
+   "p_j_lines": 3,
+   "pyc": "test_repros/round13_b1/r4b_setupann_flip.pyc",
+   "pyc_sha256": "c71ae0dba8c6d57980694bc64de3f20881fb9e9580c86fcd57720eabd0ffd95f",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B03",
+   "form": "Slice",
+   "host": "f-string-format",
+   "depth": "d1",
+   "variant": "fstring-value-tuple-of-slices",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_slice_flip.pyc",
+     "note": "R4b 证明位语料（Slice 正向见证）：f-string 值位/格式位嵌 Subscript(Tuple(Slice,...)) 电池（s1/s2/s3）；s2 f'{a[1:2, ::3]}' 经 _generate_formatted_value_from_dict:4255 原始 Subscript 字典入链，cg:2915（RULE-1dc9e2f98754）Tuple 成员观测为真；probe3 实测翻转（channel 确认）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Slice",
+    "variant": "fstring-value-tuple-of-slices",
+    "host": "f-string-format",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_slice_flip.py",
+   "p_j_sha256": "9073f0d9a57e3e0f9d615160b48b293f76f1466b96c8f67a1848a2e25f888615",
+   "p_j_lines": 9,
+   "pyc": "test_repros/round13_b1/r4b_slice_flip.pyc",
+   "pyc_sha256": "3e65a84d26e075ea799d5c6fe5c043a806f9d8d8eeae916ad0f9f7f7e7e06a16",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B04",
+   "form": "UnaryOp",
+   "host": "function-body",
+   "depth": "d1",
+   "variant": "invert-then-ternary-preload",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_invert_flip.pyc",
+     "note": "R4b 证明位语料（UNARY_INVERT 正向见证）：UNARY_INVERT 位于前导语句（y = ~x），随后三元 if-exp 的 preload 扫描窗覆盖 ~x 所在块，rag:60495（RULE-097f2c50ba6b）subj='UNARY_INVERT' 守真；probe4 实测 u8/u9/u10 三形状均翻"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "UnaryOp",
+    "variant": "invert-then-ternary-preload",
+    "host": "function-body",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_invert_flip.py",
+   "p_j_sha256": "8aaf1f948a95fcb25f5e53ba733c23a96c8420b76ea47cb454e9bab6c3d2cd70",
+   "p_j_lines": 4,
+   "pyc": "test_repros/round13_b1/r4b_invert_flip.pyc",
+   "pyc_sha256": "fb9ef281f3bb35d499a0ec93855ef7ff53c3ae4154279631841c4da7008eea4d",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B05",
+   "form": "Name",
+   "host": "module-level",
+   "depth": "d1",
+   "variant": "dunder-name-module-load",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_nested_func_flip.pyc",
+     "note": "R4b 证明位语料（__NESTED_FUNC__ 正向见证）：模块级 dunder 名 __NESTED_FUNC__ 的 STORE_NAME→LOAD_NAME 链；cg:3083（RULE-938087af729e）node.name == '__NESTED_FUNC__' 在 Name 分支为真；probe2 实测 286 evals/1 true"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Name",
+    "variant": "dunder-name-module-load",
+    "host": "module-level",
+    "depth": "d1"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_nested_func_flip.py",
+   "p_j_sha256": "d0274322afbc7743c5e1e6d39e10541c1b3eea9830da0d45c6b72e36b6af8846",
+   "p_j_lines": 3,
+   "pyc": "test_repros/round13_b1/r4b_nested_func_flip.pyc",
+   "pyc_sha256": "b91ceeddde21af0f820b571a71bb05469f8803bf48f60a5b117ee6af0627fb78",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B06",
+   "form": "BoolOp",
+   "host": "comprehension-scope",
+   "depth": "d2",
+   "variant": "listcomp-and-or-ternary-kop",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_kop_flip.pyc",
+     "note": "R4b 证明位语料（_kop_names 正向见证）：列表推导元素 (x or y) and ('p' if z else 'q')；comp_gen:3977（RULE-aca0cb9d01d5）_kop_names 成员 LOAD_FAST 进窗观测为真；probe2 实测 6 evals/1 true（k3）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "BoolOp",
+    "variant": "listcomp-and-or-ternary-kop",
+    "host": "comprehension-scope",
+    "depth": "d2"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_kop_flip.py",
+   "p_j_sha256": "51065ba0fcd74b00d6a590cdb53639b3916a1e2e67fd67352691379b63950100",
+   "p_j_lines": 3,
+   "pyc": "test_repros/round13_b1/r4b_kop_flip.pyc",
+   "pyc_sha256": "11237b9e2e8a9debf41f69c6d31da545c64ffea462123467e4385bfafc378eff",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B07",
+   "form": "With",
+   "host": "async-func-body",
+   "depth": "d2",
+   "variant": "async-with-await-walrus-ternary-prestore",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_pre_store_flip.pyc",
+     "note": "R4b 证明位语料（_pre_store_ops 正向见证）：async 函数 + with ctx as f + await h() + return sink((f := 1), b if c else 0)：walrus-on-target 落入调用实参三元 cond 的 preload 扫描窗，rag:59341（RULE-1ebd3fdc3786）subj='STORE_FAST' 守真；probe4 实测 w5/w6/w7 三形状均翻"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "With",
+    "variant": "async-with-await-walrus-ternary-prestore",
+    "host": "async-func-body",
+    "depth": "d2"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_pre_store_flip.py",
+   "p_j_sha256": "7f612ee03e1fbc2fa4cc0d3c7e0a9805b54f9ed909c9be0707be9088af66ab4c",
+   "p_j_lines": 4,
+   "pyc": "test_repros/round13_b1/r4b_pre_store_flip.pyc",
+   "pyc_sha256": "0b4293fc8fd8d3cf1f781e5d49b44d1ca9965b38b043e3dcb9e648e51c5344be",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B08",
+   "form": "IfExp",
+   "host": "loop-body",
+   "depth": "d2",
+   "variant": "true-polarity-vdia-not-cond",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_truepol_flip.pyc",
+     "note": "R4b 证明位语料（_TRUE_POLARITY 正向见证）：值菱形 Return 折叠（_try_build_value_diamond_return，rag:20006 唯一调用点）走 IfRegion 发射路径；not d 使 cond 尾跳为 POP_JUMP_FORWARD_IF_TRUE（真极性），rag:56597（RULE-d0e49b29cc07）翻转；probe5 实测 t12/t13 均翻"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "IfExp",
+    "variant": "true-polarity-vdia-not-cond",
+    "host": "loop-body",
+    "depth": "d2"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_truepol_flip.py",
+   "p_j_sha256": "2558c02213e8a4b080d7ff72034d3da2a66aa3af83600be0a16688ada0206697",
+   "p_j_lines": 6,
+   "pyc": "test_repros/round13_b1/r4b_truepol_flip.pyc",
+   "pyc_sha256": "aa3a7cd208e33e9f1375b7fe0082056b4a3c7c00ca352cd131f5145c82325e6f",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B09",
+   "form": "Try",
+   "host": "loop-body",
+   "depth": "d2",
+   "variant": "b68-with-in-finally-machinery",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_b68_flip.pyc",
+     "note": "R4b 证明位语料（_b68_machinery 正向见证）：for+try/finally+finally 内 with+continue 骨架；_b68_is_tryfin_tail_releasable（rag:5498）扫描的区域尾随块含 with 异常装配块（PUSH_EXC_INFO），machinery 元组成员观测为真（RULE-e4932ccfc508）；probe5 实测 1 true（subj='PUSH_EXC_INFO'）"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Try",
+    "variant": "b68-with-in-finally-machinery",
+    "host": "loop-body",
+    "depth": "d2"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_b68_flip.py",
+   "p_j_sha256": "682718fd35da38cae969547b3dad19ffbebe89c86c8f71b733e10941bd572158",
+   "p_j_lines": 13,
+   "pyc": "test_repros/round13_b1/r4b_b68_flip.pyc",
+   "pyc_sha256": "bd1726de8d95d2c9d28b8646e7736e53d854b4b076f48e55f318a74f2717b575",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  },
+  {
+   "id": "JS-B1-R4B10",
+   "form": "Yield",
+   "host": "generator-func-body",
+   "depth": "d2",
+   "variant": "yield-operand-gdep-fstring-spec",
+   "row": "NEW",
+   "required_evidence": [
+    {
+     "kind": "probe",
+     "pyc": "test_repros/round13_b1/r4b_yieldfrom_flip.pyc",
+     "note": "R4b 证明位语料（YieldFrom 正向见证）：生成器深宿主（for→if→while→return）+ f-string 格式位嵌套替换域 -(yield w)；UnaryOp(Yield) 字典经 _generate_formatted_value_from_dict:4255 → _generate_expression → _get_dict_expr_precedence(Yield)（cg:4742）成员 ('Yield','YieldFrom') 观测为真（RULE-0453cb2cf048 第二锚点；2981 锚点经 SEND 块分割机制证明不可达）；probe6 实测 yf15/yf19 均翻"
+    }
+   ],
+   "status": "covered",
+   "source": "test_repros/stage3_scratch/_r4b_build_v8.py",
+   "j_schema_version": "v2",
+   "expected_label": {
+    "form": "Yield",
+    "variant": "yield-operand-gdep-fstring-spec",
+    "host": "generator-func-body",
+    "depth": "d2"
+   },
+   "counterexample_hint": null,
+   "host_prelude": null,
+   "excluded": [],
+   "p_j": "test_repros/round13_b1/r4b_yieldfrom_flip.py",
+   "p_j_sha256": "13d5d65a27fae740c4f9991755e7217f20e0df9baab84efdf7950bcfedeba575",
+   "p_j_lines": 6,
+   "pyc": "test_repros/round13_b1/r4b_yieldfrom_flip.pyc",
+   "pyc_sha256": "8c48d28506c022c454f144af75dd4f6e00d05eae4294c8b05364bd1af118881a",
+   "pyc_present": true,
+   "pyc_loadable": null,
+   "input_model": {
+    "kind": "module",
+    "calls": [],
+    "seed": 0,
+    "note": "R4b corpus entry (round13_b1); measured only (decompile pipelines), never executed"
+   },
+   "entrypoint": "module",
+   "host_prelude_reason": "host prelude is not derived from the probe source in J v2"
+  }
+ ]
+}

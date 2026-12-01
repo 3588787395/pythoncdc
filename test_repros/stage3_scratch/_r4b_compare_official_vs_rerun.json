@@ -1,0 +1,16 @@
+{
+ "old": "test_repros/stage3_scratch/proof_records_stage3_b1_v8.json",
+ "new": "test_repros/stage3_scratch/_r4b_judge_v8_rerun_records.json",
+ "old_summary": null,
+ "new_summary": null,
+ "regressions": [],
+ "regression_count": 0,
+ "newly_proved": [],
+ "newly_proved_count": 0,
+ "other_status_flips": [],
+ "old_run_failures": {},
+ "new_run_failures": {},
+ "run_failures_added": {},
+ "run_failures_removed": {},
+ "zero_regression": true
+}
