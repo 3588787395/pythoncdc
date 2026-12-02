@@ -1,0 +1,121 @@
+{
+ "gates": [
+  {
+   "gate": "P01 b275 空间 sha16 == 1e5b789949c67912",
+   "status": "PASS",
+   "detail": "1e5b789949c67912"
+  },
+  {
+   "gate": "P02 人口重算 1556/376/1180/124 + calls 全非空",
+   "status": "PASS",
+   "detail": "total=1556 cov=1180 withcalls=1180 uniq_pyc=124"
+  },
+  {
+   "gate": "P03 manifest git_head==HEAD & 1180 案 & 命名一致",
+   "status": "PASS",
+   "detail": "head=266f551efb1a259f131aa2daf55cc60dcc10ce26"
+  },
+  {
+   "gate": "P04 manifest entry_id 集合 == 空间人口（1:1）",
+   "status": "PASS",
+   "detail": "manifest=1180 space=1180"
+  },
+  {
+   "gate": "P05 manifest pyc 集合 == 空间 124 pyc",
+   "status": "PASS",
+   "detail": "manifest=124"
+  },
+  {
+   "gate": "P06 manifest population 块与父重算一致",
+   "status": "PASS",
+   "detail": "{\"space_total\": 1556, \"space_excluded\": 376, \"space_non_excluded\": 1180, \"population_non_excluded_with_calls\": 1180, \"population_non_excluded_without_calls\": 0, \"unique_pycs\": 124, \"input_model_kind\":"
+  },
+  {
+   "gate": "P07 漂移登记 == 恰好 x01/x04 两个",
+   "status": "PASS",
+   "detail": "{\"unique_pycs\": 124, \"missing\": [], \"sha_mismatch_vs_space\": [\"test_repros/round2/x01_if_deep_hosts.pyc\", \"test_repros/round2/x04_try_deep_hosts.pyc\"], \"changed_after_bank_run_2026_11_17\": [\"test_repros/round2/x01_if_deep_hosts.pyc\", \"test_repros/round2/x04_try_deep_hosts.pyc\"]}"
+  },
+  {
+   "gate": "P08 全 124 pyc 磁盘 sha 父重算对盘（122 一致+2 漂移）",
+   "status": "PASS",
+   "detail": "disk_mism=[] sm_bad=[] space_mm=[]"
+  },
+  {
+   "gate": "P09 反编译 124/124 零失败",
+   "status": "PASS",
+   "detail": "{\"attempted\": 124, \"ok\": 124, \"failed\": [], \"total_duration_s\": 86.654}"
+  },
+  {
+   "gate": "P10 checkpoint 全行可解析且 case_id ⊆ manifest",
+   "status": "PASS",
+   "detail": "lines=1180 unique=1180 bad=[] unexpected=[]"
+  },
+  {
+   "gate": "P19 tools/ core/ porcelain 干净",
+   "status": "PASS",
+   "detail": "lines=[] err="
+  },
+  {
+   "gate": "P20 银行文件零改动（porcelain 空）",
+   "status": "PASS",
+   "detail": "lines=[] err="
+  },
+  {
+   "gate": "P11 checkpoint 终态校验（ok/bad0/missing0/overlap0）",
+   "status": "PASS",
+   "detail": "{\"lines_total\": 1180, \"bad_lines\": [], \"duplicate_case_ids\": {}, \"ids_in_checkpoint\": 1180, \"manifest_ids\": 1180, \"missing_ids\": [], \"unexpected_ids\": [], \"shard_overlap_terminal\": [], \"run_status_gate_violations\": [], \"ok\": true}"
+  },
+  {
+   "gate": "P12 results JSONL 1180 行且序/双 id == manifest",
+   "status": "PASS",
+   "detail": "rows=1180"
+  },
+  {
+   "gate": "P13 reclass 重聚合 == summary + score 复算",
+   "status": "PASS",
+   "detail": "derived={\"KILLED\": 22073} score=1.0000 summary={\"KILLED\": 22073, \"MISSED\": 0, \"EQUIVALENT\": 0, \"FALSE_KILL\": 0, \"generator_fix\": 0, \"residual\": 0, \"generator_fixes_total\": 0, \"generator_split\": {\"identity_no_op\": 94, \"generation_fail\": 0}, \"mutation_score\": 1.0, \"missed_rate\": 0.0}"
+  },
+  {
+   "gate": "P14 raw 重聚合 == summary + 管线恒等（94 identity/22073 评估）",
+   "status": "PASS",
+   "detail": "derived={\"KILLED\": 21938, \"INCONCLUSIVE\": 117, \"ERROR\": 18} n_mut=22073 sel=22073 idsk=94 summary={\"KILLED\": 21938, \"MISSED\": 0, \"EQUIVALENT\": 0, \"FALSE_KILL\": 0, \"INCONCLUSIVE\": 117, \"ERROR\": 18, \"error_split\": {\"crash\": 18, \"generation\": 0, \"original_side\": 0, \"other\": 0}, \"inconclusive_split\": {\"product_timeout\": 117, \"other\": 0}, \"evaluated\": 22073}"
+  },
+  {
+   "gate": "P15 missed/residual 重导一致",
+   "status": "PASS",
+   "detail": "summary_missed=0 derived_missed=0 summary_residual=0"
+  },
+  {
+   "gate": "P16 case_level 逐字段重导 == summary",
+   "status": "PASS",
+   "detail": "derived={\"cases_manifest\": 1180, \"cases_with_line\": 1180, \"not_run\": 0, \"run_error\": 0, \"no_mutants\": 0, \"aborted_baseline\": 0, \"judgeable\": 1180, \"unjudgeable\": 0} summary={\"cases_manifest\": 1180, \"cases_with_line\": 1180, \"not_run\": 0, \"run_error\": 0, \"no_mutants\": 0, \"aborted_baseline\": 0, \"judgeable\": 1180, \"unjudgeable\": 0, \"case_outcomes\": {\"COMPLETE\": 1180}, \"baseline_breakdown_of_unjudgeable\": {}}"
+  },
+  {
+   "gate": "P17 父抽样复跑逐行一致（2 漂移+6 稳定）",
+   "status": "PASS",
+   "detail": "rc=0 n=8 diffs=[] out_tail= M=0  E=0  I=0  G=0    25.2s elapsed=    128s [run] finished: processed=8 errors=0 statuses={\"COMPLETE\": 8} wall=127.7s "
+  },
+  {
+   "gate": "P22 V2 报告存在且含必备节",
+   "status": "PASS",
+   "detail": "run=True res=True"
+  },
+  {
+   "gate": "P24 银行对比数字出现在结果报告",
+   "status": "PASS",
+   "detail": "len=7404"
+  },
+  {
+   "gate": "P18 冻结 pytest 七套件父自跑",
+   "status": "PASS",
+   "detail": "rc=1 frozen=True"
+  }
+ ],
+ "verdict": {
+  "pass": 22,
+  "fail": 0,
+  "pending": 0,
+  "ok": true
+ },
+ "head": "266f551efb1a259f131aa2daf55cc60dcc10ce26"
+}

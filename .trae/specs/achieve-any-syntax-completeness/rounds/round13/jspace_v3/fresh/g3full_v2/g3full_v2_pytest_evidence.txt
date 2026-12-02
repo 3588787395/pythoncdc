@@ -1,0 +1,12 @@
+﻿# G3 FULL V2 - frozen pytest evidence (r226)
+# date: 2026-12-02 (post mutation-run, CPU idle)
+# command: & D:\Python\python.exe -X utf8 -m pytest -q tests/test_algorithm_correctness.py tests/test_deep_nesting_pressure.py tests/test_control_flow_completeness_matrix.py tests/test_complete_syntax_coverage.py tests/test_boundary_cases.py tests/test_core_functional.py tests/test_repo_tool_hygiene.py -p no:cacheprovider --tb=no
+.....F.........................F........................................ [ 25%]
+........................................................................ [ 50%]
+........................................................................ [ 75%]
+.....X...........X....................................................   [100%]
+=========================== short test summary info ===========================
+FAILED tests/test_algorithm_correctness.py::TestDominanceFrontierIf::test_B01_simple_if_then_else_merge
+FAILED tests/test_deep_nesting_pressure.py::TestBoundaryConditions::test_BOUNDARY_02_large_function
+2 failed, 282 passed, 2 xpassed in 17.49s
+exit_code=1 duration_s=20.28

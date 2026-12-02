@@ -2053,9 +2053,18 @@ difflib 判官差单元首位 get_grouped_opcodes，发现并修复 NOTTAIL 域�
 - [x] 115.5 G2b/G2c 用新尺子全量重判：G2b 57/1/337 不变（转 DIFF 0）；G2c **5/24/17 → 3/26/17**
   （转 DIFF 2 = REAL46-002/024，均嵌套 `co_code`）；对照实验证明纯尺子效应（同一批产品旧判官
   23/6/17 vs 新判官 14/15/17）。
-- [ ] 115.6 **全量 G3 运行中**：1086 个带 calls 的 J 条目（131 唯一 pyc 全反编译成功）× ≤25 mutants；
-  截至记录已完成 533 案、**0 MISSED**、5 228+ KILLED；ERROR/超时按裁决离线重分类
-  （baseline EQUAL 时的崩溃/挂起记 KILLED）。完成后给出 KILLED/EQUIVALENT/MISSED/unjudgeable 四数。
+- [x] 115.6 全量 G3 运行完成（银行 `1f55f320`，2026-11-17，原始已删仅存汇总）：1086 案 × ≤25 mutants、
+  131 唯一 pyc/117 反编译成功、**912 judgeable / 174 unjudgeable**（138 基线 DIFFERENT＋36 装载失败）；
+  raw KILLED 17185 / INCONCLUSIVE 81 / ERROR 18，按裁决离线再分类（baseline EQUAL 时的崩溃/挂起记 KILLED）
+  ⇒ **KILLED 17284 / EQUIVALENT 0 / MISSED 0 / unjudgeable 174**（mutation_score 1.0000）。
+  **r226 全量复跑 V2**（2026-12-02，当前树 HEAD `266f551e`，原始结果全部在仓）：b275 人口 1180 案
+  （非排除＝有 calls＝绿集；124 唯一 pyc 反编译 124/124）、**1180 judgeable / 0 unjudgeable**；
+  评估 22073 变异体 raw KILLED 21938 / I 117 / E 18 ⇒ 再分类 **KILLED 22073 / EQUIVALENT 0 /
+  MISSED 0 / unjudgeable 0**（score 1.0000；identity_no_op 94 为身份跳过非失败；x01/x04 两 pyc
+  sha 漂移 18 条目诚实登记，V2 跑当前树）。四数（银行→V2）：KILLED 17284→22073、EQUIVALENT 0→0、
+  MISSED 0→0、unjudgeable 174→0。证据 `fresh/gate_gap/G3_FULL_RUN.md`＋`G3_FULL_RESULTS.md`（银行）
+  ＋`fresh/g3full_v2/`（V2 10 件，含 `G3_FULL_RUN_V2.md`/`G3_FULL_RESULTS_V2.md` 与全部原始数据，
+  Task 131/r226，父复验 22/22 全绿）。
 
 ## Task 116: G4 proof/composition 定义与谓词感知口径（v1→v3）
 
@@ -2943,4 +2952,52 @@ core/ 只经子代理改动。
   `round13/jspace_v3/fresh/REAL_PACKAGE_AUDIT_R224RECHECK.md`（sha16
   0E1AA8D67B7AA7EE）＋同名 .json（BA856396B825D59B）＋13 件 _g1re_ scratch＋父
   验证产物。
+
+- [x] **131（已完成，2026-12-02，r226）** G3 变异门禁全量复跑 V2（长程项三，子代理
+  g3-full-v2-builder 实施，父代理验收）。动机：银行全量跑（`1f55f320`，2026-11-17）
+  的工装与原始数据在已删除的 `D:/temp/opencode/cl_layout/g3full/`，仅存汇总 MD——
+  V2 在仓内重建工装并在当前树（HEAD `266f551e`）全量复跑，原始结果全部落仓。
+  **工装三脚本**（`fresh/g3full_v2/`，BUILD/RUN/MERGE 各 1.0.0）：b275 空间 sha256
+  校验（`1e5b7899…71d6fe`）→人口复算→冻结门禁反编译→1180 case json＋manifest；
+  逐案 `mutation_test.run_mutations`（max_mutants 25；mutation_test 1.1.0 sha16
+  `211943843334e67c` 与银行同版）＋逐案原子 NDJSON checkpoint＋断点续跑＋`--shard`
+  分片；merge 校验（bad/dup/missing/越界/跨分片重叠/run_status 门禁）＋银行四规则
+  离线再分类（**绝不重跑**）。**人口**：1556 总/376 excluded/**1180 非排除且有
+  calls**（＝covered/green 同集）/**124 唯一 pyc**，反编译 **124/124 零失败**
+  （86.654s）。**pyc sha 漂移诚实登记**：`x01_if_deep_hosts.pyc`（7 条目）＋
+  `x04_try_deep_hosts.pyc`（11 条目）磁盘 sha≠b275 记录，成因 `e1be7895`（2026-11-24
+  修 issue 122.20）重编译，18 条目与银行期不可逐字节比对；V2 跑当前树，manifest 逐
+  pyc 记双 sha＋漂移旗标。**运行**：1180 案全 COMPLETE（not_run/run_error/
+  no_mutants/aborted_baseline 全 0）；生成管线 33092 raw→94 身份跳过→32998→每案
+  封顶 25→**22073 评估**；逐案均值 24.61s/最大 80.079s，总比较 23253；**两起
+  harness 后台作业收割事故**（06:50 回合末全量清扫；08:08-09 回合内未读窗口＋回合
+  末清扫），逐案原子提交＋resume **零数据损失**（77＋267＋836 三段），第三段改
+  **detached 进程**（Start-Process 脱离 harness 作业管理）＋回合内同步轮询监控完成
+  ——运维教训：harness 对子代理后台作业存在「回合结束全量清扫」与「回合内长时无读取
+  单独收割」两类收割，长任务必须 detached＋回合内轮询。**结果**：1180 judgeable/
+  0 unjudgeable；raw KILLED 21938/MISSED 0/EQUIVALENT 0/FALSE_KILL 0/
+  INCONCLUSIVE 117（product_timeout）/ERROR 18（crash，变异源编译验证通过）→四规则
+  ①②再分类 **KILLED 22073/MISSED 0/residual 0**，mutation_score **1.0000**；38
+  syntax-kind 全表 MISSED=0（`G3_FULL_RESULTS_V2.md` §④，cases/K/K′ 合计校验一致）
+  。**银行遗留项关闭**：round9 AUGFORM-031 M0005（binop Mult→FloorDiv）原 ERROR 曾
+  被疑生成器故障——V2 同案复跑仍 ERROR（product worker/harness error；baseline
+  EQUAL；diff_count 8；其余 17 变异体 KILLED）：非生成器故障，系变异体执行期产品侧
+  崩溃，规则①合法转 KILLED，`G3_FULL_RUN.md` §42 之问以新证据关闭。**银行对比**：
+  人口 1086→1180（b275 calls 回填＋空间演化）、唯一 pyc/反编译 131/117→124/124、
+  raw K17185/I81/E18→K21938/I117/E18（E 双 18 为计数巧合，银行原始已删无法逐 id 比
+  ）、再分类 17284→22073、MISSED 双 0、score 双 1.0000；semantic_diff 银行后升
+  1.2.0（2f5cd7db MIRRORED_EXCEPTION、f5d95dac 家族白名单），V2 全程零
+  MIRRORED_EXCEPTION 案＋零非产品侧 error，版本差未产生口径冲突。**门禁**：冻结
+  pytest 七套件 2F/282P/2XP 逐字命中（builder 17.49s，秒数按更正不作判据）；tools/
+  与 core/ 零改动；space/coverage/p_j/gate_gap 只读；全程零 git add。**父代理独立
+  复验 22/22 全绿**（`test_repros/stage3_scratch/_g3f_parent_verify.py`：b275
+  sha16/人口重算/manifest git_head/双 id 序/全 124 pyc 磁盘 sha 父重算（122 一致＋2
+  漂移）/漂移登记恰 x01＋x04/反编译 124/124/checkpoint 1180 行全解析＋终态校验
+  ok/results 1180 行序对盘/reclass＋raw 父重聚合逐字段==summary（score 复算 1.0000
+  ）/missed＋residual 重导/case_level 逐字段重导/**8 案父抽样复跑（2 漂移＋6 稳定
+  ）127.7s 逐行一致 diffs=[]**/冻结 pytest 父自跑逐字命中/hygiene porcelain 空）。
+  **诚实结论**：当前树 G3 全量复跑 MISSED 0/22073（0 unjudgeable），checklist G3 行
+  按实测勾选、Task 115.6 四数交付（银行 17284/0/0/174、V2 22073/0/0/0）；G1 FAIL/
+  BLOCKED、G2c、G4 FAIL、G6 ASSURANCE_BLOCKED 状态不变，product_complete 仍 NOT
+  PASS。证据 `round13/jspace_v3/fresh/g3full_v2/`（10 件）＋4 件 _g3f 父验证产物。
 

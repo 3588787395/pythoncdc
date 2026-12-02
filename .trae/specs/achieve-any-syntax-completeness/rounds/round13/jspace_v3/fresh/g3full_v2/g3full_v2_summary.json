@@ -1,0 +1,90 @@
+{
+ "merge_version": "1.0.0",
+ "generated_at": "2026-12-02T11:16:02+08:00",
+ "git_head": "266f551efb1a259f131aa2daf55cc60dcc10ce26",
+ "tool_versions": {
+  "mutation_test": "1.1.0",
+  "semantic_diff": "1.2.0"
+ },
+ "source_checkpoint": "g3full_v2_checkpoint.ndjson",
+ "validation": {
+  "lines_total": 1180,
+  "bad_lines": [],
+  "duplicate_case_ids": {},
+  "ids_in_checkpoint": 1180,
+  "manifest_ids": 1180,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "shard_overlap_terminal": [],
+  "run_status_gate_violations": [],
+  "ok": true
+ },
+ "case_level": {
+  "cases_manifest": 1180,
+  "cases_with_line": 1180,
+  "not_run": 0,
+  "run_error": 0,
+  "no_mutants": 0,
+  "aborted_baseline": 0,
+  "judgeable": 1180,
+  "unjudgeable": 0,
+  "case_outcomes": {
+   "COMPLETE": 1180
+  },
+  "baseline_breakdown_of_unjudgeable": {}
+ },
+ "mutant_level_raw": {
+  "KILLED": 21938,
+  "MISSED": 0,
+  "EQUIVALENT": 0,
+  "FALSE_KILL": 0,
+  "INCONCLUSIVE": 117,
+  "ERROR": 18,
+  "error_split": {
+   "crash": 18,
+   "generation": 0,
+   "original_side": 0,
+   "other": 0
+  },
+  "inconclusive_split": {
+   "product_timeout": 117,
+   "other": 0
+  },
+  "evaluated": 22073
+ },
+ "mutant_level_reclassified": {
+  "KILLED": 22073,
+  "MISSED": 0,
+  "EQUIVALENT": 0,
+  "FALSE_KILL": 0,
+  "generator_fix": 0,
+  "residual": 0,
+  "generator_fixes_total": 0,
+  "generator_split": {
+   "identity_no_op": 94,
+   "generation_fail": 0
+  },
+  "mutation_score": 1.0,
+  "missed_rate": 0.0
+ },
+ "missed_list": [],
+ "residual_list": [],
+ "rerun_candidates": [],
+ "family_aggregates": {
+  "JS": {
+   "cases": 1180,
+   "with_line": 1180,
+   "judgeable": 1180,
+   "unjudgeable": 0,
+   "KILLED": 22073,
+   "MISSED": 0,
+   "raw_evaluated": 22073
+  }
+ },
+ "duration_stats": {
+  "sum_dur_s": 29040.7,
+  "mean_dur_s": 24.61,
+  "max_dur_s": 80.079,
+  "judgeable_cases_timed": 1180
+ }
+}
